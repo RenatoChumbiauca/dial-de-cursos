@@ -1,14 +1,17 @@
 {
   "version": 2,
-  "ultima_actualizacion": "2026-12-17T14:37:53.505073+00:00",
-  "cursor": 6,
+  "ultima_actualizacion": "2026-12-17T18:45:10.904202+00:00",
+  "cursor": 9,
   "visitas": {
     "GEN-001": 1,
     "GEN-002": 1,
     "GEN-003": 1,
     "GEN-004": 1,
     "GEN-005": 1,
-    "GEN-006": 1
+    "GEN-006": 1,
+    "MKT-001": 1,
+    "MKT-002": 1,
+    "MKT-003": 1
   },
   "candidatos": [
     {
@@ -391,17 +394,17 @@
   "ultima_coleccion": "CC-MAIN-2026-47",
   "errores_ultima_ejecucion": [
     {
-      "fuente": "OpenLearn",
+      "fuente": "HubSpot Academy",
       "codigo": 504,
       "error": "HTTP Error 504: Gateway Time-out"
     },
     {
-      "fuente": "Santander Open Academy",
+      "fuente": "Google Skillshop",
       "codigo": 504,
       "error": "HTTP Error 504: Gateway Time-out"
     },
     {
-      "fuente": "Udemy",
+      "fuente": "Meta Blueprint",
       "codigo": 504,
       "error": "HTTP Error 504: Gateway Time-out"
     }
