@@ -42,10 +42,6 @@ let ajustes = {
   publicar_cursos_de_prueba: true
 };
 
-/* =========================================
-   INICIO
-========================================= */
-
 document.addEventListener("DOMContentLoaded", iniciar);
 
 async function iniciar() {
@@ -54,105 +50,70 @@ async function iniciar() {
   await cargarCatalogo();
 }
 
-/* =========================================
-   EVENTOS
-========================================= */
-
 function conectarEventos() {
-
   ELEMENTOS.categorias.forEach(boton => {
-
     boton.addEventListener("click", () => {
-
       ELEMENTOS.busqueda.value = "";
       actualizarBotonBusqueda();
-
       categoriaActiva = boton.dataset.category;
       mostrarCatalogoCompleto = true;
-
       actualizarCategorias();
       filtrarCursos();
       irAlCatalogo();
-
     });
-
   });
 
   ELEMENTOS.formulario.addEventListener("submit", evento => {
-
     evento.preventDefault();
-
     categoriaActiva = null;
     mostrarCatalogoCompleto = true;
-
     actualizarCategorias();
     filtrarCursos();
     irAlCatalogo();
-
   });
 
   ELEMENTOS.busqueda.addEventListener("input", () => {
-
     categoriaActiva = null;
-
     mostrarCatalogoCompleto =
       ELEMENTOS.busqueda.value.trim().length > 0;
-
     actualizarCategorias();
     actualizarBotonBusqueda();
     filtrarCursos();
-
   });
 
   ELEMENTOS.limpiarBusqueda.addEventListener("click", () => {
-
     restablecerCatalogo();
     ELEMENTOS.busqueda.focus();
-
   });
 
   ELEMENTOS.verTodos.addEventListener("click", () => {
-
     mostrarCatalogoCompleto = true;
     filtrarCursos();
-
   });
 
   ELEMENTOS.limpiarFiltros.addEventListener(
-    "click",
-    restablecerCatalogo
+    "click", restablecerCatalogo
   );
 
   ELEMENTOS.reintentar.addEventListener(
-    "click",
-    cargarCatalogo
+    "click", cargarCatalogo
   );
 }
 
-/* =========================================
-   CARGAR DATOS
-========================================= */
-
 async function cargarCatalogo() {
-
   estadoCarga = "cargando";
   mostrarEstado("cargando");
-
   ELEMENTOS.resultados.textContent = "Cargando cursos...";
 
   try {
-
     const [respuestaCursos, respuestaAjustes] =
       await Promise.all([
-
         fetch(CONFIG.archivoCursos, {
           cache: "no-cache"
         }),
-
         fetch(CONFIG.archivoAjustes, {
           cache: "no-cache"
         })
-
       ]);
 
     if (!respuestaCursos.ok) {
@@ -167,7 +128,9 @@ async function cargarCatalogo() {
     const datosAjustes = await respuestaAjustes.json();
 
     if (!Array.isArray(datos.cursos)) {
-      throw new Error("La estructura del catálogo no es válida.");
+      throw new Error(
+        "La estructura del catálogo no es válida."
+      );
     }
 
     ajustes = {
@@ -176,7 +139,6 @@ async function cargarCatalogo() {
     };
 
     todosLosCursos = datos.cursos.filter(curso => {
-
       if (!curso || typeof curso !== "object") {
         return false;
       }
@@ -189,17 +151,22 @@ async function cargarCatalogo() {
       }
 
       return true;
-
     });
 
-    estadoCarga = "listo";
+    // Compatibilidad entre el catálogo y el botón IA.
+    todosLosCursos = todosLosCursos.map(curso => ({
+      ...curso,
+      tema: normalizar(curso.tema) === "inteligencia artificial"
+        ? "IA"
+        : curso.tema
+    }));
 
+    estadoCarga = "listo";
     actualizarBotonBusqueda();
     actualizarCategorias();
     filtrarCursos();
 
   } catch (error) {
-
     estadoCarga = "error";
 
     console.error("Error en Dial de Cursos:", error);
@@ -208,18 +175,11 @@ async function cargarCatalogo() {
 
     ELEMENTOS.resultados.textContent =
       "No se pudo cargar el catálogo.";
-
   }
 }
 
-/* =========================================
-   CATEGORÍAS
-========================================= */
-
 function actualizarCategorias() {
-
   ELEMENTOS.categorias.forEach(boton => {
-
     const activo =
       boton.dataset.category === categoriaActiva;
 
@@ -229,92 +189,59 @@ function actualizarCategorias() {
       "aria-pressed",
       String(activo)
     );
-
   });
 }
 
 function restablecerCatalogo() {
-
   categoriaActiva = null;
   mostrarCatalogoCompleto = false;
-
   ELEMENTOS.busqueda.value = "";
 
   actualizarCategorias();
   actualizarBotonBusqueda();
   filtrarCursos();
-
 }
 
-/* =========================================
-   ENCABEZADOS DEL CATÁLOGO
-========================================= */
-
 function actualizarEncabezado() {
-
   const texto = ELEMENTOS.busqueda.value.trim();
 
   if (texto) {
-
     ELEMENTOS.tituloCatalogo.textContent =
       "Resultados de búsqueda";
-
     return;
-
   }
 
   const titulos = {
-
     "Marketing digital": "Cursos de Marketing",
-
     "IA": "Cursos de Inteligencia artificial",
-
     "Sostenibilidad": "Cursos de Sostenibilidad"
-
   };
 
   if (categoriaActiva) {
-
     ELEMENTOS.tituloCatalogo.textContent =
       titulos[categoriaActiva] || "Cursos disponibles";
-
   } else {
-
     ELEMENTOS.tituloCatalogo.textContent =
       mostrarCatalogoCompleto
         ? "Todos los cursos"
         : "Cursos destacados";
-
   }
 }
 
-/* =========================================
-   BUSCADOR
-========================================= */
-
 function actualizarBotonBusqueda() {
-
   ELEMENTOS.limpiarBusqueda.hidden =
     ELEMENTOS.busqueda.value.length === 0;
-
 }
 
 function normalizar(texto) {
-
   return String(texto ?? "")
     .toLocaleLowerCase("es")
     .normalize("NFD")
     .replace(/[\u0300-\u036f]/g, "")
     .trim();
-
 }
 
-/* =========================================
-   FILTRAR CURSOS
-========================================= */
-
 function filtrarCursos() {
-
   actualizarEncabezado();
 
   if (estadoCarga !== "listo") {
@@ -330,13 +257,11 @@ function filtrarCursos() {
     .filter(Boolean);
 
   let resultados = todosLosCursos.filter(curso => {
-
     const coincideCategoria =
       !categoriaActiva ||
       normalizar(curso.tema) === normalizar(categoriaActiva);
 
     const contenido = normalizar([
-
       curso.titulo,
       curso.proveedor,
       curso.descripcion,
@@ -346,7 +271,6 @@ function filtrarCursos() {
       curso.nivel,
       curso.gratuidad,
       curso.perfil_sugerido
-
     ].filter(Boolean).join(" "));
 
     const coincideBusqueda = palabras.every(
@@ -354,36 +278,25 @@ function filtrarCursos() {
     );
 
     return coincideCategoria && coincideBusqueda;
-
   });
 
   resultados.sort((a, b) => {
-
     return fechaNumero(b.fecha_incorporacion) -
            fechaNumero(a.fecha_incorporacion);
-
   });
 
   mostrarCursos(resultados);
-
 }
 
-/* =========================================
-   FECHAS
-========================================= */
-
 function fechaNumero(fecha) {
-
   if (!fecha) return 0;
 
   const valor = Date.parse(fecha);
 
   return Number.isNaN(valor) ? 0 : valor;
-
 }
 
 function esNuevo(fecha) {
-
   if (!fecha) return false;
 
   const valor = Date.parse(fecha);
@@ -401,16 +314,11 @@ function esNuevo(fecha) {
   const limite = ahora - dias * 86400000;
 
   return valor >= limite && valor <= ahora;
-
 }
 
-/* =========================================
-   CURSOS DESTACADOS
-========================================= */
-
 function seleccionarDestacados(cursos) {
-
   const seleccion = [];
+
   const temas = [
     "Marketing digital",
     "IA",
@@ -418,45 +326,29 @@ function seleccionarDestacados(cursos) {
   ];
 
   temas.forEach(tema => {
-
     const curso = cursos.find(item =>
-
       normalizar(item.tema) === normalizar(tema)
-
     );
 
     if (curso && !seleccion.includes(curso)) {
-
       seleccion.push(curso);
-
     }
-
   });
 
   for (const curso of cursos) {
-
     if (seleccion.length >= CONFIG.cursosDestacados) {
       break;
     }
 
     if (!seleccion.includes(curso)) {
-
       seleccion.push(curso);
-
     }
-
   }
 
   return seleccion.slice(0, CONFIG.cursosDestacados);
-
 }
 
-/* =========================================
-   MOSTRAR RESULTADOS
-========================================= */
-
 function mostrarCursos(cursos) {
-
   ELEMENTOS.cursos.replaceChildren();
 
   mostrarEstado("resultados");
@@ -469,10 +361,8 @@ function mostrarCursos(cursos) {
       : cantidad + " cursos disponibles";
 
   if (cantidad === 0) {
-
     mostrarEstado("vacio");
     return;
-
   }
 
   const mostrarTodos =
@@ -485,11 +375,9 @@ function mostrarCursos(cursos) {
     : seleccionarDestacados(cursos);
 
   cursosVisibles.forEach(curso => {
-
     ELEMENTOS.cursos.appendChild(
       crearFicha(curso)
     );
-
   });
 
   ELEMENTOS.avisoPruebas.hidden =
@@ -500,190 +388,127 @@ function mostrarCursos(cursos) {
     cantidad <= cursosVisibles.length;
 
   if (!mostrarTodos && cantidad > cursosVisibles.length) {
-
     ELEMENTOS.resultados.textContent =
       "Mostrando " +
       cursosVisibles.length +
       " de " +
       cantidad +
       " cursos";
-
   }
 }
 
-/* =========================================
-   CREACIÓN DE TARJETAS
-========================================= */
-
 function crearFicha(curso) {
-
   const tarjeta = document.createElement("article");
-
   tarjeta.className = "course-card";
 
   const cabecera = document.createElement("div");
-
   cabecera.className = "card-top";
 
   cabecera.appendChild(
-
     crearElemento(
       "span",
       "topic-tag",
       nombreTema(curso.tema)
     )
-
   );
 
   if (curso.es_prueba === true) {
-
     cabecera.appendChild(
       crearElemento("span", "demo-tag", "PRUEBA")
     );
-
   } else if (esNuevo(curso.fecha_incorporacion)) {
-
     cabecera.appendChild(
       crearElemento("span", "new-tag", "NUEVO")
     );
-
   }
 
   const titulo = crearElemento(
-
     "h3",
     "",
     curso.titulo || "Curso sin título"
-
   );
 
   const proveedor = crearElemento(
-
     "p",
     "course-provider",
     curso.proveedor || "Proveedor no especificado"
-
   );
 
   const descripcion = crearElemento(
-
     "p",
     "course-description",
     curso.descripcion || "Información no disponible."
-
   );
 
   const metadatos = document.createElement("div");
-
   metadatos.className = "course-meta";
 
   [
-
     curso.nivel,
     curso.idioma,
     curso.duracion
-
   ].filter(Boolean).forEach(valor => {
-
     metadatos.appendChild(
-
-      crearElemento(
-        "span",
-        "meta-item",
-        valor
-      )
-
+      crearElemento("span", "meta-item", valor)
     );
-
   });
 
   const gratuidad = document.createElement("div");
-
   gratuidad.className = "course-free";
 
   gratuidad.appendChild(
-
     crearElemento(
-
       "strong",
       "",
       curso.gratuidad || "Gratuidad pendiente"
-
     )
-
   );
 
   gratuidad.appendChild(
-
     crearElemento(
-
       "span",
       "",
       curso.vence_el
-
         ? "Vigencia indicada hasta: " + curso.vence_el
-
         : "Confirma las condiciones en la plataforma de origen."
-
     )
-
   );
 
   tarjeta.append(
-
     cabecera,
     titulo,
     proveedor,
     descripcion,
     metadatos,
     gratuidad
-
   );
 
   if (curso.es_prueba === true) {
-
     tarjeta.appendChild(
-
       crearElemento(
-
         "span",
         "course-link",
         "Curso de demostración"
-
       )
-
     );
-
   } else {
-
     tarjeta.appendChild(
       crearEnlaceCurso(curso.url)
     );
-
   }
 
   return tarjeta;
-
 }
 
-/* =========================================
-   ENLACES
-========================================= */
-
 function crearEnlaceCurso(url) {
-
   try {
-
     const direccion = new URL(url);
 
     if (!["https:", "http:"].includes(direccion.protocol)) {
-
       throw new Error("Protocolo no permitido.");
-
     }
 
     const enlace = document.createElement("a");
-
     enlace.className = "course-link";
     enlace.textContent = "Consultar curso →";
     enlace.href = direccion.href;
@@ -693,84 +518,48 @@ function crearEnlaceCurso(url) {
     return enlace;
 
   } catch (error) {
-
     return crearElemento(
-
       "span",
       "course-link",
       "Enlace pendiente de revisión"
-
     );
-
   }
 }
 
-/* =========================================
-   NOMBRES DE CATEGORÍAS
-========================================= */
-
 function nombreTema(tema) {
-
   const nombres = {
-
     "IA": "Inteligencia artificial",
-
     "Marketing digital": "Marketing",
-
     "Sostenibilidad": "Sostenibilidad"
-
   };
 
   return nombres[tema] || tema || "Otros";
-
 }
 
-/* =========================================
-   ELEMENTOS HTML
-========================================= */
-
 function crearElemento(etiqueta, clase, texto) {
-
   const elemento = document.createElement(etiqueta);
 
   if (clase) {
-
     elemento.className = clase;
-
   }
 
   elemento.textContent = texto ?? "";
 
   return elemento;
-
 }
 
-/* =========================================
-   DESPLAZAMIENTO AL CATÁLOGO
-========================================= */
-
 function irAlCatalogo() {
-
   const reducirMovimiento = window.matchMedia(
     "(prefers-reduced-motion: reduce)"
   ).matches;
 
   ELEMENTOS.catalogo.scrollIntoView({
-
     behavior: reducirMovimiento ? "instant" : "smooth",
-
     block: "start"
-
   });
-
 }
 
-/* =========================================
-   ESTADOS DE INTERFAZ
-========================================= */
-
 function mostrarEstado(estado) {
-
   ELEMENTOS.cursos.hidden = estado !== "resultados";
   ELEMENTOS.vacio.hidden = estado !== "vacio";
   ELEMENTOS.error.hidden = estado !== "error";
@@ -778,20 +567,14 @@ function mostrarEstado(estado) {
   ELEMENTOS.avisoPruebas.hidden = true;
 
   if (estado === "cargando") {
-
     ELEMENTOS.cursos.hidden = false;
 
     ELEMENTOS.cursos.replaceChildren(
-
       crearElemento(
-
         "div",
         "loading-message",
         "Cargando catálogo..."
-
       )
-
     );
-
   }
 }
