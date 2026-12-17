@@ -1,0 +1,39 @@
+
+{
+  "version": 1,
+  "ultima_revision": null,
+  "dominios": [],
+  "dominios_por_evaluar": [
+    {
+      "dominio": "coursera.org",
+      "estado": "pendiente",
+      "motivo": "Investigar acceso automatizado y condiciones de uso."
+    },
+    {
+      "dominio": "edx.org",
+      "estado": "pendiente",
+      "motivo": "Investigar acceso automatizado y condiciones de uso."
+    },
+    {
+      "dominio": "futurelearn.com",
+      "estado": "pendiente",
+      "motivo": "Investigar acceso automatizado y condiciones de uso."
+    },
+    {
+      "dominio": "skills.google",
+      "estado": "pendiente",
+      "motivo": "Investigar acceso automatizado y condiciones de uso."
+    },
+    {
+      "dominio": "learn.microsoft.com",
+      "estado": "pendiente",
+      "motivo": "Investigar acceso automatizado y condiciones de uso."
+    },
+    {
+      "dominio": "academy.hubspot.com",
+      "estado": "pendiente",
+      "motivo": "Investigar acceso automatizado y condiciones de uso."
+    }
+  ],
+  "lista_negra": []
+}
