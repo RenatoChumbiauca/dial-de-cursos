@@ -1,0 +1,110 @@
+name: Publicar cursos aprobados
+
+on:
+  workflow_dispatch:
+    inputs:
+      modo:
+        description: "Accion a realizar"
+        required: true
+        type: choice
+        default: vista_previa
+        options:
+          - vista_previa
+          - incorporar_cursos
+          - actualizar_web
+
+  push:
+    branches:
+      - main
+    paths-ignore:
+      - '.github/workflows/**'
+      - 'scripts/**'
+      - 'logs/**'
+      - 'data/verificaciones.json'
+      - 'data/pendientes.json'
+
+concurrency:
+  group: dial-cursos-busqueda
+  cancel-in-progress: false
+
+jobs:
+  preparar:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+
+    permissions:
+      contents: write
+      pages: read
+
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v7
+        with:
+          ref: main
+
+      - name: Configurar Python
+        if: github.event_name == 'workflow_dispatch' && inputs.modo != 'actualizar_web'
+        uses: actions/setup-python@v7
+        with:
+          python-version: '3.13'
+
+      - name: Comprobar cursos aprobados
+        if: github.event_name == 'workflow_dispatch' && inputs.modo != 'actualizar_web'
+        shell: bash
+        run: |
+          python scripts/publicar_cursos.py | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - name: Configurar GitHub Pages
+        if: github.event_name == 'push' || inputs.modo != 'vista_previa'
+        uses: actions/configure-pages@v5
+
+      - name: Incorporar cursos
+        if: github.event_name == 'workflow_dispatch' && inputs.modo == 'incorporar_cursos'
+        shell: bash
+        run: |
+          python scripts/publicar_cursos.py --publicar | tee -a "$GITHUB_STEP_SUMMARY"
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add data/cursos.json
+
+          if git diff --cached --quiet; then
+            echo "No hay cursos nuevos."
+          else
+            git commit -m "Incorporar cursos aprobados"
+            git push origin main
+          fi
+
+      - name: Preparar archivos de la web
+        if: github.event_name == 'push' || inputs.modo != 'vista_previa'
+        run: |
+          test -f index.html
+          test -f data/cursos.json
+          mkdir -p "$RUNNER_TEMP/dial-web"
+          git archive HEAD | tar -x -C "$RUNNER_TEMP/dial-web"
+
+      - name: Cargar archivos de la web
+        if: github.event_name == 'push' || inputs.modo != 'vista_previa'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: ${{ runner.temp }}/dial-web
+
+  desplegar:
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'push' || inputs.modo != 'vista_previa')
+    needs: preparar
+    runs-on: ubuntu-latest
+
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
+      - name: Publicar sitio web
+        id: deployment
+        uses: actions/deploy-pages@v4
