@@ -1,6 +1,159 @@
 
 {
   "version": 1,
-  "ultima_actualizacion": null,
-  "candidatos": []
+  "ultima_actualizacion": "2026-12-17",
+  "candidatos": [
+    {
+      "id": "SOS-001",
+      "titulo": "Introducción a la sustentabilidad: hacia un futuro posible",
+      "tema": "Sostenibilidad",
+      "subcategoria": "Fundamentos de sostenibilidad",
+      "url_original": "https://lnkd.in/eQB-SqFN",
+      "estado": "pendiente"
+    },
+    {
+      "id": "SOS-002",
+      "titulo": "Sustentabilidad: los desafíos desde Latinoamérica",
+      "tema": "Sostenibilidad",
+      "subcategoria": "Fundamentos de sostenibilidad",
+      "url_original": "https://lnkd.in/eas6MTjb",
+      "estado": "pendiente"
+    },
+    {
+      "id": "SOS-003",
+      "titulo": "Sustentabilidad y Economías Sociales",
+      "tema": "Sostenibilidad",
+      "subcategoria": "Fundamentos de sostenibilidad",
+      "url_original": "https://lnkd.in/e2d7B-6x",
+      "estado": "pendiente"
+    },
+    {
+      "id": "SOS-004",
+      "titulo": "Educación sobre cambio climático: agua y suelos",
+      "tema": "Sostenibilidad",
+      "subcategoria": "Cambio climático",
+      "url_original": "https://lnkd.in/esNUk3yP",
+      "estado": "pendiente"
+    },
+    {
+      "id": "SOS-005",
+      "titulo": "Educación sobre cambio climático: energía y huella ecológica",
+      "tema": "Sostenibilidad",
+      "subcategoria": "Cambio climático",
+      "url_original": "https://lnkd.in/eRCWpd6u",
+      "estado": "pendiente"
+    },
+    {
+      "id": "SOS-006",
+      "titulo": "Cambio climático en empresas de agua y saneamiento",
+      "tema": "Sostenibilidad",
+      "subcategoria": "Cambio climático",
+      "url_original": "https://lnkd.in/ec7AXtba",
+      "estado": "pendiente"
+    },
+    {
+      "id": "SOS-007",
+      "titulo": "Gestión del agua para las ciudades del futuro",
+      "tema": "Sostenibilidad",
+      "subcategoria": "Agua y saneamiento",
+      "url_original": "https://lnkd.in/epeJR8_4",
+      "estado": "pendiente"
+    },
+    {
+      "id": "SOS-008",
+      "titulo": "Saneamiento óptimo: un paradigma integral y sostenible",
+      "tema": "Sostenibilidad",
+      "subcategoria": "Agua y saneamiento",
+      "url_original": "https://lnkd.in/euVK6QQz",
+      "estado": "pendiente"
+    },
+    {
+      "id": "SOS-009",
+      "titulo": "El agua como un asunto estratégico en las organizaciones",
+      "tema": "Sostenibilidad",
+      "subcategoria": "Agua y saneamiento",
+      "url_original": "https://lnkd.in/efN8ycXu",
+      "estado": "pendiente"
+    },
+    {
+      "id": "SOS-010",
+      "titulo": "Infraestructura sostenible: una visión integral para el desarrollo",
+      "tema": "Sostenibilidad",
+      "subcategoria": "Infraestructura sostenible",
+      "url_original": "https://lnkd.in/e2qTpFZR",
+      "estado": "pendiente"
+    },
+    {
+      "id": "SOS-011",
+      "titulo": "Infraestructura sostenible en la agenda de desarrollo",
+      "tema": "Sostenibilidad",
+      "subcategoria": "Infraestructura sostenible",
+      "url_original": "https://lnkd.in/eyQGgpVC",
+      "estado": "pendiente"
+    },
+    {
+      "id": "SOS-012",
+      "titulo": "Programa especializado: infraestructura sostenible",
+      "tema": "Sostenibilidad",
+      "subcategoria": "Infraestructura sostenible",
+      "url_original": "https://lnkd.in/eTRC_Dgb",
+      "estado": "pendiente"
+    },
+    {
+      "id": "SOS-013",
+      "titulo": "Financiamiento en proyectos de infraestructura sostenible",
+      "tema": "Sostenibilidad",
+      "subcategoria": "Financiamiento y gasto público",
+      "url_original": "https://lnkd.in/eEV58g6H",
+      "estado": "pendiente"
+    },
+    {
+      "id": "SOS-014",
+      "titulo": "Clasificación del gasto público para un desarrollo resiliente y sostenible",
+      "tema": "Sostenibilidad",
+      "subcategoria": "Financiamiento y gasto público",
+      "url_original": "https://lnkd.in/dAVH4e6n",
+      "estado": "pendiente"
+    },
+    {
+      "id": "SOS-015",
+      "titulo": "SARAS en acción: gestión de riesgos ambientales y sociales",
+      "tema": "Sostenibilidad",
+      "subcategoria": "Gestión de riesgos ambientales y sociales",
+      "url_original": "https://lnkd.in/eyr2hgch",
+      "estado": "pendiente"
+    },
+    {
+      "id": "SOS-016",
+      "titulo": "Riesgos de desastres en proyectos de infraestructura",
+      "tema": "Sostenibilidad",
+      "subcategoria": "Gestión de riesgos ambientales y sociales",
+      "url_original": "https://lnkd.in/eq__DUcx",
+      "estado": "pendiente"
+    },
+    {
+      "id": "SOS-017",
+      "titulo": "Programa especializado: análisis de riesgos de desastres y cambio climático",
+      "tema": "Sostenibilidad",
+      "subcategoria": "Gestión de riesgos ambientales y sociales",
+      "url_original": "https://lnkd.in/e_FqWYXa",
+      "estado": "pendiente"
+    },
+    {
+      "id": "SOS-018",
+      "titulo": "Sostenibilidad en el entorno urbano: evaluación e impacto",
+      "tema": "Sostenibilidad",
+      "subcategoria": "Ciudades y vivienda",
+      "url_original": "https://lnkd.in/eeJRYny8",
+      "estado": "pendiente"
+    },
+    {
+      "id": "SOS-019",
+      "titulo": "¿Cómo planificar viviendas verdes y resilientes?",
+      "tema": "Sostenibilidad",
+      "subcategoria": "Ciudades y vivienda",
+      "url_original": "https://lnkd.in/d933Uib4",
+      "estado": "pendiente"
+    }
+  ]
 }
