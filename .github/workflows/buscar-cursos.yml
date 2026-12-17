@@ -2,6 +2,16 @@ name: Busqueda automatica de cursos
 
 on:
   workflow_dispatch:
+    inputs:
+      modo:
+        description: "Modo de ejecucion"
+        required: true
+        type: choice
+        default: depurar
+        options:
+          - depurar
+          - buscar_y_depurar
+
   schedule:
     - cron: '17 13 * * *'
 
@@ -28,40 +38,139 @@ jobs:
         with:
           python-version: '3.13'
 
+      - name: Verificar archivos Python
+        run: |
+          python -m py_compile scripts/buscar_cursos.py
+          python -m py_compile scripts/depurar_hallazgos.py
+
+      - name: Registrar estado anterior
+        id: anterior
+        run: |
+          python - <<'PY'
+          import json
+          import os
+          from pathlib import Path
+
+          archivo = Path("logs/hallazgos.json")
+          datos = json.loads(
+              archivo.read_text(encoding="utf-8")
+          ) if archivo.exists() else {}
+
+          estado = {
+              "visitas": sum(datos.get("visitas", {}).values()),
+              "candidatos": len(datos.get("candidatos", []))
+          }
+
+          ruta = Path(os.environ["RUNNER_TEMP"]) / "estado_anterior.json"
+          ruta.write_text(json.dumps(estado), encoding="utf-8")
+          PY
+
       - name: Ejecutar busqueda
+        id: busqueda
+        if: github.event_name == 'schedule' || inputs.modo == 'buscar_y_depurar'
+        continue-on-error: true
         run: python scripts/buscar_cursos.py
 
-      - name: Guardar hallazgos
+      - name: Depurar hallazgos
+        run: python scripts/depurar_hallazgos.py
+
+      - name: Guardar resultados
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add logs/hallazgos.json
+
+          git add logs/hallazgos.json logs/hallazgos_depurados.json
 
           if git diff --cached --quiet; then
             echo "No hay cambios nuevos."
           else
-            git commit -m "Actualizar hallazgos de cursos"
+            git commit -m "Actualizar y depurar hallazgos de cursos"
             git pull --rebase origin main
             git push origin main
           fi
 
-      - name: Verificar errores de busqueda
+      - name: Publicar resumen
+        env:
+          RESULTADO_BUSQUEDA: ${{ steps.busqueda.outcome }}
         run: |
           python - <<'PY'
           import json
+          import os
           from pathlib import Path
 
-          datos = json.loads(
-              Path("logs/hallazgos.json").read_text(
-                  encoding="utf-8"
-              )
+          bruto = json.loads(
+              Path("logs/hallazgos.json").read_text(encoding="utf-8")
           )
 
-          errores = datos.get("errores_ultima_ejecucion", [])
+          resumen = json.loads(
+              Path("logs/hallazgos_depurados.json").read_text(encoding="utf-8")
+          )["resumen"]
 
-          if errores:
-              print(errores)
+          anterior = json.loads(
+              (Path(os.environ["RUNNER_TEMP"]) / "estado_anterior.json").read_text(encoding="utf-8")
+          )
+
+          resultado = os.environ["RESULTADO_BUSQUEDA"]
+
+          intentos = sum(bruto.get("visitas", {}).values()) - anterior["visitas"]
+          nuevos = len(bruto.get("candidatos", [])) - anterior["candidatos"]
+          errores = bruto.get("errores_ultima_ejecucion", [])
+
+          fallo = False
+
+          if resultado == "skipped":
+              estado = "Depuracion completada sin buscar en internet"
+
+          elif resultado != "success":
+              estado = "Error al ejecutar el motor de busqueda"
+              fallo = True
+
+          elif intentos == 0:
+              estado = "No se realizo una nueva busqueda"
+
+              if errores:
+                  print("::warning::Busqueda aplazada o ya ejecutada")
+
+          elif errores and intentos <= len(errores):
+              estado = "Busqueda fallida en todas las fuentes intentadas"
+              fallo = True
+
+          elif errores:
+              estado = "Busqueda parcial: hay fuentes con errores"
+              print("::warning::Algunas fuentes no respondieron")
+
+          else:
+              estado = "Busqueda completada"
+
+          lineas = [
+              "# Dial de Cursos",
+              "",
+              "**Estado:** " + estado,
+              "",
+              "| Indicador | Total |",
+              "|---|---:|",
+              f"| Nuevos enlaces detectados | {nuevos} |",
+              f"| Enlaces acumulados | {resumen['originales']} |",
+              f"| Duplicados | {resumen['duplicados']} |",
+              f"| Descartados | {resumen['descartados']} |",
+              f"| Pendientes de verificacion | {resumen['pendientes_verificacion']} |"
+          ]
+
+          if errores and resultado != "skipped":
+              lineas += ["", "## Errores registrados"]
+
+              for error in errores:
+                  lineas.append("- " + str(error))
+
+          with open(
+              os.environ["GITHUB_STEP_SUMMARY"],
+              "a",
+              encoding="utf-8"
+          ) as archivo:
+              archivo.write("\n".join(lineas) + "\n")
+
+          print(estado)
+
+          if fallo:
               raise SystemExit(1)
-
-          print("Busqueda completada.")
           PY
