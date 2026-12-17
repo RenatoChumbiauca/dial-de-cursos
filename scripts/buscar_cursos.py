@@ -1,101 +1,120 @@
-import json
-import time
+import gzip
 import hashlib
+import json
 import re
+import time
+import unicodedata
+import xml.etree.ElementTree as ET
 
-from pathlib import Path
 from datetime import datetime, timezone
-from urllib.request import Request, urlopen
-from urllib.parse import (
-    urlencode, urlsplit, urlunsplit, unquote, parse_qsl
-)
+from pathlib import Path
+from urllib.parse import urlsplit, unquote
+from urllib.request import Request, build_opener, HTTPRedirectHandler
 from urllib.error import HTTPError, URLError
 
+from depurar_hallazgos import normalizar, clave_url
+
 RAIZ = Path(__file__).resolve().parents[1]
-FUENTES = RAIZ / "data" / "fuentes.json"
-HALLAZGOS = RAIZ / "logs" / "hallazgos.json"
+FUENTES = RAIZ / "data/fuentes.json"
+HALLAZGOS = RAIZ / "logs/hallazgos.json"
 
-INDICE = "https://index.commoncrawl.org/collinfo.json"
-
-FUENTES_POR_DIA = 3
+MOTOR = "catalogos_oficiales_v1"
 MAXIMO_POR_FUENTE = 25
+FUENTES_POR_DIA = 3
+MAX_XML = 16_000_000
+MAX_DOCUMENTOS = 3
 
-PATRONES = {
-    "GEN-001": [
-        "www.coursera.org/learn/*",
-        "www.coursera.org/es/learn/*"
-    ],
-    "GEN-002": [
-        "www.edx.org/learn/*",
-        "www.edx.org/course/*"
-    ],
-    "GEN-003": ["www.futurelearn.com/courses/*"],
-    "GEN-004": ["www.open.edu/openlearn/*"],
-    "GEN-005": ["www.santanderopenacademy.com/es/courses/*"],
-    "GEN-006": ["www.udemy.com/course/*"],
-    "MKT-001": ["academy.hubspot.com/es/courses/*"],
-    "MKT-002": ["skillshop.withgoogle.com/*"],
-    "MKT-003": ["www.facebook.com/business/learn/*"],
-    "MKT-004": ["www.semrush.com/academy/courses/*"],
-    "IA-001": ["course.elementsofai.com/*"],
-    "IA-002": [
-        "learn.microsoft.com/es-es/training/modules/*",
-        "learn.microsoft.com/es-es/training/paths/*"
-    ],
-    "IA-003": ["skillsbuild.org/*"],
-    "IA-004": ["skillbuilder.aws/learn/*"],
-    "IA-005": ["www.kaggle.com/learn/*"],
-    "IA-006": ["academy.openai.com/pages/*"],
-    "SOS-001": ["www.learningfornature.org/es/courses/*"],
-    "SOS-002": ["aulavirtual.iadb.org/course/*"],
-    "SOS-003": ["unccelearn.org/course/*"],
-    "SOS-004": ["elearning.fao.org/course/*"],
-    "SOS-005": ["elearning.unep.org/course/*"],
-    "REF-001": ["www.classcentral.com/course/*"]
-}
+CATALOGOS = [
+    {
+        "id": "MKT-001",
+        "indice": "https://academy.hubspot.com/sitemap.xml",
+        "host": "academy.hubspot.com",
+        "ruta": r"^/es/courses/[^/]+/?$",
+        "espera": 10,
+        "tipo": "sitemap"
+    },
+    {
+        "id": "MKT-004",
+        "indice": "https://es.semrush.com/academy/sitemap.xml",
+        "host": "es.semrush.com",
+        "ruta": r"^/academy/courses/[^/]+/?$",
+        "espera": 20,
+        "tipo": "sitemap"
+    },
+    {
+        "id": "GEN-004",
+        "indice": "https://www.open.edu/openlearn/rss/try-content",
+        "host": "www.open.edu",
+        "ruta": r"^/openlearn/.+",
+        "espera": 10,
+        "tipo": "rss"
+    },
+    {
+        "id": "GEN-001",
+        "indice": "https://www.coursera.org/sitemap.xml",
+        "host": "www.coursera.org",
+        "ruta": r"^/(?:es/)?learn/[^/]+/?$",
+        "espera": 10,
+        "tipo": "sitemap"
+    },
+    {
+        "id": "GEN-002",
+        "indice": "https://www.edx.org/sitemap.xml",
+        "host": "www.edx.org",
+        "ruta": r"^/(?:es/)?(?:learn/[^/]+/[^/]+|course/[^/]+)/?$",
+        "espera": 10,
+        "tipo": "sitemap"
+    },
+    {
+        "id": "GEN-003",
+        "indice": "https://www.futurelearn.com/sitemap.xml",
+        "host": "www.futurelearn.com",
+        "ruta": r"^/courses/[^/]+/?$",
+        "espera": 10,
+        "tipo": "sitemap"
+    }
+]
 
-PALABRAS_CLAVE = {
+CLAVES = {
     "Marketing digital": [
-        "marketing", "branding", "publicidad",
-        "advertising", "seo", "ecommerce",
-        "comunicacion", "consumer", "social-media",
-        "digital-marketing", "analytics",
-        "customer", "ventas", "sales"
+        "marketing", "redes sociales", "social media",
+        "inbound", "seo", "sem", "publicidad",
+        "advertising", "branding", "ecommerce",
+        "email", "content", "contenidos",
+        "lead generation", "customer", "ventas"
     ],
     "Inteligencia Artificial": [
-        "inteligencia-artificial",
-        "artificial-intelligence",
-        "machine-learning", "deep-learning",
-        "generative-ai", "genai", "chatgpt",
-        "prompt", "automation", "automatizacion",
-        "python", "copilot", "ai", "ia"
+        "inteligencia artificial", "artificial intelligence",
+        "generative ai", "machine learning",
+        "deep learning", "chatgpt", "prompt",
+        "copilot", "ai", "ia", "natural language"
     ],
     "Sostenibilidad": [
-        "sostenibilidad", "sustentabilidad",
-        "sustainability", "sustainable",
-        "climate", "climatico", "esg",
-        "circular", "environment", "ambiental",
-        "biodiversidad", "biodiversity",
-        "water", "agua", "energia", "carbon",
-        "desarrollo-sostenible"
+        "sustainability", "sustainable", "sostenibilidad",
+        "sustentabilidad", "climate", "climatico",
+        "environment", "ambiental", "biodiversity",
+        "biodiversidad", "circular", "carbon",
+        "agua", "water", "esg", "renewable"
     ]
 }
 
+NO_CURSOS = {
+    "marketing", "sales", "service", "seo",
+    "content", "content-marketing", "all", "free",
+    "certification", "certifications", "webinars"
+}
 
-def leer_json(ruta, defecto):
+
+def leer(ruta, defecto):
     if ruta.exists():
         return json.loads(
             ruta.read_text(encoding="utf-8")
         )
-
     return defecto
 
 
-def guardar_json(ruta, datos):
-    ruta.parent.mkdir(
-        parents=True,
-        exist_ok=True
-    )
+def guardar(ruta, datos):
+    ruta.parent.mkdir(parents=True, exist_ok=True)
 
     temporal = ruta.with_suffix(".tmp")
 
@@ -104,195 +123,395 @@ def guardar_json(ruta, datos):
             datos,
             ensure_ascii=False,
             indent=2
-        ),
+        ) + "\n",
         encoding="utf-8"
     )
 
     temporal.replace(ruta)
 
 
-def obtener(url):
+def url_permitida(url, host):
+    partes = urlsplit(url)
+
+    return (
+        partes.scheme == "https"
+        and partes.hostname == host
+        and partes.username is None
+        and partes.password is None
+        and partes.port in (None, 443)
+    )
+
+
+class RedireccionSegura(HTTPRedirectHandler):
+
+    def __init__(self, host):
+        self.host = host
+
+    def redirect_request(
+        self, req, fp, code, msg, headers, newurl
+    ):
+
+        if not url_permitida(newurl, self.host):
+            raise ValueError(
+                "Redireccion fuera del dominio oficial"
+            )
+
+        return super().redirect_request(
+            req, fp, code, msg, headers, newurl
+        )
+
+
+def descargar_xml(url, host):
+
+    if not url_permitida(url, host):
+        raise ValueError(
+            "URL fuera del dominio oficial"
+        )
+
     solicitud = Request(
         url,
         headers={
-            "User-Agent": "DialDeCursos/1.0"
+            "User-Agent": "DialDeCursos/2.0",
+            "Accept": "application/xml,text/xml,application/rss+xml,*/*"
         }
     )
 
-    with urlopen(
+    opener = build_opener(
+        RedireccionSegura(host)
+    )
+
+    with opener.open(
         solicitud,
-        timeout=45
+        timeout=30
     ) as respuesta:
 
-        contenido = respuesta.read(8000001)
+        datos = respuesta.read(MAX_XML + 1)
 
-        if len(contenido) > 8000000:
-            raise ValueError(
-                "Respuesta demasiado grande"
-            )
-
-        return contenido.decode("utf-8")
-
-
-def normalizar_url(url):
-    partes = urlsplit(url)
-
-    if partes.scheme not in ("http", "https"):
-        return ""
-
-    if not partes.hostname:
-        return ""
-
-    parametros = [
-        (clave, valor)
-        for clave, valor in parse_qsl(
-            partes.query,
-            keep_blank_values=True
+    if len(datos) > MAX_XML:
+        raise ValueError(
+            "Indice demasiado grande"
         )
-        if not clave.lower().startswith("utm_")
-        and clave not in ("fbclid", "gclid")
-    ]
 
-    return urlunsplit((
-        partes.scheme,
-        partes.netloc.lower(),
-        partes.path.rstrip("/"),
-        urlencode(sorted(parametros)),
-        ""
-    ))
+    if datos.startswith(b"\x1f\x8b"):
+        import io
 
+        with gzip.GzipFile(
+            fileobj=io.BytesIO(datos)
+        ) as archivo:
 
-def extraer_urls(datos):
-    urls = set()
+            datos = archivo.read(MAX_XML + 1)
 
-    if isinstance(datos, dict):
+    if len(datos) > MAX_XML:
+        raise ValueError(
+            "XML descomprimido demasiado grande"
+        )
 
-        for valor in datos.values():
-            urls.update(
-                extraer_urls(valor)
-            )
+    if (
+        b"<!DOCTYPE" in datos.upper()
+        or b"<!ENTITY" in datos.upper()
+    ):
+        raise ValueError(
+            "XML con declaraciones no admitidas"
+        )
 
-    elif isinstance(datos, list):
-
-        for valor in datos:
-            urls.update(
-                extraer_urls(valor)
-            )
-
-    elif isinstance(datos, str):
-
-        if datos.startswith(
-            ("https://", "http://")
-        ):
-
-            url = normalizar_url(datos)
-
-            if url:
-                urls.add(url)
-
-    return urls
+    return ET.fromstring(datos)
 
 
-def clasificar(url, categorias):
-    texto = unquote(
-        urlsplit(url).path
-    ).lower()
+def texto_simple(texto):
 
-    coincidencias = []
+    texto = unicodedata.normalize(
+        "NFD", texto.lower()
+    )
+
+    texto = "".join(
+        x for x in texto
+        if unicodedata.category(x) != "Mn"
+    )
+
+    return re.sub(
+        r"[^a-z0-9]+", " ", texto
+    ).strip()
+
+
+def clasificar(url, titulo, categorias):
+
+    texto = texto_simple(
+        unquote(urlsplit(url).path)
+        + " "
+        + (titulo or "")
+    )
+
+    puntuaciones = []
 
     for categoria in categorias:
 
-        palabras = PALABRAS_CLAVE.get(
-            categoria, []
+        puntos = sum(
+            bool(re.search(
+                r"\b" + re.escape(palabra) + r"\b",
+                texto
+            ))
+            for palabra in CLAVES.get(categoria, [])
         )
 
-        puntuacion = sum(
-            bool(
-                re.search(
-                    r"(?<![a-z0-9])"
-                    + re.escape(palabra)
-                    + r"(?![a-z0-9])",
-                    texto
-                )
-            )
-            for palabra in palabras
-        )
-
-        if puntuacion > 0:
-            coincidencias.append(
-                (puntuacion, categoria)
+        if puntos:
+            puntuaciones.append(
+                (puntos, categoria)
             )
 
-    if coincidencias:
-        return max(coincidencias)[1]
-
-    if len(categorias) == 1:
-        return categorias[0]
+    if puntuaciones:
+        return max(puntuaciones)[1]
 
     return None
 
 
-def consultar_indice(api, patron, visita):
+def procesar_xml(raiz, tipo):
 
-    parametros = {
-        "url": patron,
-        "output": "json",
-        "pageSize": 1,
-        "showNumPages": "true"
-    }
+    nombre = raiz.tag.split("}")[-1].lower()
 
-    try:
+    enlaces = []
+    indices = []
 
-        informacion = json.loads(
-            obtener(
-                api + "?" + urlencode(parametros)
-            )
+    if tipo == "rss" and nombre == "rss":
+
+        for item in raiz.findall(".//item"):
+
+            enlace = item.findtext("link")
+            titulo = item.findtext("title")
+
+            if enlace:
+                enlaces.append(
+                    (enlace.strip(), titulo)
+                )
+
+        return indices, enlaces
+
+    if tipo == "rss" and nombre == "feed":
+
+        for item in raiz.findall("{*}entry"):
+
+            titulo = item.findtext("{*}title")
+
+            for link in item.findall("{*}link"):
+
+                if link.get("rel", "alternate") == "alternate":
+
+                    enlace = link.get("href")
+
+                    if enlace:
+                        enlaces.append(
+                            (enlace.strip(), titulo)
+                        )
+
+                    break
+
+        return indices, enlaces
+
+    if nombre == "sitemapindex":
+
+        for item in raiz.findall("{*}sitemap"):
+
+            enlace = item.findtext("{*}loc")
+
+            if enlace:
+                indices.append(enlace.strip())
+
+    elif nombre == "urlset":
+
+        for item in raiz.findall("{*}url"):
+
+            enlace = item.findtext("{*}loc")
+
+            if enlace:
+                enlaces.append(
+                    (enlace.strip(), None)
+                )
+
+    else:
+        raise ValueError(
+            "Formato de indice no reconocido"
         )
 
-    except HTTPError as error:
+    return indices, enlaces
 
-        if error.code == 404:
-            return []
 
-        raise
+def consultar_catalogo(fuente, visita):
 
-    paginas = int(
-        informacion.get("pages", 0)
+    cola = [fuente["indice"]]
+    vistos = set()
+    enlaces = []
+
+    while cola and len(vistos) < MAX_DOCUMENTOS:
+
+        url = cola.pop(0)
+
+        if url in vistos:
+            continue
+
+        if vistos:
+            time.sleep(fuente["espera"])
+
+        vistos.add(url)
+
+        raiz = descargar_xml(
+            url, fuente["host"]
+        )
+
+        indices, encontrados = procesar_xml(
+            raiz, fuente["tipo"]
+        )
+
+        enlaces.extend(encontrados)
+
+        indices = sorted({
+            x for x in indices
+            if url_permitida(x, fuente["host"])
+            and x not in vistos
+        })
+
+        prioritarios = [
+            x for x in indices
+            if re.search(
+                r"course|learn|academy|curso|spanish|[-_/]es[-_/.]",
+                x.lower()
+            )
+        ]
+
+        grupo = prioritarios or indices
+
+        if grupo:
+
+            offset = (visita * 2) % len(grupo)
+
+            cola.extend(
+                grupo[offset:] + grupo[:offset]
+            )
+
+    return enlaces
+
+
+def claves_existentes(registro):
+
+    existentes = set()
+
+    documentos = [
+        registro.get("candidatos", []),
+
+        leer(
+            RAIZ / "data/cursos.json", {}
+        ).get("cursos", []),
+
+        leer(
+            RAIZ / "data/pendientes.json", {}
+        ).get("candidatos", [])
+    ]
+
+    for items in documentos:
+
+        for item in items:
+
+            url = normalizar(
+                item.get("url")
+            )
+
+            if url:
+                existentes.add(
+                    clave_url(url)
+                )
+
+    return existentes
+
+
+def agregar(
+    registro, fuente, resultados, existentes, hoy
+):
+
+    lista = []
+
+    for original, titulo in resultados:
+
+        if not url_permitida(
+            original, fuente["host"]
+        ):
+            continue
+
+        url = normalizar(original)
+
+        if not url:
+            continue
+
+        ruta = urlsplit(url).path
+
+        if not re.fullmatch(
+            fuente["ruta"], ruta
+        ):
+            continue
+
+        slug = ruta.rstrip("/").split("/")[-1].lower()
+
+        if (
+            fuente["id"] in ("MKT-001", "MKT-004")
+            and slug in NO_CURSOS
+            and slug != "content-marketing"
+        ):
+            continue
+
+        tema = clasificar(
+            url, titulo, fuente["categorias"]
+        )
+
+        if not tema:
+            continue
+
+        lista.append(
+            (url, titulo, tema)
+        )
+
+    lista.sort(
+        key=lambda item: (
+            not (
+                "/es/" in item[0]
+                or "es.semrush.com" in item[0]
+            ),
+            item[0]
+        )
     )
 
-    if paginas == 0:
-        return []
+    nuevos = 0
 
-    time.sleep(6)
+    for url, titulo, tema in lista:
 
-    consulta = [
-        ("url", patron),
-        ("output", "json"),
-        ("pageSize", "1"),
-        ("page", str(visita % paginas)),
-        ("filter", "status:200"),
-        ("filter", "mime:text/html"),
-        ("limit", "1200")
-    ]
+        clave = clave_url(url)
 
-    try:
+        if clave in existentes:
+            continue
 
-        contenido = obtener(
-            api + "?" + urlencode(consulta)
-        )
+        codigo = hashlib.sha256(
+            url.encode("utf-8")
+        ).hexdigest()[:12]
 
-    except HTTPError as error:
+        registro["candidatos"].append({
+            "id": "HAL-" + codigo,
+            "titulo": titulo,
+            "url": url,
+            "fuente": fuente["nombre"],
+            "categoria_propuesta": tema,
+            "fecha_deteccion": hoy,
+            "metodo": "catalogo_oficial",
+            "fecha_archivo": null if False else None,
+            "estado": "pendiente_verificacion",
+            "gratuidad_verificada": False,
+            "certificado_verificado": False,
+            "vigencia_verificada": False,
+            "publicado": False
+        })
 
-        if error.code == 404:
-            return []
+        existentes.add(clave)
+        nuevos += 1
 
-        raise
+        if nuevos >= MAXIMO_POR_FUENTE:
+            break
 
-    return [
-        json.loads(linea)
-        for linea in contenido.splitlines()
-        if linea.strip()
-    ]
+    return nuevos
 
 
 def ejecutar():
@@ -301,96 +520,53 @@ def ejecutar():
         timezone.utc
     ).date().isoformat()
 
-    configuracion = leer_json(
-        FUENTES,
-        {}
-    )
+    configuracion = leer(FUENTES, {})
+
+    habilitadas = {
+        f["id"]: f
+        for f in configuracion.get("fuentes", [])
+        if f.get("habilitada", False)
+    }
 
     fuentes = [
-        fuente
-        for fuente in configuracion.get(
-            "fuentes", []
-        )
-        if fuente.get("habilitada", False)
+        {**habilitadas[c["id"]], **c}
+        for c in CATALOGOS
+        if c["id"] in habilitadas
     ]
 
     if not fuentes:
         raise SystemExit(
-            "No hay fuentes habilitadas."
+            "No hay catalogos oficiales habilitados."
         )
 
-    registro = leer_json(
-        HALLAZGOS,
-        {
-            "version": 2,
-            "ultima_actualizacion": None,
-            "cursor": 0,
-            "visitas": {},
-            "candidatos": []
-        }
-    )
-
-    errores_anteriores = registro.get(
-        "errores_ultima_ejecucion",
-        []
-    )
+    registro = leer(HALLAZGOS, {
+        "version": 2,
+        "candidatos": [],
+        "visitas": {},
+        "cursor": 0
+    })
 
     if (
-        registro.get("ultima_ejecucion") == hoy
-        and not errores_anteriores
+        registro.get("motor") == MOTOR
+        and registro.get("ultima_ejecucion") == hoy
     ):
         print(
-            "Ya se realizó la búsqueda de hoy."
+            "Los catalogos oficiales ya se consultaron hoy."
         )
         return
 
-    if registro.get("ultima_ejecucion") == hoy:
-
-        limite_detectado = any(
-            error.get("codigo") in (429, 503)
-            for error in errores_anteriores
-        )
-
-        if limite_detectado:
-            print(
-                "Servicio limitado temporalmente. "
-                "Se esperará hasta el siguiente día."
-            )
-            return
-
-    colecciones = json.loads(
-        obtener(INDICE)
-    )
-
-    coleccion = colecciones[0]
-    api = coleccion["cdx-api"]
-
-    existentes = extraer_urls(registro)
-
-    for nombre in (
-        "cursos.json",
-        "pendientes.json"
-    ):
-
-        existentes.update(
-            extraer_urls(
-                leer_json(
-                    RAIZ / "data" / nombre,
-                    {}
-                )
-            )
-        )
-
     cursor = registro.get(
-        "cursor", 0
+        "cursor_catalogos", 0
     ) % len(fuentes)
 
     visitas = registro.setdefault(
         "visitas", {}
     )
 
-    nuevos = 0
+    existentes = claves_existentes(registro)
+
     errores = []
+    nuevos = 0
 
     for i in range(
         min(FUENTES_POR_DIA, len(fuentes))
@@ -402,39 +578,41 @@ def ejecutar():
 
         identificador = fuente["id"]
 
-        patrones = PATRONES.get(
-            identificador,
-            [fuente["dominio"] + "/*"]
-        )
-
         visita = visitas.get(
             identificador, 0
         )
 
-        patron = patrones[
-            visita % len(patrones)
-        ]
-
         print(
-            "Consultando:",
-            fuente["nombre"]
+            "Consultando:", fuente["nombre"]
         )
-
-        time.sleep(6)
 
         try:
 
-            resultados = consultar_indice(
-                api,
-                patron,
-                visita // len(patrones)
+            resultados = consultar_catalogo(
+                fuente, visita
+            )
+
+            cantidad = agregar(
+                registro,
+                fuente,
+                resultados,
+                existentes,
+                hoy
+            )
+
+            nuevos += cantidad
+
+            print(
+                "Candidatos nuevos:", cantidad
             )
 
         except (
             HTTPError,
             URLError,
             TimeoutError,
-            ValueError
+            ValueError,
+            OSError,
+            ET.ParseError
         ) as error:
 
             codigo = (
@@ -449,94 +627,15 @@ def ejecutar():
                 "error": str(error)
             })
 
-            print(
-                "Error en:",
-                fuente["nombre"],
-                str(error)
-            )
-
-            registro["cursor"] = (
-                cursor + i + 1
-            ) % len(fuentes)
-
-            visitas[identificador] = visita + 1
-
-            if codigo in (429, 503):
-
-                print(
-                    "Límite temporal del servicio. "
-                    "Se detiene la búsqueda."
-                )
-
-                break
-
-            time.sleep(15)
-
-            continue
+            print("Error:", str(error))
 
         visitas[identificador] = visita + 1
 
-        registro["cursor"] = (
+        registro["cursor_catalogos"] = (
             cursor + i + 1
         ) % len(fuentes)
 
-        encontrados = 0
-
-        for resultado in resultados:
-
-            url = normalizar_url(
-                resultado.get("url", "")
-            )
-
-            if not url or url in existentes:
-                continue
-
-            categoria = clasificar(
-                url,
-                fuente.get("categorias", [])
-            )
-
-            if not categoria:
-                continue
-
-            codigo = hashlib.sha256(
-                url.encode("utf-8")
-            ).hexdigest()[:12]
-
-            candidato = {
-                "id": "HAL-" + codigo,
-                "titulo": None,
-                "url": url,
-                "fuente": fuente["nombre"],
-                "categoria_propuesta": categoria,
-                "fecha_deteccion": hoy,
-                "metodo": "common_crawl",
-                "fecha_archivo": resultado.get(
-                    "timestamp"
-                ),
-                "estado": "pendiente_verificacion",
-                "gratuidad_verificada": False,
-                "certificado_verificado": False,
-                "vigencia_verificada": False,
-                "publicado": False
-            }
-
-            registro["candidatos"].append(
-                candidato
-            )
-
-            existentes.add(url)
-
-            nuevos += 1
-            encontrados += 1
-
-            if encontrados >= MAXIMO_POR_FUENTE:
-                break
-
-        print(
-            "Candidatos encontrados:",
-            encontrados
-        )
+    registro["motor"] = MOTOR
 
     registro["ultima_ejecucion"] = hoy
 
@@ -544,33 +643,20 @@ def ejecutar():
         datetime.now(timezone.utc).isoformat()
     )
 
-    registro["ultima_coleccion"] = (
-        coleccion["id"]
-    )
+    registro["ultima_coleccion"] = None
 
-    registro["errores_ultima_ejecucion"] = (
-        errores
-    )
+    registro["errores_ultima_ejecucion"] = errores
 
-    guardar_json(
-        HALLAZGOS,
-        registro
-    )
+    guardar(HALLAZGOS, registro)
 
-    print(
-        "Nuevos candidatos:",
-        nuevos
-    )
+    print("Nuevos candidatos:", nuevos)
 
     print(
         "Total acumulado:",
         len(registro["candidatos"])
     )
 
-    print(
-        "Errores:",
-        len(errores)
-    )
+    print("Errores:", len(errores))
 
 
 if __name__ == "__main__":
