@@ -1,0 +1,176 @@
+{
+  "version": 2,
+  "ultima_actualizacion": "2026-12-17",
+  "configuracion": {
+    "frecuencia": "diaria",
+    "idioma_prioritario": "Español",
+    "metodo": "busqueda_indexada",
+    "busqueda_abierta": true,
+    "rastreo_directo": false,
+    "verificar_gratuidad": true,
+    "verificar_certificado": true,
+    "verificar_vigencia": true,
+    "evitar_duplicados": true,
+    "publicacion_automatica": false
+  },
+  "fuentes": [
+    {
+      "id": "GEN-001",
+      "nombre": "Coursera",
+      "dominio": "coursera.org",
+      "categorias": ["Marketing digital", "Inteligencia Artificial", "Sostenibilidad"],
+      "habilitada": true
+    },
+    {
+      "id": "GEN-002",
+      "nombre": "edX",
+      "dominio": "edx.org",
+      "categorias": ["Marketing digital", "Inteligencia Artificial", "Sostenibilidad"],
+      "habilitada": true
+    },
+    {
+      "id": "GEN-003",
+      "nombre": "FutureLearn",
+      "dominio": "futurelearn.com",
+      "categorias": ["Marketing digital", "Inteligencia Artificial", "Sostenibilidad"],
+      "habilitada": true
+    },
+    {
+      "id": "GEN-004",
+      "nombre": "OpenLearn",
+      "dominio": "open.edu",
+      "categorias": ["Marketing digital", "Inteligencia Artificial", "Sostenibilidad"],
+      "habilitada": true
+    },
+    {
+      "id": "GEN-005",
+      "nombre": "Santander Open Academy",
+      "dominio": "santanderopenacademy.com",
+      "categorias": ["Marketing digital", "Inteligencia Artificial", "Sostenibilidad"],
+      "habilitada": true
+    },
+    {
+      "id": "GEN-006",
+      "nombre": "Udemy",
+      "dominio": "udemy.com",
+      "categorias": ["Marketing digital", "Inteligencia Artificial", "Sostenibilidad"],
+      "habilitada": true
+    },
+    {
+      "id": "MKT-001",
+      "nombre": "HubSpot Academy",
+      "dominio": "academy.hubspot.com",
+      "categorias": ["Marketing digital"],
+      "habilitada": true
+    },
+    {
+      "id": "MKT-002",
+      "nombre": "Google Skillshop",
+      "dominio": "skillshop.withgoogle.com",
+      "categorias": ["Marketing digital"],
+      "habilitada": true
+    },
+    {
+      "id": "MKT-003",
+      "nombre": "Meta Blueprint",
+      "dominio": "facebook.com",
+      "ruta_busqueda": "/business/learn",
+      "categorias": ["Marketing digital"],
+      "habilitada": true
+    },
+    {
+      "id": "MKT-004",
+      "nombre": "Semrush Academy",
+      "dominio": "semrush.com",
+      "ruta_busqueda": "/academy",
+      "categorias": ["Marketing digital"],
+      "habilitada": true
+    },
+    {
+      "id": "IA-001",
+      "nombre": "Elements of AI",
+      "dominio": "elementsofai.com",
+      "categorias": ["Inteligencia Artificial"],
+      "habilitada": true
+    },
+    {
+      "id": "IA-002",
+      "nombre": "Microsoft Learn",
+      "dominio": "learn.microsoft.com",
+      "categorias": ["Inteligencia Artificial"],
+      "habilitada": true
+    },
+    {
+      "id": "IA-003",
+      "nombre": "IBM SkillsBuild",
+      "dominio": "skillsbuild.org",
+      "categorias": ["Inteligencia Artificial"],
+      "habilitada": true
+    },
+    {
+      "id": "IA-004",
+      "nombre": "AWS Skill Builder",
+      "dominio": "skillbuilder.aws",
+      "categorias": ["Inteligencia Artificial"],
+      "habilitada": true
+    },
+    {
+      "id": "IA-005",
+      "nombre": "Kaggle Learn",
+      "dominio": "kaggle.com",
+      "ruta_busqueda": "/learn",
+      "categorias": ["Inteligencia Artificial"],
+      "habilitada": true
+    },
+    {
+      "id": "IA-006",
+      "nombre": "OpenAI Academy",
+      "dominio": "academy.openai.com",
+      "categorias": ["Inteligencia Artificial"],
+      "habilitada": true
+    },
+    {
+      "id": "SOS-001",
+      "nombre": "Learning for Nature",
+      "dominio": "learningfornature.org",
+      "categorias": ["Sostenibilidad"],
+      "habilitada": true
+    },
+    {
+      "id": "SOS-002",
+      "nombre": "Academia BID",
+      "dominio": "aulavirtual.iadb.org",
+      "categorias": ["Sostenibilidad"],
+      "habilitada": true
+    },
+    {
+      "id": "SOS-003",
+      "nombre": "UN CC e-Learn",
+      "dominio": "unccelearn.org",
+      "categorias": ["Sostenibilidad"],
+      "habilitada": true
+    },
+    {
+      "id": "SOS-004",
+      "nombre": "FAO eLearning Academy",
+      "dominio": "elearning.fao.org",
+      "categorias": ["Sostenibilidad"],
+      "habilitada": true
+    },
+    {
+      "id": "SOS-005",
+      "nombre": "UNEP eLearning",
+      "dominio": "elearning.unep.org",
+      "categorias": ["Sostenibilidad"],
+      "habilitada": true
+    },
+    {
+      "id": "REF-001",
+      "nombre": "Class Central",
+      "dominio": "classcentral.com",
+      "tipo": "buscador_secundario",
+      "categorias": ["Marketing digital", "Inteligencia Artificial", "Sostenibilidad"],
+      "habilitada": true
+    }
+  ]
+}
