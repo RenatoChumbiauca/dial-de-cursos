@@ -1,0 +1,236 @@
+{
+  "version": 1,
+  "fecha_verificacion": "2026-12-17",
+  "metodo": "Revision de fichas oficiales",
+  "validez_dias": 7,
+  "condiciones_comunes": {
+    "idioma": "Inglés",
+    "gratuidad": "Gratis para auditar",
+    "certificado_incluido": false,
+    "publicacion_automatica": false
+  },
+  "verificaciones": [
+    {
+      "id": "HAL-68820c248a9d",
+      "titulo": "Sustainable Food Systems: A Mediterranean Perspective",
+      "proveedor": "SDG Academy - edX",
+      "tema": "Sostenibilidad",
+      "subcategoria": "Sistemas alimentarios sostenibles",
+      "nivel": "Intermedio",
+      "duracion": "10 semanas",
+      "estado": "aprobado",
+      "url": "https://www.edx.org/learn/agriculture/sdg-academy-sustainable-food-systems-a-mediterranean-perspective"
+    },
+    {
+      "id": "HAL-10a2898c647b",
+      "titulo": "Artificial Intelligence Ethics",
+      "proveedor": "CodeSignal - edX",
+      "tema": "Inteligencia Artificial",
+      "subcategoria": "Ética de la IA",
+      "nivel": "Inicial",
+      "duracion": "1 semana",
+      "estado": "aprobado",
+      "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-artificial-intelligence-ethics"
+    },
+    {
+      "id": "HAL-55ac6f65caa3",
+      "titulo": "Building a 12-Factor Agents App in Python",
+      "proveedor": "CodeSignal - edX",
+      "tema": "Inteligencia Artificial",
+      "subcategoria": "Agentes de IA",
+      "nivel": "Avanzado",
+      "duracion": "4 semanas",
+      "estado": "aprobado",
+      "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-building-a-12-factor-agents-app-in-python"
+    },
+    {
+      "id": "HAL-b542901b027f",
+      "titulo": "Building a Chatbot with FastAPI and OpenAI",
+      "proveedor": "CodeSignal - edX",
+      "tema": "Inteligencia Artificial",
+      "subcategoria": "Chatbots",
+      "nivel": "Intermedio",
+      "duracion": "3 semanas",
+      "estado": "aprobado",
+      "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-building-a-chatbot-with-fastapi-and-openai"
+    },
+    {
+      "id": "HAL-4bea2736c137",
+      "titulo": "Building AI Agents with Custom Tools",
+      "proveedor": "CodeSignal - edX",
+      "tema": "Inteligencia Artificial",
+      "subcategoria": "Agentes de IA",
+      "nivel": "Intermedio",
+      "duracion": "2 semanas",
+      "estado": "aprobado",
+      "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-building-ai-agents-with-custom-tools"
+    },
+    {
+      "id": "HAL-d3127c085b6a",
+      "titulo": "Building Effective Agents with Claude in Python",
+      "proveedor": "CodeSignal - edX",
+      "tema": "Inteligencia Artificial",
+      "subcategoria": "Agentes de IA",
+      "nivel": "Intermedio",
+      "duracion": "3 semanas",
+      "estado": "aprobado",
+      "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-building-effective-agents-claude-python"
+    },
+    {
+      "id": "HAL-95c7fa0c2a75",
+      "titulo": "Building Effective Agents with Claude in TypeScript",
+      "proveedor": "CodeSignal - edX",
+      "tema": "Inteligencia Artificial",
+      "subcategoria": "Agentes de IA",
+      "nivel": "Intermedio",
+      "duracion": "2 semanas",
+      "estado": "aprobado",
+      "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-building-effective-agents-with-claude-in-typescript"
+    },
+    {
+      "id": "HAL-fef3054658c8",
+      "titulo": "Claude Agent SDK Mastery Journey in Python",
+      "proveedor": "CodeSignal - edX",
+      "tema": "Inteligencia Artificial",
+      "subcategoria": "Agentes de IA",
+      "nivel": "Avanzado",
+      "duracion": "3 semanas",
+      "estado": "aprobado",
+      "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-claude-agent-sdk-mastery-journey-in-python"
+    },
+    {
+      "id": "HAL-be45b0ef7a59",
+      "titulo": "Effective Prompt Engineering with Chat AI",
+      "proveedor": "CodeSignal - edX",
+      "tema": "Inteligencia Artificial",
+      "subcategoria": "Prompt engineering",
+      "nivel": "Inicial",
+      "duracion": "2 semanas",
+      "estado": "aprobado",
+      "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-effective-prompt-engineering-with-chat-ai"
+    },
+    {
+      "id": "HAL-89b9c79cd600",
+      "titulo": "Generative AI for Everyone",
+      "proveedor": "CodeSignal - edX",
+      "tema": "Inteligencia Artificial",
+      "subcategoria": "IA generativa",
+      "nivel": "Inicial",
+      "duracion": "2 semanas",
+      "estado": "aprobado",
+      "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-generative-ai-for-everyone"
+    },
+    {
+      "id": "HAL-7263eacbdadb",
+      "titulo": "Introduction to Natural Language Processing",
+      "proveedor": "CodeSignal - edX",
+      "tema": "Inteligencia Artificial",
+      "subcategoria": "Procesamiento del lenguaje natural",
+      "nivel": "Intermedio",
+      "duracion": "3 semanas",
+      "estado": "aprobado",
+      "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-introduction-to-natural-language-processing"
+    },
+    {
+      "id": "HAL-ae12c9e5b991",
+      "titulo": "Learning Claude Code Basics",
+      "proveedor": "CodeSignal - edX",
+      "tema": "Inteligencia Artificial",
+      "subcategoria": "Desarrollo asistido por IA",
+      "nivel": "Inicial",
+      "duracion": "1 semana",
+      "estado": "aprobado",
+      "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-learning-claude-code-basics"
+    },
+    {
+      "id": "HAL-75e2a6198e1c",
+      "titulo": "MCP Servers Made Easy with Python and OpenAI Agents",
+      "proveedor": "CodeSignal - edX",
+      "tema": "Inteligencia Artificial",
+      "subcategoria": "Agentes de IA",
+      "nivel": "Intermedio",
+      "duracion": "2 semanas",
+      "estado": "aprobado",
+      "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-mcp-servers-made-easy-with-python-and-openai-agents"
+    },
+    {
+      "id": "HAL-8b07e2f9931a",
+      "titulo": "Prompt Engineering for Everyone",
+      "proveedor": "CodeSignal - edX",
+      "tema": "Inteligencia Artificial",
+      "subcategoria": "Prompt engineering",
+      "nivel": "Inicial",
+      "duracion": "2 semanas",
+      "estado": "aprobado",
+      "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-prompt-engineering-for-everyone"
+    },
+    {
+      "id": "HAL-341943a5aa71",
+      "titulo": "Smart Analytics, Machine Learning, and AI on Google Cloud",
+      "proveedor": "Google Cloud - edX",
+      "tema": "Inteligencia Artificial",
+      "subcategoria": "Machine learning",
+      "nivel": "Inicial",
+      "duracion": "1 semana",
+      "estado": "aprobado",
+      "url": "https://www.edx.org/learn/artificial-intelligence/google-cloud-smart-analytics-machine-learning-and-ai-on-google-cloud"
+    },
+    {
+      "id": "HAL-72a6686b3c3a",
+      "titulo": "CS50's Introduction to Artificial Intelligence with Python",
+      "proveedor": "Harvard University - edX",
+      "tema": "Inteligencia Artificial",
+      "subcategoria": "Fundamentos de IA",
+      "nivel": "Inicial",
+      "duracion": "7 semanas",
+      "estado": "aprobado",
+      "url": "https://www.edx.org/learn/artificial-intelligence/harvard-university-cs50-s-introduction-to-artificial-intelligence-with-python"
+    },
+    {
+      "id": "HAL-8b7b0c46d210",
+      "titulo": "AI at Work: Tools, Workflows & Real-World Application",
+      "proveedor": "HP - edX",
+      "tema": "Inteligencia Artificial",
+      "subcategoria": "IA aplicada al trabajo",
+      "nivel": "Intermedio",
+      "duracion": "4 semanas",
+      "estado": "aprobado",
+      "url": "https://www.edx.org/learn/artificial-intelligence/hp-ai-at-work-tools-workflows-real-world-application"
+    },
+    {
+      "id": "HAL-6afbbdba92b7",
+      "titulo": "AI in Society: Ethics, Leadership, and the Road Ahead",
+      "proveedor": "HP - edX",
+      "tema": "Inteligencia Artificial",
+      "subcategoria": "Ética y liderazgo",
+      "nivel": "Intermedio",
+      "duracion": "3 semanas",
+      "estado": "aprobado",
+      "url": "https://www.edx.org/learn/artificial-intelligence/hp-ai-in-society-ethics-leadership-and-the-road-ahead"
+    },
+    {
+      "id": "HAL-b760ce7ffc34",
+      "titulo": "Marketing your Android apps",
+      "estado": "descartado",
+      "motivo": "Curso archivado"
+    },
+    {
+      "id": "HAL-0f2403af6ab6",
+      "titulo": "Artificial Intelligence (AI)",
+      "estado": "descartado",
+      "motivo": "Curso archivado"
+    },
+    {
+      "id": "HAL-aed19b4ef5b8",
+      "titulo": "Introduction to Generative AI",
+      "estado": "descartado",
+      "motivo": "Curso archivado"
+    },
+    {
+      "id": "HAL-068688e80359",
+      "titulo": "Google AI for Anyone",
+      "estado": "descartado",
+      "motivo": "Curso archivado"
+    }
+  ]
+}
