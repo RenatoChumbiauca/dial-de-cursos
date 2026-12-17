@@ -1,0 +1,10 @@
+
+{
+  "admitir_cupones": false,
+  "dias_nuevo": 14,
+  "idioma_prioritario": "Español",
+  "calidad_minima": "medio",
+  "verificar_cursos_semanalmente": true,
+  "retirar_cursos_no_verificados": true,
+  "publicar_cursos_de_prueba": true
+}
