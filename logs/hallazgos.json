@@ -1,17 +1,18 @@
 {
   "version": 2,
-  "ultima_actualizacion": "2026-12-17T18:45:10.904202+00:00",
+  "ultima_actualizacion": "2026-12-17T19:46:17.657973+00:00",
   "cursor": 9,
   "visitas": {
     "GEN-001": 1,
     "GEN-002": 1,
     "GEN-003": 1,
-    "GEN-004": 1,
+    "GEN-004": 2,
     "GEN-005": 1,
     "GEN-006": 1,
-    "MKT-001": 1,
+    "MKT-001": 2,
     "MKT-002": 1,
-    "MKT-003": 1
+    "MKT-003": 1,
+    "MKT-004": 1
   },
   "candidatos": [
     {
@@ -391,22 +392,19 @@
     }
   ],
   "ultima_ejecucion": "2026-12-17",
-  "ultima_coleccion": "CC-MAIN-2026-47",
+  "ultima_coleccion": null,
   "errores_ultima_ejecucion": [
     {
-      "fuente": "HubSpot Academy",
-      "codigo": 504,
-      "error": "HTTP Error 504: Gateway Time-out"
+      "fuente": "Semrush Academy",
+      "codigo": null,
+      "error": "Redireccion fuera del dominio oficial"
     },
     {
-      "fuente": "Google Skillshop",
-      "codigo": 504,
-      "error": "HTTP Error 504: Gateway Time-out"
-    },
-    {
-      "fuente": "Meta Blueprint",
-      "codigo": 504,
-      "error": "HTTP Error 504: Gateway Time-out"
+      "fuente": "OpenLearn",
+      "codigo": 403,
+      "error": "HTTP Error 403: Forbidden"
     }
-  ]
+  ],
+  "cursor_catalogos": 3,
+  "motor": "catalogos_oficiales_v1"
 }
