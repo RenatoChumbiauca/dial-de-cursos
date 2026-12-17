@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "ultima_actualizacion": "2026-12-17T14:27:19.129005+00:00",
+  "cursor": 0,
+  "visitas": {},
+  "candidatos": [],
+  "ultima_ejecucion": "2026-12-17",
+  "ultima_coleccion": "CC-MAIN-2026-47",
+  "errores_ultima_ejecucion": [
+    {
+      "fuente": "Coursera",
+      "error": "HTTP Error 504: Gateway Time-out"
+    }
+  ]
+}
