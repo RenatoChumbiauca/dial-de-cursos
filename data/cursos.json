@@ -4,6 +4,121 @@
   "modo": "produccion",
   "cursos": [
     {
+      "id": "MKT-HUB-001",
+      "titulo": "Marketing digital",
+      "proveedor": "HubSpot Academy",
+      "url": "https://academy.hubspot.com/es/courses/digital-marketing",
+      "tema": "Marketing digital",
+      "subcategoria": "Fundamentos de marketing digital",
+      "idioma": "Español",
+      "nivel": "Inicial",
+      "duracion": "5 h 45 min",
+      "gratuidad": "Gratis con certificado",
+      "perfil_sugerido": "Profesional",
+      "descripcion": "Fundamentos de estrategia digital, SEO, redes sociales, contenidos y medición de resultados.",
+      "fecha_incorporacion": "2026-12-17",
+      "ultima_verificacion": "2026-12-17",
+      "origen": "Revisión editorial",
+      "senales": 1,
+      "fuentes_de_senal": ["HubSpot Academy"],
+      "puntaje_calidad": "medio",
+      "vence_el": null,
+      "verificado_en_pagina": true,
+      "es_prueba": false
+    },
+    {
+      "id": "MKT-HUB-002",
+      "titulo": "Marketing en redes sociales",
+      "proveedor": "HubSpot Academy",
+      "url": "https://academy.hubspot.com/es/courses/social-media",
+      "tema": "Marketing digital",
+      "subcategoria": "Redes sociales",
+      "idioma": "Español",
+      "nivel": null,
+      "duracion": "5 h 45 min",
+      "gratuidad": "Gratis con certificado",
+      "perfil_sugerido": "Profesional",
+      "descripcion": "Estrategia de redes sociales, gestión de comunidades, publicidad digital y evaluación de campañas.",
+      "fecha_incorporacion": "2026-12-17",
+      "ultima_verificacion": "2026-12-17",
+      "origen": "Revisión editorial",
+      "senales": 1,
+      "fuentes_de_senal": ["HubSpot Academy"],
+      "puntaje_calidad": "medio",
+      "vence_el": null,
+      "verificado_en_pagina": true,
+      "es_prueba": false
+    },
+    {
+      "id": "MKT-HUB-003",
+      "titulo": "Marketing de contenidos",
+      "proveedor": "HubSpot Academy",
+      "url": "https://academy.hubspot.com/es/courses/content-marketing",
+      "tema": "Marketing digital",
+      "subcategoria": "Content marketing",
+      "idioma": "Español",
+      "nivel": null,
+      "duracion": "9 h 6 min",
+      "gratuidad": "Gratis con certificado",
+      "perfil_sugerido": "Profesional",
+      "descripcion": "Planificación editorial, creación de contenidos, posicionamiento orgánico y captación de audiencias.",
+      "fecha_incorporacion": "2026-12-17",
+      "ultima_verificacion": "2026-12-17",
+      "origen": "Revisión editorial",
+      "senales": 1,
+      "fuentes_de_senal": ["HubSpot Academy"],
+      "puntaje_calidad": "medio",
+      "vence_el": null,
+      "verificado_en_pagina": true,
+      "es_prueba": false
+    },
+    {
+      "id": "MKT-HUB-004",
+      "titulo": "Email marketing",
+      "proveedor": "HubSpot Academy",
+      "url": "https://academy.hubspot.com/es/courses/email-marketing",
+      "tema": "Marketing digital",
+      "subcategoria": "Email marketing",
+      "idioma": "Español",
+      "nivel": null,
+      "duracion": "4 h 14 min",
+      "gratuidad": "Gratis con certificado",
+      "perfil_sugerido": "Profesional",
+      "descripcion": "Segmentación de contactos, personalización, automatización y evaluación de campañas de correo electrónico.",
+      "fecha_incorporacion": "2026-12-17",
+      "ultima_verificacion": "2026-12-17",
+      "origen": "Revisión editorial",
+      "senales": 1,
+      "fuentes_de_senal": ["HubSpot Academy"],
+      "puntaje_calidad": "medio",
+      "vence_el": null,
+      "verificado_en_pagina": true,
+      "es_prueba": false
+    },
+    {
+      "id": "MKT-HUB-005",
+      "titulo": "Inbound marketing",
+      "proveedor": "HubSpot Academy",
+      "url": "https://academy.hubspot.com/es/courses/inbound-marketing",
+      "tema": "Marketing digital",
+      "subcategoria": "Inbound marketing",
+      "idioma": "Español",
+      "nivel": null,
+      "duracion": "5 h 2 min",
+      "gratuidad": "Gratis con certificado",
+      "perfil_sugerido": "Profesional",
+      "descripcion": "Estrategias de atracción, nutrición y conversión de clientes potenciales mediante contenido y automatización.",
+      "fecha_incorporacion": "2026-12-17",
+      "ultima_verificacion": "2026-12-17",
+      "origen": "Revisión editorial",
+      "senales": 1,
+      "fuentes_de_senal": ["HubSpot Academy"],
+      "puntaje_calidad": "medio",
+      "vence_el": null,
+      "verificado_en_pagina": true,
+      "es_prueba": false
+    },
+    {
       "id": "SOS-010",
       "titulo": "Infraestructura sostenible: una visión integral para el desarrollo",
       "proveedor": "Banco Interamericano de Desarrollo (BID)",
@@ -20,9 +135,7 @@
       "ultima_verificacion": "2026-12-17",
       "origen": "Lista manual",
       "senales": 1,
-      "fuentes_de_senal": [
-        "Lista manual"
-      ],
+      "fuentes_de_senal": ["Lista manual"],
       "puntaje_calidad": "alto",
       "vence_el": null,
       "verificado_en_pagina": true,
@@ -45,9 +158,7 @@
       "ultima_verificacion": "2026-12-17",
       "origen": "Lista manual",
       "senales": 1,
-      "fuentes_de_senal": [
-        "Lista manual"
-      ],
+      "fuentes_de_senal": ["Lista manual"],
       "puntaje_calidad": "alto",
       "vence_el": null,
       "fecha_fin_edicion": "2027-12-17",
@@ -71,9 +182,7 @@
       "ultima_verificacion": "2026-12-17",
       "origen": "Búsqueda automática y revisión editorial",
       "senales": 1,
-      "fuentes_de_senal": [
-        "Ficha oficial del proveedor"
-      ],
+      "fuentes_de_senal": ["Ficha oficial del proveedor"],
       "puntaje_calidad": "medio",
       "vence_el": null,
       "verificado_en_pagina": true,
@@ -97,9 +206,7 @@
       "ultima_verificacion": "2026-12-17",
       "origen": "Búsqueda automática y revisión editorial",
       "senales": 1,
-      "fuentes_de_senal": [
-        "Ficha oficial del proveedor"
-      ],
+      "fuentes_de_senal": ["Ficha oficial del proveedor"],
       "puntaje_calidad": "medio",
       "vence_el": null,
       "verificado_en_pagina": true,
@@ -123,9 +230,7 @@
       "ultima_verificacion": "2026-12-17",
       "origen": "Búsqueda automática y revisión editorial",
       "senales": 1,
-      "fuentes_de_senal": [
-        "Ficha oficial del proveedor"
-      ],
+      "fuentes_de_senal": ["Ficha oficial del proveedor"],
       "puntaje_calidad": "medio",
       "vence_el": null,
       "verificado_en_pagina": true,
@@ -149,9 +254,7 @@
       "ultima_verificacion": "2026-12-17",
       "origen": "Búsqueda automática y revisión editorial",
       "senales": 1,
-      "fuentes_de_senal": [
-        "Ficha oficial del proveedor"
-      ],
+      "fuentes_de_senal": ["Ficha oficial del proveedor"],
       "puntaje_calidad": "medio",
       "vence_el": null,
       "verificado_en_pagina": true,
@@ -175,9 +278,7 @@
       "ultima_verificacion": "2026-12-17",
       "origen": "Búsqueda automática y revisión editorial",
       "senales": 1,
-      "fuentes_de_senal": [
-        "Ficha oficial del proveedor"
-      ],
+      "fuentes_de_senal": ["Ficha oficial del proveedor"],
       "puntaje_calidad": "medio",
       "vence_el": null,
       "verificado_en_pagina": true,
@@ -201,9 +302,7 @@
       "ultima_verificacion": "2026-12-17",
       "origen": "Búsqueda automática y revisión editorial",
       "senales": 1,
-      "fuentes_de_senal": [
-        "Ficha oficial del proveedor"
-      ],
+      "fuentes_de_senal": ["Ficha oficial del proveedor"],
       "puntaje_calidad": "medio",
       "vence_el": null,
       "verificado_en_pagina": true,
@@ -227,9 +326,7 @@
       "ultima_verificacion": "2026-12-17",
       "origen": "Búsqueda automática y revisión editorial",
       "senales": 1,
-      "fuentes_de_senal": [
-        "Ficha oficial del proveedor"
-      ],
+      "fuentes_de_senal": ["Ficha oficial del proveedor"],
       "puntaje_calidad": "medio",
       "vence_el": null,
       "verificado_en_pagina": true,
@@ -253,9 +350,7 @@
       "ultima_verificacion": "2026-12-17",
       "origen": "Búsqueda automática y revisión editorial",
       "senales": 1,
-      "fuentes_de_senal": [
-        "Ficha oficial del proveedor"
-      ],
+      "fuentes_de_senal": ["Ficha oficial del proveedor"],
       "puntaje_calidad": "medio",
       "vence_el": null,
       "verificado_en_pagina": true,
@@ -279,9 +374,7 @@
       "ultima_verificacion": "2026-12-17",
       "origen": "Búsqueda automática y revisión editorial",
       "senales": 1,
-      "fuentes_de_senal": [
-        "Ficha oficial del proveedor"
-      ],
+      "fuentes_de_senal": ["Ficha oficial del proveedor"],
       "puntaje_calidad": "medio",
       "vence_el": null,
       "verificado_en_pagina": true,
@@ -305,9 +398,7 @@
       "ultima_verificacion": "2026-12-17",
       "origen": "Búsqueda automática y revisión editorial",
       "senales": 1,
-      "fuentes_de_senal": [
-        "Ficha oficial del proveedor"
-      ],
+      "fuentes_de_senal": ["Ficha oficial del proveedor"],
       "puntaje_calidad": "medio",
       "vence_el": null,
       "verificado_en_pagina": true,
@@ -331,9 +422,7 @@
       "ultima_verificacion": "2026-12-17",
       "origen": "Búsqueda automática y revisión editorial",
       "senales": 1,
-      "fuentes_de_senal": [
-        "Ficha oficial del proveedor"
-      ],
+      "fuentes_de_senal": ["Ficha oficial del proveedor"],
       "puntaje_calidad": "medio",
       "vence_el": null,
       "verificado_en_pagina": true,
@@ -357,9 +446,7 @@
       "ultima_verificacion": "2026-12-17",
       "origen": "Búsqueda automática y revisión editorial",
       "senales": 1,
-      "fuentes_de_senal": [
-        "Ficha oficial del proveedor"
-      ],
+      "fuentes_de_senal": ["Ficha oficial del proveedor"],
       "puntaje_calidad": "medio",
       "vence_el": null,
       "verificado_en_pagina": true,
@@ -383,9 +470,7 @@
       "ultima_verificacion": "2026-12-17",
       "origen": "Búsqueda automática y revisión editorial",
       "senales": 1,
-      "fuentes_de_senal": [
-        "Ficha oficial del proveedor"
-      ],
+      "fuentes_de_senal": ["Ficha oficial del proveedor"],
       "puntaje_calidad": "medio",
       "vence_el": null,
       "verificado_en_pagina": true,
@@ -409,9 +494,7 @@
       "ultima_verificacion": "2026-12-17",
       "origen": "Búsqueda automática y revisión editorial",
       "senales": 1,
-      "fuentes_de_senal": [
-        "Ficha oficial del proveedor"
-      ],
+      "fuentes_de_senal": ["Ficha oficial del proveedor"],
       "puntaje_calidad": "medio",
       "vence_el": null,
       "verificado_en_pagina": true,
@@ -435,9 +518,7 @@
       "ultima_verificacion": "2026-12-17",
       "origen": "Búsqueda automática y revisión editorial",
       "senales": 1,
-      "fuentes_de_senal": [
-        "Ficha oficial del proveedor"
-      ],
+      "fuentes_de_senal": ["Ficha oficial del proveedor"],
       "puntaje_calidad": "medio",
       "vence_el": null,
       "verificado_en_pagina": true,
@@ -461,9 +542,7 @@
       "ultima_verificacion": "2026-12-17",
       "origen": "Búsqueda automática y revisión editorial",
       "senales": 1,
-      "fuentes_de_senal": [
-        "Ficha oficial del proveedor"
-      ],
+      "fuentes_de_senal": ["Ficha oficial del proveedor"],
       "puntaje_calidad": "medio",
       "vence_el": null,
       "verificado_en_pagina": true,
@@ -487,9 +566,7 @@
       "ultima_verificacion": "2026-12-17",
       "origen": "Búsqueda automática y revisión editorial",
       "senales": 1,
-      "fuentes_de_senal": [
-        "Ficha oficial del proveedor"
-      ],
+      "fuentes_de_senal": ["Ficha oficial del proveedor"],
       "puntaje_calidad": "medio",
       "vence_el": null,
       "verificado_en_pagina": true,
@@ -513,9 +590,7 @@
       "ultima_verificacion": "2026-12-17",
       "origen": "Búsqueda automática y revisión editorial",
       "senales": 1,
-      "fuentes_de_senal": [
-        "Ficha oficial del proveedor"
-      ],
+      "fuentes_de_senal": ["Ficha oficial del proveedor"],
       "puntaje_calidad": "medio",
       "vence_el": null,
       "verificado_en_pagina": true,
