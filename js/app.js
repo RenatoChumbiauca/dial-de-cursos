@@ -3,36 +3,37 @@
 
 /* =========================================
    DIAL DE CURSOS
-   Aplicación principal
+   Navegación simplificada
+   Marketing en SintonIA
    ========================================= */
 
 const CONFIG = {
   archivoCursos: "data/cursos.json",
   archivoAjustes: "data/ajustes.json",
+  cursosDestacados: 3,
   diasNuevo: 14
 };
 
 const ELEMENTOS = {
   busqueda: document.getElementById("search-input"),
   limpiarBusqueda: document.getElementById("clear-search"),
-  tema: document.getElementById("filter-topic"),
-  idioma: document.getElementById("filter-language"),
-  nivel: document.getElementById("filter-level"),
-  gratuidad: document.getElementById("filter-free"),
-  perfil: document.getElementById("filter-profile"),
-  proveedor: document.getElementById("filter-provider"),
-  orden: document.getElementById("sort-courses"),
+  categorias: document.querySelectorAll(".category-button"),
+  tituloCatalogo: document.getElementById("catalog-title"),
+  descripcionCatalogo: document.getElementById("catalog-description"),
+  etiquetaCatalogo: document.getElementById("catalog-eyebrow"),
   resultados: document.getElementById("results-count"),
   cursos: document.getElementById("courses-grid"),
+  avisoPruebas: document.getElementById("demo-notice"),
   vacio: document.getElementById("empty-state"),
   error: document.getElementById("error-state"),
-  avisoPruebas: document.getElementById("demo-notice"),
-  ultimaActualizacion: document.getElementById("last-update"),
+  verTodos: document.getElementById("show-all"),
   limpiarFiltros: document.getElementById("reset-filters"),
   reintentar: document.getElementById("retry-load")
 };
 
 let todosLosCursos = [];
+let categoriaActiva = "all";
+let mostrarCatalogoCompleto = false;
 let ajustes = {
   dias_nuevo: CONFIG.diasNuevo,
   publicar_cursos_de_prueba: true
@@ -54,32 +55,43 @@ async function iniciar() {
    ========================================= */
 
 function conectarEventos() {
-  ELEMENTOS.busqueda.addEventListener("input", filtrarCursos);
+
+  ELEMENTOS.busqueda.addEventListener("input", () => {
+    mostrarCatalogoCompleto = true;
+    actualizarBotonBusqueda();
+    filtrarCursos();
+  });
 
   ELEMENTOS.limpiarBusqueda.addEventListener("click", () => {
     ELEMENTOS.busqueda.value = "";
+    actualizarBotonBusqueda();
     filtrarCursos();
     ELEMENTOS.busqueda.focus();
   });
 
-  [
-    ELEMENTOS.tema,
-    ELEMENTOS.idioma,
-    ELEMENTOS.nivel,
-    ELEMENTOS.gratuidad,
-    ELEMENTOS.perfil,
-    ELEMENTOS.proveedor,
-    ELEMENTOS.orden
-  ].forEach(control => {
-    control.addEventListener("change", filtrarCursos);
+  ELEMENTOS.categorias.forEach(boton => {
+    boton.addEventListener("click", () => {
+      seleccionarCategoria(boton.dataset.category);
+    });
   });
 
-  ELEMENTOS.limpiarFiltros.addEventListener("click", limpiarFiltros);
+  ELEMENTOS.verTodos.addEventListener("click", () => {
+    mostrarCatalogoCompleto = true;
+    filtrarCursos();
+  });
+
+  ELEMENTOS.limpiarFiltros.addEventListener("click", () => {
+    ELEMENTOS.busqueda.value = "";
+    seleccionarCategoria("all");
+    mostrarCatalogoCompleto = false;
+    actualizarBotonBusqueda();
+  });
+
   ELEMENTOS.reintentar.addEventListener("click", cargarCatalogo);
 }
 
 /* =========================================
-   CARGA DE INFORMACIÓN
+   CARGA DEL CATÁLOGO
    ========================================= */
 
 async function cargarCatalogo() {
@@ -92,18 +104,18 @@ async function cargarCatalogo() {
     ]);
 
     if (!respuestaCursos.ok) {
-      throw new Error("No se pudo cargar el archivo de cursos.");
+      throw new Error("No se pudo cargar el catálogo.");
     }
 
     if (!respuestaAjustes.ok) {
-      throw new Error("No se pudo cargar el archivo de ajustes.");
+      throw new Error("No se pudo cargar la configuración.");
     }
 
     const datos = await respuestaCursos.json();
     const datosAjustes = await respuestaAjustes.json();
 
     if (!Array.isArray(datos.cursos)) {
-      throw new Error("El catálogo no contiene una lista válida de cursos.");
+      throw new Error("El catálogo no contiene una lista válida.");
     }
 
     ajustes = {
@@ -112,88 +124,86 @@ async function cargarCatalogo() {
     };
 
     todosLosCursos = datos.cursos.filter(curso => {
-      if (!ajustes.publicar_cursos_de_prueba && curso.es_prueba) {
+      if (
+        !ajustes.publicar_cursos_de_prueba &&
+        curso.es_prueba
+      ) {
         return false;
       }
 
       return true;
     });
 
-    actualizarFecha(datos.ultima_actualizacion);
-    actualizarFiltros();
     actualizarAvisoPruebas();
+    actualizarBotonBusqueda();
     filtrarCursos();
 
   } catch (error) {
-    console.error("Error al cargar Dial de Cursos:", error);
+    console.error("Error en Dial de Cursos:", error);
     mostrarEstado("error");
-    ELEMENTOS.resultados.textContent = "No se pudo cargar el catálogo.";
+    ELEMENTOS.resultados.textContent = "Error al cargar el catálogo.";
   }
 }
 
 /* =========================================
-   ACTUALIZACIÓN DE FECHA
+   SELECCIÓN DE CATEGORÍAS
    ========================================= */
 
-function actualizarFecha(fecha) {
-  if (!fecha) {
-    ELEMENTOS.ultimaActualizacion.textContent = "En preparación";
-    return;
-  }
+function seleccionarCategoria(categoria) {
 
-  const fechaValida = new Date(fecha);
+  categoriaActiva = categoria;
+  mostrarCatalogoCompleto = false;
 
-  if (Number.isNaN(fechaValida.getTime())) {
-    ELEMENTOS.ultimaActualizacion.textContent = "No disponible";
-    return;
-  }
+  ELEMENTOS.categorias.forEach(boton => {
 
-  ELEMENTOS.ultimaActualizacion.textContent =
-    fechaValida.toLocaleDateString("es-PE", {
-      day: "2-digit",
-      month: "short",
-      year: "numeric",
-      timeZone: "UTC"
-    });
-}
+    const activo = boton.dataset.category === categoria;
 
-/* =========================================
-   FILTROS DINÁMICOS
-   ========================================= */
+    boton.classList.toggle("active", activo);
+    boton.setAttribute("aria-pressed", String(activo));
 
-function actualizarFiltros() {
-  llenarOpciones(
-    ELEMENTOS.idioma,
-    todosLosCursos.map(curso => curso.idioma)
-  );
-
-  llenarOpciones(
-    ELEMENTOS.proveedor,
-    todosLosCursos.map(curso => curso.proveedor)
-  );
-}
-
-function llenarOpciones(elemento, valores) {
-  const seleccionActual = elemento.value;
-
-  const valoresUnicos = [...new Set(
-    valores.filter(valor => typeof valor === "string" && valor.trim())
-  )].sort((a, b) => a.localeCompare(b, "es"));
-
-  while (elemento.options.length > 1) {
-    elemento.remove(1);
-  }
-
-  valoresUnicos.forEach(valor => {
-    const opcion = document.createElement("option");
-    opcion.value = valor;
-    opcion.textContent = valor;
-    elemento.appendChild(opcion);
   });
 
-  if (valoresUnicos.includes(seleccionActual)) {
-    elemento.value = seleccionActual;
-  }
+  actualizarEncabezado();
+  filtrarCursos();
+}
+
+/* =========================================
+   ENCABEZADOS DINÁMICOS
+   ========================================= */
+
+function actualizarEncabezado() {
+
+  const encabezados = {
+    all: {
+      etiqueta: "SELECCIÓN DE CURSOS",
+      titulo: "Cursos destacados.",
+      descripcion: "Formación seleccionada para seguir aprendiendo."
+    },
+
+    "Marketing digital": {
+      etiqueta: "MARKETING",
+      titulo: "Aprende a conectar mejor.",
+      descripcion: "Estrategia, comunicación y marketing digital."
+    },
+
+    IA: {
+      etiqueta: "INTELIGENCIA ARTIFICIAL",
+      titulo: "La inteligencia artificial en acción.",
+      descripcion: "Herramientas y conocimientos para la nueva era digital."
+    },
+
+    Sostenibilidad: {
+      etiqueta: "SOSTENIBILIDAD",
+      titulo: "Aprende a generar impacto.",
+      descripcion: "Conocimientos para un desarrollo más sostenible."
+    }
+  };
+
+  const contenido = encabezados[categoriaActiva];
+
+  ELEMENTOS.etiquetaCatalogo.textContent = contenido.etiqueta;
+  ELEMENTOS.tituloCatalogo.textContent = contenido.titulo;
+  ELEMENTOS.descripcionCatalogo.textContent = contenido.descripcion;
 }
 
 /* =========================================
@@ -201,66 +211,26 @@ function llenarOpciones(elemento, valores) {
    ========================================= */
 
 function actualizarAvisoPruebas() {
-  const hayPruebas = todosLosCursos.some(curso => curso.es_prueba);
 
-  ELEMENTOS.avisoPruebas.hidden = !hayPruebas;
+  const existenPruebas = todosLosCursos.some(
+    curso => curso.es_prueba === true
+  );
+
+  ELEMENTOS.avisoPruebas.hidden = !existenPruebas;
 }
 
 /* =========================================
-   FILTRADO
+   BUSCADOR
    ========================================= */
 
-function filtrarCursos() {
-  const texto = normalizar(ELEMENTOS.busqueda.value);
-  const tema = ELEMENTOS.tema.value;
-  const idioma = ELEMENTOS.idioma.value;
-  const nivel = ELEMENTOS.nivel.value;
-  const gratuidad = ELEMENTOS.gratuidad.value;
-  const perfil = ELEMENTOS.perfil.value;
-  const proveedor = ELEMENTOS.proveedor.value;
+function actualizarBotonBusqueda() {
 
-  let resultados = todosLosCursos.filter(curso => {
-
-    const textoCompleto = normalizar([
-      curso.titulo,
-      curso.proveedor,
-      curso.descripcion,
-      curso.tema,
-      curso.idioma,
-      curso.nivel,
-      curso.perfil_sugerido
-    ].filter(Boolean).join(" "));
-
-    const coincideTexto = !texto || textoCompleto.includes(texto);
-
-    const coincideTema = !tema || curso.tema === tema;
-    const coincideIdioma = !idioma || curso.idioma === idioma;
-    const coincideNivel = !nivel || curso.nivel === nivel;
-    const coincideGratuidad = !gratuidad || curso.gratuidad === gratuidad;
-    const coincidePerfil = !perfil || curso.perfil_sugerido === perfil;
-    const coincideProveedor = !proveedor || curso.proveedor === proveedor;
-
-    return (
-      coincideTexto &&
-      coincideTema &&
-      coincideIdioma &&
-      coincideNivel &&
-      coincideGratuidad &&
-      coincidePerfil &&
-      coincideProveedor
-    );
-  });
-
-  ordenarCursos(resultados);
-
-  mostrarCursos(resultados);
+  ELEMENTOS.limpiarBusqueda.hidden =
+    ELEMENTOS.busqueda.value.length === 0;
 }
-
-/* =========================================
-   NORMALIZACIÓN DE TEXTO
-   ========================================= */
 
 function normalizar(texto) {
+
   return String(texto || "")
     .toLocaleLowerCase("es")
     .normalize("NFD")
@@ -269,26 +239,50 @@ function normalizar(texto) {
 }
 
 /* =========================================
-   ORDENAMIENTO
+   FILTRADO
    ========================================= */
 
-function ordenarCursos(cursos) {
-  if (ELEMENTOS.orden.value === "alphabetical") {
-    cursos.sort((a, b) =>
-      String(a.titulo).localeCompare(String(b.titulo), "es")
-    );
-    return;
-  }
+function filtrarCursos() {
 
-  cursos.sort((a, b) => {
-    return (
-      fechaNumero(b.fecha_incorporacion) -
-      fechaNumero(a.fecha_incorporacion)
-    );
+  const texto = normalizar(ELEMENTOS.busqueda.value);
+
+  let resultados = todosLosCursos.filter(curso => {
+
+    const coincideCategoria =
+      categoriaActiva === "all" ||
+      curso.tema === categoriaActiva;
+
+    const contenido = normalizar([
+      curso.titulo,
+      curso.proveedor,
+      curso.descripcion,
+      curso.tema,
+      curso.idioma,
+      curso.nivel,
+      curso.gratuidad,
+      curso.perfil_sugerido
+    ].filter(Boolean).join(" "));
+
+    const coincideBusqueda =
+      !texto || contenido.includes(texto);
+
+    return coincideCategoria && coincideBusqueda;
   });
+
+  resultados.sort((a, b) => {
+    return fechaNumero(b.fecha_incorporacion) -
+           fechaNumero(a.fecha_incorporacion);
+  });
+
+  mostrarCursos(resultados);
 }
 
+/* =========================================
+   FECHAS
+   ========================================= */
+
 function fechaNumero(fecha) {
+
   if (!fecha) return 0;
 
   const valor = new Date(fecha + "T00:00:00Z").getTime();
@@ -296,49 +290,93 @@ function fechaNumero(fecha) {
   return Number.isNaN(valor) ? 0 : valor;
 }
 
+function esNuevo(fecha) {
+
+  if (!fecha) return false;
+
+  const fechaCurso = new Date(fecha + "T00:00:00Z");
+
+  if (Number.isNaN(fechaCurso.getTime())) {
+    return false;
+  }
+
+  const ahora = new Date();
+  const limite = new Date(ahora);
+
+  limite.setUTCDate(
+    limite.getUTCDate() - (ajustes.dias_nuevo || CONFIG.diasNuevo)
+  );
+
+  return fechaCurso >= limite && fechaCurso <= ahora;
+}
+
 /* =========================================
-   MOSTRAR CURSOS
+   MOSTRAR RESULTADOS
    ========================================= */
 
 function mostrarCursos(cursos) {
+
   ELEMENTOS.cursos.replaceChildren();
 
   mostrarEstado("resultados");
 
   ELEMENTOS.resultados.textContent =
     cursos.length === 1
-      ? "1 curso encontrado"
-      : cursos.length + " cursos encontrados";
+      ? "1 curso disponible"
+      : cursos.length + " cursos disponibles";
 
   if (cursos.length === 0) {
     mostrarEstado("vacio");
+    ELEMENTOS.verTodos.hidden = true;
     return;
   }
 
-  cursos.forEach(curso => {
+  const mostrarTodos =
+    mostrarCatalogoCompleto ||
+    ELEMENTOS.busqueda.value.trim().length > 0;
+
+  const cursosVisibles = mostrarTodos
+    ? cursos
+    : cursos.slice(0, CONFIG.cursosDestacados);
+
+  cursosVisibles.forEach(curso => {
     ELEMENTOS.cursos.appendChild(crearFicha(curso));
   });
+
+  ELEMENTOS.verTodos.hidden =
+    mostrarTodos || cursos.length <= CONFIG.cursosDestacados;
+
+  if (!mostrarTodos && cursos.length > CONFIG.cursosDestacados) {
+    ELEMENTOS.resultados.textContent =
+      "Mostrando " + cursosVisibles.length +
+      " de " + cursos.length + " cursos";
+  }
 }
 
 /* =========================================
-   CREACIÓN DE FICHAS
+   CREACIÓN DE TARJETAS
    ========================================= */
 
 function crearFicha(curso) {
+
   const tarjeta = document.createElement("article");
   tarjeta.className = "course-card";
 
   const cabecera = document.createElement("div");
   cabecera.className = "card-top";
 
-  const tema = crearElemento("span", "topic-tag", curso.tema || "Sin tema");
-  cabecera.appendChild(tema);
+  cabecera.appendChild(
+    crearElemento("span", "topic-tag", nombreTema(curso.tema))
+  );
 
   if (curso.es_prueba) {
+
     cabecera.appendChild(
       crearElemento("span", "demo-tag", "PRUEBA")
     );
+
   } else if (esNuevo(curso.fecha_incorporacion)) {
+
     cabecera.appendChild(
       crearElemento("span", "new-tag", "NUEVO")
     );
@@ -355,7 +393,7 @@ function crearFicha(curso) {
   const descripcion = crearElemento(
     "p",
     "course-description",
-    curso.descripcion || "Sin descripción disponible."
+    curso.descripcion || "Información no disponible."
   );
 
   const metadatos = document.createElement("div");
@@ -366,16 +404,22 @@ function crearFicha(curso) {
     curso.idioma,
     curso.duracion
   ].filter(Boolean).forEach(valor => {
+
     metadatos.appendChild(
       crearElemento("span", "meta-item", valor)
     );
+
   });
 
   const gratuidad = document.createElement("div");
   gratuidad.className = "course-free";
 
   gratuidad.appendChild(
-    crearElemento("strong", "", curso.gratuidad || "Gratuidad pendiente")
+    crearElemento(
+      "strong",
+      "",
+      curso.gratuidad || "Gratuidad pendiente"
+    )
   );
 
   gratuidad.appendChild(
@@ -398,32 +442,71 @@ function crearFicha(curso) {
   );
 
   if (curso.es_prueba) {
+
     tarjeta.appendChild(
       crearElemento(
         "span",
         "course-link",
-        "Enlace ficticio: curso de demostración"
+        "Curso de demostración"
       )
     );
+
   } else {
+
     const enlace = document.createElement("a");
+
     enlace.className = "course-link";
     enlace.textContent = "Consultar curso →";
-    enlace.href = curso.url;
-    enlace.target = "_blank";
-    enlace.rel = "noopener noreferrer";
 
-    tarjeta.appendChild(enlace);
+    try {
+      const url = new URL(curso.url);
+
+      if (!["https:", "http:"].includes(url.protocol)) {
+        throw new Error("Protocolo no permitido.");
+      }
+
+      enlace.href = url.href;
+      enlace.target = "_blank";
+      enlace.rel = "noopener noreferrer";
+
+      tarjeta.appendChild(enlace);
+
+    } catch (error) {
+
+      tarjeta.appendChild(
+        crearElemento(
+          "span",
+          "course-link",
+          "Enlace pendiente de revisión"
+        )
+      );
+    }
   }
 
   return tarjeta;
 }
 
 /* =========================================
-   ELEMENTOS HTML SEGUROS
+   NOMBRES DE CATEGORÍAS
+   ========================================= */
+
+function nombreTema(tema) {
+
+  const nombres = {
+    "IA": "INTELIGENCIA ARTIFICIAL",
+    "Marketing digital": "MARKETING",
+    "Sostenibilidad": "SOSTENIBILIDAD"
+  };
+
+  return nombres[tema] || tema || "OTROS";
+}
+
+/* =========================================
+   ELEMENTOS HTML
    ========================================= */
 
 function crearElemento(etiqueta, clase, texto) {
+
   const elemento = document.createElement(etiqueta);
 
   if (clase) {
@@ -436,57 +519,27 @@ function crearElemento(etiqueta, clase, texto) {
 }
 
 /* =========================================
-   CURSOS NUEVOS
-   ========================================= */
-
-function esNuevo(fecha) {
-  if (!fecha) return false;
-
-  const fechaCurso = new Date(fecha + "T00:00:00Z");
-
-  if (Number.isNaN(fechaCurso.getTime())) return false;
-
-  const ahora = new Date();
-  const limite = new Date(ahora);
-
-  limite.setUTCDate(
-    limite.getUTCDate() - (ajustes.dias_nuevo || CONFIG.diasNuevo)
-  );
-
-  return fechaCurso >= limite && fechaCurso <= ahora;
-}
-
-/* =========================================
-   LIMPIAR FILTROS
-   ========================================= */
-
-function limpiarFiltros() {
-  ELEMENTOS.busqueda.value = "";
-  ELEMENTOS.tema.value = "";
-  ELEMENTOS.idioma.value = "";
-  ELEMENTOS.nivel.value = "";
-  ELEMENTOS.gratuidad.value = "";
-  ELEMENTOS.perfil.value = "";
-  ELEMENTOS.proveedor.value = "";
-  ELEMENTOS.orden.value = "recent";
-
-  filtrarCursos();
-}
-
-/* =========================================
    ESTADOS DE LA INTERFAZ
    ========================================= */
 
 function mostrarEstado(estado) {
+
   ELEMENTOS.cursos.hidden = estado !== "resultados";
   ELEMENTOS.vacio.hidden = estado !== "vacio";
   ELEMENTOS.error.hidden = estado !== "error";
 
   if (estado === "cargando") {
+
     ELEMENTOS.cursos.hidden = false;
+
     ELEMENTOS.cursos.replaceChildren(
-      crearElemento("div", "loading-message", "Cargando catálogo...")
+      crearElemento(
+        "div",
+        "loading-message",
+        "Cargando catálogo..."
+      )
     );
+
     ELEMENTOS.vacio.hidden = true;
     ELEMENTOS.error.hidden = true;
   }
