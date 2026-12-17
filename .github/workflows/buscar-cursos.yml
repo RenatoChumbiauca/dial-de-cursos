@@ -1,0 +1,67 @@
+name: Busqueda automatica de cursos
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 13 * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: dial-cursos-busqueda
+  cancel-in-progress: false
+
+jobs:
+  buscar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v7
+        with:
+          ref: main
+
+      - name: Configurar Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: '3.13'
+
+      - name: Ejecutar busqueda
+        run: python scripts/buscar_cursos.py
+
+      - name: Guardar hallazgos
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add logs/hallazgos.json
+
+          if git diff --cached --quiet; then
+            echo "No hay cambios nuevos."
+          else
+            git commit -m "Actualizar hallazgos de cursos"
+            git pull --rebase origin main
+            git push origin main
+          fi
+
+      - name: Verificar errores de busqueda
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+
+          datos = json.loads(
+              Path("logs/hallazgos.json").read_text(
+                  encoding="utf-8"
+              )
+          )
+
+          errores = datos.get("errores_ultima_ejecucion", [])
+
+          if errores:
+              print(errores)
+              raise SystemExit(1)
+
+          print("Busqueda completada.")
+          PY
