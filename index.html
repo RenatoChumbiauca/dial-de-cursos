@@ -1,0 +1,279 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Directorio de cursos gratuitos verificados en inteligencia artificial, marketing digital y sostenibilidad.">
+  <meta name="theme-color" content="#0D1B2E">
+
+  <title>Dial de Cursos | Marketing en SintonIA</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/estilos.css">
+  <script src="js/app.js" defer></script>
+</head>
+
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="./" class="brand" aria-label="Marketing en SintonIA">
+        <span class="brand-wave">))</span>
+        <span>Marketing en Sinton<span class="brand-ia">IA</span></span>
+      </a>
+
+      <span class="header-label">DIAL DE CURSOS</span>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="hero">
+      <div class="container hero-content">
+
+        <span class="eyebrow">FORMACIÓN PROFESIONAL SELECCIONADA</span>
+
+        <h1>
+          Aprender también es una
+          <span>decisión estratégica.</span>
+        </h1>
+
+        <p class="hero-description">
+          Un directorio de cursos gratuitos sobre inteligencia artificial,
+          marketing digital y sostenibilidad, seleccionados y verificados
+          en sus plataformas de origen.
+        </p>
+
+        <a href="#catalogo" class="button button-primary">
+          Explorar cursos <span aria-hidden="true">→</span>
+        </a>
+
+        <div class="hero-note">
+          <span class="status-dot"></span>
+          Catálogo en actualización
+        </div>
+
+      </div>
+    </section>
+
+    <section class="catalog-section" id="catalogo">
+      <div class="container">
+
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">DIRECTORIO DE FORMACIÓN</span>
+            <h2>Encuentra tu próximo curso.</h2>
+            <p>Filtra por temática, idioma, nivel y modalidad de gratuidad.</p>
+          </div>
+
+          <div class="update-information">
+            <span>Última actualización</span>
+            <strong id="last-update">Pendiente</strong>
+          </div>
+        </div>
+
+        <div class="search-box">
+          <span class="search-icon" aria-hidden="true">⌕</span>
+          <input
+            type="search"
+            id="search-input"
+            placeholder="Buscar cursos, temas o proveedores..."
+            aria-label="Buscar cursos"
+          >
+          <button id="clear-search" class="clear-search" type="button" aria-label="Limpiar búsqueda">
+            ×
+          </button>
+        </div>
+
+        <div class="filters" aria-label="Filtros de cursos">
+
+          <div class="filter-group">
+            <label for="filter-topic">Tema</label>
+            <select id="filter-topic">
+              <option value="">Todos los temas</option>
+              <option value="IA">Inteligencia artificial</option>
+              <option value="Marketing digital">Marketing digital</option>
+              <option value="Sostenibilidad">Sostenibilidad</option>
+            </select>
+          </div>
+
+          <div class="filter-group">
+            <label for="filter-language">Idioma</label>
+            <select id="filter-language">
+              <option value="">Todos los idiomas</option>
+            </select>
+          </div>
+
+          <div class="filter-group">
+            <label for="filter-level">Nivel</label>
+            <select id="filter-level">
+              <option value="">Todos los niveles</option>
+              <option value="Inicial">Inicial</option>
+              <option value="Intermedio">Intermedio</option>
+              <option value="Avanzado">Avanzado</option>
+            </select>
+          </div>
+
+          <div class="filter-group">
+            <label for="filter-free">Gratuidad</label>
+            <select id="filter-free">
+              <option value="">Todas las modalidades</option>
+              <option value="Gratis con certificado">Con certificado</option>
+              <option value="Gratis para auditar">Para auditar</option>
+              <option value="Gratis por tiempo limitado">Por tiempo limitado</option>
+            </select>
+          </div>
+
+          <div class="filter-group">
+            <label for="filter-profile">Perfil</label>
+            <select id="filter-profile">
+              <option value="">Todos los perfiles</option>
+              <option value="Ejecutivo B2B">Ejecutivo B2B</option>
+              <option value="Docente">Docente</option>
+              <option value="Emprendedor">Emprendedor</option>
+              <option value="Estudiante">Estudiante</option>
+            </select>
+          </div>
+
+          <div class="filter-group">
+            <label for="filter-provider">Proveedor</label>
+            <select id="filter-provider">
+              <option value="">Todos los proveedores</option>
+            </select>
+          </div>
+
+        </div>
+
+        <div class="results-toolbar">
+          <p id="results-count" aria-live="polite">Cargando cursos...</p>
+
+          <div class="sort-group">
+            <label for="sort-courses">Ordenar por</label>
+            <select id="sort-courses">
+              <option value="recent">Más recientes</option>
+              <option value="alphabetical">Orden alfabético</option>
+            </select>
+          </div>
+        </div>
+
+        <div id="demo-notice" class="demo-notice" hidden>
+          <strong>Catálogo de demostración.</strong>
+          Los registros visibles son datos ficticios para probar la interfaz.
+          No representan cursos reales ni ofertas disponibles.
+        </div>
+
+        <div id="courses-grid" class="courses-grid" aria-live="polite">
+          <div class="loading-message">Cargando catálogo...</div>
+        </div>
+
+        <div id="empty-state" class="empty-state" hidden>
+          <span class="empty-symbol">))</span>
+          <h3>No encontramos cursos.</h3>
+          <p>Prueba modificando los filtros o los términos de búsqueda.</p>
+          <button id="reset-filters" class="button button-secondary" type="button">
+            Limpiar filtros
+          </button>
+        </div>
+
+        <div id="error-state" class="error-state" hidden>
+          <h3>No fue posible cargar el catálogo.</h3>
+          <p>Revisa la conexión y vuelve a intentarlo.</p>
+          <button id="retry-load" class="button button-secondary" type="button">
+            Volver a intentar
+          </button>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="free-info">
+      <div class="container">
+
+        <span class="eyebrow">ANTES DE INSCRIBIRTE</span>
+        <h2>¿Qué significa gratuito?</h2>
+
+        <div class="free-types">
+
+          <article>
+            <span class="type-number">01</span>
+            <h3>Gratis con certificado</h3>
+            <p>El acceso al curso y la emisión del certificado no requieren pago.</p>
+          </article>
+
+          <article>
+            <span class="type-number">02</span>
+            <h3>Gratis para auditar</h3>
+            <p>Permite acceder al contenido formativo sin costo. El certificado u otras funciones pueden ser de pago.</p>
+          </article>
+
+          <article>
+            <span class="type-number">03</span>
+            <h3>Gratis por tiempo limitado</h3>
+            <p>La gratuidad está sujeta a una fecha o periodo de vigencia.</p>
+          </article>
+
+        </div>
+
+        <p class="disclaimer">
+          Las condiciones de acceso y certificación deben confirmarse en
+          la página oficial de cada proveedor antes de inscribirse.
+        </p>
+
+      </div>
+    </section>
+
+    <section class="method-section">
+      <div class="container method-content">
+
+        <span class="eyebrow">NUESTRO CRITERIO DE SELECCIÓN</span>
+        <h2>Cómo seleccionamos los cursos.</h2>
+
+        <p>
+          Aplicamos el Protocolo de Sintonía para identificar oportunidades
+          formativas, contrastar la información y verificar las condiciones
+          de cada curso antes de incorporarlo al directorio.
+        </p>
+
+        <div class="method-steps">
+          <div><span>01</span> Escucha</div>
+          <div><span>02</span> Lectura</div>
+          <div><span>03</span> Partitura</div>
+          <div><span>04</span> Ejecución</div>
+          <div><span>05</span> Resonancia</div>
+        </div>
+
+        <p class="method-footnote">
+          Cada publicación debe contar con una página de origen verificable.
+          Las señales encontradas en internet no se consideran prueba de gratuidad.
+        </p>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+
+      <a href="./" class="brand footer-brand">
+        <span class="brand-wave">))</span>
+        <span>Marketing en Sinton<span class="brand-ia">IA</span></span>
+      </a>
+
+      <p>
+        Dial de Cursos · Directorio de formación profesional.
+      </p>
+
+      <span class="footer-date">
+        Información sujeta a verificación en las plataformas de origen.
+      </span>
+
+    </div>
+  </footer>
+
+</body>
+</html>
