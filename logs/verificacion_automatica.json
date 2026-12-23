@@ -1,12 +1,12 @@
 {
   "version": 2,
   "fecha": "2026-12-23",
-  "modo": "vista_previa",
+  "modo": "publicacion",
   "resumen": {
     "revision": 65,
     "aprobado": 6,
     "no_verificado": 14,
-    "cursos_incorporados": 0,
+    "cursos_incorporados": 5,
     "cursos_retirados": 0,
     "candidatos_aprobables": 5,
     "publicados_con_alerta": 0
@@ -820,11 +820,11 @@
       "publicado": false
     },
     {
-      "id_hallazgo": "HAL-8eb079f54953",
       "url": "https://www.coursera.org/learn/a-beginners-guide-to-unlocking-content-marketing",
+      "id_hallazgo": "HAL-8eb079f54953",
       "fecha": "2026-12-23",
+      "publicado": false,
       "estado": "revision",
-      "fuente": "Coursera",
       "datos": {
         "titulo": "A Beginner's Guide to Unlocking Content Marketing See how employees at top companies are mastering in-demand skills",
         "descripcion": "Offered by Madecraft. By the end of this course, you'll be able to design a focused content marketing strategy, build a unique brand ... Enroll for free.",
@@ -841,7 +841,7 @@
         "No hay evidencia expresa de acceso gratuito al curso",
         "Condicion del certificado no confirmada o contradictoria"
       ],
-      "publicado": false
+      "fuente": "Coursera"
     },
     {
       "id_hallazgo": "HAL-fb7fcfd9e238",
@@ -878,11 +878,11 @@
       "publicado": false
     },
     {
-      "id_hallazgo": "HAL-b465043bc882",
       "url": "https://www.coursera.org/learn/abm-account-based-marketing",
+      "id_hallazgo": "HAL-b465043bc882",
       "fecha": "2026-12-23",
+      "publicado": false,
       "estado": "revision",
-      "fuente": "Coursera",
       "datos": {
         "titulo": "ABM - Account Based Marketing To Get The Biggest 5% Clients See how employees at top companies are mastering in-demand skills",
         "descripcion": "Offered by Alex Genadinik. Do you have a dream client? Are you wondering why the dream clients don't appear in reality? In this course, ... Enroll for free.",
@@ -899,7 +899,7 @@
         "No hay evidencia expresa de acceso gratuito al curso",
         "Condicion del certificado no confirmada o contradictoria"
       ],
-      "publicado": false
+      "fuente": "Coursera"
     },
     {
       "id_hallazgo": "HAL-0840fec9ba6a",
@@ -1123,11 +1123,11 @@
       "publicado": false
     },
     {
-      "id_hallazgo": "HAL-ac4e3df73e4a",
       "url": "https://www.coursera.org/learn/accelerate-corporate-tax-research-with-copilot",
+      "id_hallazgo": "HAL-ac4e3df73e4a",
       "fecha": "2026-12-23",
+      "publicado": false,
       "estado": "revision",
-      "fuente": "Coursera",
       "datos": {
         "titulo": "Accelerate Corporate Tax Research with Copilot See how employees at top companies are mastering in-demand skills",
         "descripcion": "Offered by Coursera. Prerequisites: Working knowledge of U.S. corporate income tax concepts (book-tax differences, deferred taxes, net ... Enroll for free.",
@@ -1146,7 +1146,7 @@
         "La pagina menciona una prueba o vista previa",
         "No hay evidencia expresa de acceso gratuito al curso"
       ],
-      "publicado": false
+      "fuente": "Coursera"
     },
     {
       "id_hallazgo": "HAL-0eea99bc218b",
@@ -1180,11 +1180,11 @@
       "publicado": false
     },
     {
-      "id_hallazgo": "HAL-0227f8539772",
       "url": "https://www.coursera.org/learn/accelerate-healthcare-ai-coordination-with-microsoft-copilot",
+      "id_hallazgo": "HAL-0227f8539772",
       "fecha": "2026-12-23",
+      "publicado": false,
       "estado": "revision",
-      "fuente": "Coursera",
       "datos": {
         "titulo": "Accelerate Healthcare AI Coordination with Microsoft Copilot See how employees at top companies are mastering in-demand skills",
         "descripcion": "Offered by Microsoft. Use Microsoft Copilot to speed up routine project coordination tasks while building the sound judgment to verify, ... Enroll for free.",
@@ -1201,7 +1201,7 @@
         "No hay evidencia expresa de acceso gratuito al curso",
         "Condicion del certificado no confirmada o contradictoria"
       ],
-      "publicado": false
+      "fuente": "Coursera"
     },
     {
       "id_hallazgo": "HAL-3b4dd1f46436",
@@ -1238,11 +1238,11 @@
       "publicado": false
     },
     {
-      "id_hallazgo": "HAL-3355d6e1721f",
       "url": "https://www.coursera.org/learn/accelerate-your-job-search-with-ai",
+      "id_hallazgo": "HAL-3355d6e1721f",
       "fecha": "2026-12-23",
+      "publicado": false,
       "estado": "revision",
-      "fuente": "Coursera",
       "datos": {
         "titulo": "Accelerate Your Job Search with AI",
         "descripcion": "All Google Career Certificates now include an optional course, Accelerate Your Job Search with AI. This course was designed by experts at Google and informed by employers, workforce nonprofits, and educational institutions, to help you navigate your path to your next role more efficiently and confidently. No matter where you are on your job search journey—whether you're just starting out, seeking a new challenge, or ready for your next career move—this course is for everyone. You’ll get pract",
@@ -1258,7 +1258,7 @@
         "No hay evidencia expresa de acceso gratuito al curso",
         "Condicion del certificado no confirmada o contradictoria"
       ],
-      "publicado": false
+      "fuente": "Coursera"
     },
     {
       "id_hallazgo": "HAL-442e249d5be5",
@@ -1292,11 +1292,11 @@
       "publicado": false
     },
     {
-      "id_hallazgo": "HAL-1ddd4f5d1f0c",
       "url": "https://www.coursera.org/learn/accelerating-collaboration-with-ai",
+      "id_hallazgo": "HAL-1ddd4f5d1f0c",
       "fecha": "2026-12-23",
+      "publicado": false,
       "estado": "revision",
-      "fuente": "Coursera",
       "datos": {
         "titulo": "Accelerating Collaboration with AI See how employees at top companies are mastering in-demand skills",
         "descripcion": "Offered by Scrum Alliance. Aimed at overcoming remote and hybrid communication roadblocks, this course demonstrates how AI tools can ... Enroll for free.",
@@ -1313,7 +1313,7 @@
         "No hay evidencia expresa de acceso gratuito al curso",
         "Condicion del certificado no confirmada o contradictoria"
       ],
-      "publicado": false
+      "fuente": "Coursera"
     },
     {
       "id_hallazgo": "HAL-64897fee3e9a",
@@ -1439,11 +1439,11 @@
       "publicado": false
     },
     {
-      "id_hallazgo": "HAL-8db348928452",
       "url": "https://www.coursera.org/learn/abc-sostenibilidad",
+      "id_hallazgo": "HAL-8db348928452",
       "fecha": "2026-12-23",
+      "publicado": false,
       "estado": "revision",
-      "fuente": "Coursera",
       "datos": {
         "titulo": "El ABC de la sostenibilidad",
         "descripcion": "En la actualidad la agenda de sostenibilidad es clave para las empresas, gobiernos y ciudadanía. Es vital que las personas conozcan de primera mano los conceptos básicos para comprender todo lo que está sucediendo alrededor de la sostenibilidad, como vector de cambio sistémico en la economía, la sociedad, las empresas y nuestras vidas. Este curso es una introducción a la sostenibilidad vista como una disciplina transversal en nuestra sociedad (en el ámbito público y privado internacional) basad",
@@ -1458,7 +1458,7 @@
         "No hay evidencia expresa de acceso gratuito al curso",
         "Condicion del certificado no confirmada o contradictoria"
       ],
-      "publicado": false
+      "fuente": "Coursera"
     },
     {
       "id_hallazgo": "HAL-4490e944356f",
@@ -1495,11 +1495,11 @@
       "publicado": false
     },
     {
-      "id_hallazgo": "HAL-5f929750482c",
       "url": "https://www.coursera.org/learn/abc-sustainability",
+      "id_hallazgo": "HAL-5f929750482c",
       "fecha": "2026-12-23",
+      "publicado": false,
       "estado": "revision",
-      "fuente": "Coursera",
       "datos": {
         "titulo": "The ABC of sustainability",
         "descripcion": "The sustainability agenda is currently key to companies, governments and citizens. It’s vital for people to have first-hand knowledge of the basic concepts in order to understand all issues related to sustainability as a vector of systemic change in the economy, society, companies and our lives. The course is an introduction to sustainability, regarded as a cross-cutting discipline in our society (in the public and private international spheres) that’s based on the most updated public informati",
@@ -1514,7 +1514,7 @@
         "No hay evidencia expresa de acceso gratuito al curso",
         "Condicion del certificado no confirmada o contradictoria"
       ],
-      "publicado": false
+      "fuente": "Coursera"
     },
     {
       "id_hallazgo": "HAL-a09767ba81d9",
@@ -2771,6 +2771,506 @@
         "descripcion": "Start by building a Ruby chatbot with OpenAI by sending messages, tweaking parameters, managing history, and personalizing system prompts. Then turn it into a Sinatra service—handle sessions, multiple chats, and create a styled web UI with suggestions and real-time chat.",
         "proveedor": "CodeSignal - edX",
         "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-building-a-chatbot-with-openai-and-ruby",
+        "idioma": "",
+        "duracion": "P2W",
+        "nivel": "Intermediate",
+        "tema": ""
+      },
+      "motivos": [
+        "Faltan titulo, descripcion, idioma o categoria inequívoca",
+        "No se encontro evidencia de acceso o inscripcion actual",
+        "La pagina menciona una prueba o vista previa",
+        "Condicion del certificado no confirmada o contradictoria"
+      ],
+      "fuente": "edX"
+    },
+    {
+      "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-building-a-neural-network-from-scratch-using-python-and-numpy",
+      "id_hallazgo": "HAL-8b258ee40b47",
+      "fecha": "2026-12-23",
+      "publicado": false,
+      "estado": "revision",
+      "datos": {
+        "titulo": "Neural Networks from Scratch using Python and Numpy",
+        "descripcion": "Build neural networks from scratch with Python and NumPy, from dense layers and activation functions to backpropagation and optimization. Package your components into a reusable library and apply it to a regression problem.",
+        "proveedor": "CodeSignal - edX",
+        "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-building-a-neural-network-from-scratch-using-python-and-numpy",
+        "idioma": "",
+        "duracion": "P3W",
+        "nivel": "Intermediate",
+        "tema": "Inteligencia Artificial"
+      },
+      "motivos": [
+        "Faltan titulo, descripcion, idioma o categoria inequívoca",
+        "No se encontro evidencia de acceso o inscripcion actual",
+        "La pagina menciona una prueba o vista previa",
+        "Condicion del certificado no confirmada o contradictoria"
+      ],
+      "fuente": "edX"
+    },
+    {
+      "url": "https://www.futurelearn.com/courses/circular-business-models-for-sustainable-urban-food-systems-spanish",
+      "id_hallazgo": "HAL-bf9a6920864a",
+      "fecha": "2026-12-23",
+      "publicado": false,
+      "estado": "no_verificado",
+      "motivos": [
+        "robots.txt impide o no permite confirmar el acceso"
+      ]
+    },
+    {
+      "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-building-a-personal-tutor-with-deepseek-and-csharp",
+      "id_hallazgo": "HAL-bab46ea0d6fb",
+      "fecha": "2026-12-23",
+      "publicado": false,
+      "estado": "revision",
+      "datos": {
+        "titulo": "Building a Personal Tutor with Deepseek and C#",
+        "descripcion": "Build an AI-powered personal tutor in C# that provides interactive, personalized academic support. Develop the tutoring engine, service layer, and responsive ASP.NET chat interface.",
+        "proveedor": "CodeSignal - edX",
+        "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-building-a-personal-tutor-with-deepseek-and-csharp",
+        "idioma": "",
+        "duracion": "P2W",
+        "nivel": "Intermediate",
+        "tema": ""
+      },
+      "motivos": [
+        "Faltan titulo, descripcion, idioma o categoria inequívoca",
+        "No se encontro evidencia de acceso o inscripcion actual",
+        "La pagina menciona una prueba o vista previa",
+        "Condicion del certificado no confirmada o contradictoria"
+      ],
+      "fuente": "edX"
+    },
+    {
+      "url": "https://www.futurelearn.com/courses/circular-economy-the-big-idea",
+      "id_hallazgo": "HAL-7f2f8bb205ab",
+      "fecha": "2026-12-23",
+      "publicado": false,
+      "estado": "no_verificado",
+      "motivos": [
+        "robots.txt impide o no permite confirmar el acceso"
+      ]
+    },
+    {
+      "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-building-a-personal-tutor-with-deepseek-and-django",
+      "id_hallazgo": "HAL-e9e5e5ef0b0a",
+      "fecha": "2026-12-23",
+      "publicado": false,
+      "estado": "revision",
+      "datos": {
+        "titulo": "Building a Personal tutor with DeepSeek and Django",
+        "descripcion": "Build a personal AI tutor with DeepSeek and Django, from simple queries and session handling to a full web app with styled UI, session management, and personalized tutoring via system prompts, all powered by the OpenAI-compatible SDK.",
+        "proveedor": "CodeSignal - edX",
+        "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-building-a-personal-tutor-with-deepseek-and-django",
+        "idioma": "",
+        "duracion": "P1W",
+        "nivel": "Introductory",
+        "tema": ""
+      },
+      "motivos": [
+        "Faltan titulo, descripcion, idioma o categoria inequívoca",
+        "No se encontro evidencia de acceso o inscripcion actual",
+        "La pagina menciona una prueba o vista previa",
+        "Condicion del certificado no confirmada o contradictoria"
+      ],
+      "fuente": "edX"
+    },
+    {
+      "url": "https://www.futurelearn.com/courses/climate-adaptation-governance",
+      "id_hallazgo": "HAL-8b705d1128b5",
+      "fecha": "2026-12-23",
+      "publicado": false,
+      "estado": "no_verificado",
+      "motivos": [
+        "robots.txt impide o no permite confirmar el acceso"
+      ]
+    },
+    {
+      "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-building-a-personal-tutor-with-deepseek-and-fastapi",
+      "id_hallazgo": "HAL-1a7e1eac3528",
+      "fecha": "2026-12-23",
+      "publicado": false,
+      "estado": "revision",
+      "datos": {
+        "titulo": "Building a Personal tutor with DeepSeek and FastAPI",
+        "descripcion": "Build a personal AI tutor in Python using DeepSeek, then turn it into an interactive web application and scalable API service. Learn to manage tutoring sessions, design prompts, and deliver real-time academic support.",
+        "proveedor": "CodeSignal - edX",
+        "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-building-a-personal-tutor-with-deepseek-and-fastapi",
+        "idioma": "",
+        "duracion": "P1W",
+        "nivel": "Introductory",
+        "tema": ""
+      },
+      "motivos": [
+        "Faltan titulo, descripcion, idioma o categoria inequívoca",
+        "No se encontro evidencia de acceso o inscripcion actual",
+        "La pagina menciona una prueba o vista previa",
+        "Condicion del certificado no confirmada o contradictoria"
+      ],
+      "fuente": "edX"
+    },
+    {
+      "url": "https://www.futurelearn.com/courses/climate-change-and-public-policy",
+      "id_hallazgo": "HAL-80298cc22f13",
+      "fecha": "2026-12-23",
+      "publicado": false,
+      "estado": "no_verificado",
+      "motivos": [
+        "robots.txt impide o no permite confirmar el acceso"
+      ]
+    },
+    {
+      "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-building-a-personal-tutor-with-deepseek-and-flask",
+      "id_hallazgo": "HAL-a41c9a8b4e96",
+      "fecha": "2026-12-23",
+      "publicado": false,
+      "estado": "revision",
+      "datos": {
+        "titulo": "Building a Personal tutor with DeepSeek and Flask",
+        "descripcion": "Build an AI-powered personal tutor with DeepSeek, Python, and Flask. Create a responsive chat interface, manage tutoring sessions, and integrate the components into a complete web application.",
+        "proveedor": "CodeSignal - edX",
+        "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-building-a-personal-tutor-with-deepseek-and-flask",
+        "idioma": "",
+        "duracion": "P2W",
+        "nivel": "Intermediate",
+        "tema": ""
+      },
+      "motivos": [
+        "Faltan titulo, descripcion, idioma o categoria inequívoca",
+        "No se encontro evidencia de acceso o inscripcion actual",
+        "La pagina menciona una prueba o vista previa",
+        "Condicion del certificado no confirmada o contradictoria"
+      ],
+      "fuente": "edX"
+    },
+    {
+      "url": "https://www.futurelearn.com/courses/climate-change-and-resilience-in-food-systems",
+      "id_hallazgo": "HAL-bbff74b4e8fc",
+      "fecha": "2026-12-23",
+      "publicado": false,
+      "estado": "no_verificado",
+      "motivos": [
+        "robots.txt impide o no permite confirmar el acceso"
+      ]
+    },
+    {
+      "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-building-a-personal-tutor-with-deepseek-and-go-fiber",
+      "id_hallazgo": "HAL-6e19e7a025d0",
+      "fecha": "2026-12-23",
+      "publicado": false,
+      "estado": "revision",
+      "datos": {
+        "titulo": "Building a Personal Tutor with Deepseek and Go Fiber",
+        "descripcion": "Build an AI-powered personal tutor in Go using DeepSeek, the OpenAI SDK, and Fiber. Create an interactive web application that delivers personalized academic support.",
+        "proveedor": "CodeSignal - edX",
+        "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-building-a-personal-tutor-with-deepseek-and-go-fiber",
+        "idioma": "",
+        "duracion": "P2W",
+        "nivel": "Intermediate",
+        "tema": ""
+      },
+      "motivos": [
+        "Faltan titulo, descripcion, idioma o categoria inequívoca",
+        "No se encontro evidencia de acceso o inscripcion actual",
+        "La pagina menciona una prueba o vista previa",
+        "Condicion del certificado no confirmada o contradictoria"
+      ],
+      "fuente": "edX"
+    },
+    {
+      "url": "https://www.futurelearn.com/courses/climate-change-human-rights",
+      "id_hallazgo": "HAL-14555940cb47",
+      "fecha": "2026-12-23",
+      "publicado": false,
+      "estado": "no_verificado",
+      "motivos": [
+        "robots.txt impide o no permite confirmar el acceso"
+      ]
+    },
+    {
+      "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-building-a-personal-tutor-with-deepseek-and-js",
+      "id_hallazgo": "HAL-a9a6338c9201",
+      "fecha": "2026-12-23",
+      "publicado": false,
+      "estado": "revision",
+      "datos": {
+        "titulo": "Building a Personal Tutor with Deepseek and JS",
+        "descripcion": "Unlock the potential of AI by creating your own personal tutor using JavaScript! This comprehensive course takes you from basic DeepSeek queries to developing a robust web application, enabling you to provide interactive and personalized educational experiences.",
+        "proveedor": "CodeSignal - edX",
+        "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-building-a-personal-tutor-with-deepseek-and-js",
+        "idioma": "",
+        "duracion": "P1W",
+        "nivel": "Introductory",
+        "tema": ""
+      },
+      "motivos": [
+        "Faltan titulo, descripcion, idioma o categoria inequívoca",
+        "No se encontro evidencia de acceso o inscripcion actual",
+        "La pagina menciona una prueba o vista previa",
+        "Condicion del certificado no confirmada o contradictoria"
+      ],
+      "fuente": "edX"
+    },
+    {
+      "url": "https://www.futurelearn.com/courses/climate-intelligence-using-climate-data-to-improve-business-decision-making",
+      "id_hallazgo": "HAL-8d7c5e915118",
+      "fecha": "2026-12-23",
+      "publicado": false,
+      "estado": "no_verificado",
+      "motivos": [
+        "robots.txt impide o no permite confirmar el acceso"
+      ]
+    },
+    {
+      "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-building-a-personal-tutor-with-deepseek-and-php-laravel",
+      "id_hallazgo": "HAL-3de5ad6a9798",
+      "fecha": "2026-12-23",
+      "publicado": false,
+      "estado": "revision",
+      "datos": {
+        "titulo": "Building a Personal tutor with DeepSeek and PHP Laravel",
+        "descripcion": "Learn to build a personalized AI tutor using DeepSeek and PHP Laravel. Progress from sending queries and managing sessions to creating a scalable web app with a responsive interface for interactive, tailored academic support.",
+        "proveedor": "CodeSignal - edX",
+        "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-building-a-personal-tutor-with-deepseek-and-php-laravel",
+        "idioma": "",
+        "duracion": "P1W",
+        "nivel": "Introductory",
+        "tema": ""
+      },
+      "motivos": [
+        "Faltan titulo, descripcion, idioma o categoria inequívoca",
+        "No se encontro evidencia de acceso o inscripcion actual",
+        "La pagina menciona una prueba o vista previa",
+        "Condicion del certificado no confirmada o contradictoria"
+      ],
+      "fuente": "edX"
+    },
+    {
+      "url": "https://www.futurelearn.com/courses/climate-literacy-and-action-for-all",
+      "id_hallazgo": "HAL-e04335c17b8f",
+      "fecha": "2026-12-23",
+      "publicado": false,
+      "estado": "no_verificado",
+      "motivos": [
+        "robots.txt impide o no permite confirmar el acceso"
+      ]
+    },
+    {
+      "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-building-a-personal-tutor-with-deepseek-and-php-symfony",
+      "id_hallazgo": "HAL-3bd040180ca6",
+      "fecha": "2026-12-23",
+      "publicado": false,
+      "estado": "revision",
+      "datos": {
+        "titulo": "Building a Personal tutor with DeepSeek and PHP Symfony",
+        "descripcion": "Learn to build a personalized AI tutor using DeepSeek and PHP Symfony. Progress from sending queries and managing sessions to deploying a scalable web app with a responsive interface for interactive, tailored academic support.",
+        "proveedor": "CodeSignal - edX",
+        "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-building-a-personal-tutor-with-deepseek-and-php-symfony",
+        "idioma": "",
+        "duracion": "P1W",
+        "nivel": "Introductory",
+        "tema": ""
+      },
+      "motivos": [
+        "Faltan titulo, descripcion, idioma o categoria inequívoca",
+        "No se encontro evidencia de acceso o inscripcion actual",
+        "La pagina menciona una prueba o vista previa",
+        "Condicion del certificado no confirmada o contradictoria"
+      ],
+      "fuente": "edX"
+    },
+    {
+      "url": "https://www.futurelearn.com/courses/climate-solutions-egypt",
+      "id_hallazgo": "HAL-2717eb5b3feb",
+      "fecha": "2026-12-23",
+      "publicado": false,
+      "estado": "no_verificado",
+      "motivos": [
+        "robots.txt impide o no permite confirmar el acceso"
+      ]
+    },
+    {
+      "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-building-a-personal-tutor-with-deepseek-and-rust",
+      "id_hallazgo": "HAL-c59ac2bf5f2c",
+      "fecha": "2026-12-23",
+      "publicado": false,
+      "estado": "revision",
+      "datos": {
+        "titulo": "Building a Personal Tutor with DeepSeek and Rust",
+        "descripcion": "Build an AI-powered personal tutor with DeepSeek and Rust, progressing from API queries and prompt design to a responsive web application. Use Axum to create, test, and integrate a scalable tutoring service.",
+        "proveedor": "CodeSignal - edX",
+        "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-building-a-personal-tutor-with-deepseek-and-rust",
+        "idioma": "",
+        "duracion": "P2W",
+        "nivel": "Intermediate",
+        "tema": ""
+      },
+      "motivos": [
+        "Faltan titulo, descripcion, idioma o categoria inequívoca",
+        "No se encontro evidencia de acceso o inscripcion actual",
+        "La pagina menciona una prueba o vista previa",
+        "Condicion del certificado no confirmada o contradictoria"
+      ],
+      "fuente": "edX"
+    },
+    {
+      "url": "https://www.futurelearn.com/courses/climate-solutions-india",
+      "id_hallazgo": "HAL-2409f38642c5",
+      "fecha": "2026-12-23",
+      "publicado": false,
+      "estado": "no_verificado",
+      "motivos": [
+        "robots.txt impide o no permite confirmar el acceso"
+      ]
+    },
+    {
+      "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-building-a-personal-tutor-with-ruby-and-deepseek",
+      "id_hallazgo": "HAL-d2249b4fa36a",
+      "fecha": "2026-12-23",
+      "publicado": false,
+      "estado": "revision",
+      "datos": {
+        "titulo": "Building a Personal Tutor with Deepseek and Ruby Sinatra",
+        "descripcion": "Build an AI-powered personal tutor using DeepSeek, Ruby, and Sinatra. Create an interactive chat interface, manage tutoring sessions, and integrate the components into a scalable web application.",
+        "proveedor": "CodeSignal - edX",
+        "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-building-a-personal-tutor-with-ruby-and-deepseek",
+        "idioma": "",
+        "duracion": "P2W",
+        "nivel": "Intermediate",
+        "tema": ""
+      },
+      "motivos": [
+        "Faltan titulo, descripcion, idioma o categoria inequívoca",
+        "No se encontro evidencia de acceso o inscripcion actual",
+        "La pagina menciona una prueba o vista previa",
+        "Condicion del certificado no confirmada o contradictoria"
+      ],
+      "fuente": "edX"
+    },
+    {
+      "url": "https://www.futurelearn.com/courses/climate-solutions-malawi",
+      "id_hallazgo": "HAL-a5b5e3c7d816",
+      "fecha": "2026-12-23",
+      "publicado": false,
+      "estado": "no_verificado",
+      "motivos": [
+        "robots.txt impide o no permite confirmar el acceso"
+      ]
+    },
+    {
+      "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-building-a-personal-tutor-with-springai-and-deepseek",
+      "id_hallazgo": "HAL-3f178973c8ca",
+      "fecha": "2026-12-23",
+      "publicado": false,
+      "estado": "revision",
+      "datos": {
+        "titulo": "Building a Personal Tutor with Spring AI and DeepSeek",
+        "descripcion": "Build an AI-powered personal tutor using Spring Boot, Spring AI, and DeepSeek. Create a responsive chat interface, manage student sessions, and deliver personalized learning interactions.",
+        "proveedor": "CodeSignal - edX",
+        "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-building-a-personal-tutor-with-springai-and-deepseek",
+        "idioma": "",
+        "duracion": "P2W",
+        "nivel": "Intermediate",
+        "tema": ""
+      },
+      "motivos": [
+        "Faltan titulo, descripcion, idioma o categoria inequívoca",
+        "No se encontro evidencia de acceso o inscripcion actual",
+        "La pagina menciona una prueba o vista previa",
+        "Condicion del certificado no confirmada o contradictoria"
+      ],
+      "fuente": "edX"
+    },
+    {
+      "url": "https://www.futurelearn.com/courses/climate-solutions-mexico",
+      "id_hallazgo": "HAL-330a18f4b3e9",
+      "fecha": "2026-12-23",
+      "publicado": false,
+      "estado": "no_verificado",
+      "motivos": [
+        "robots.txt impide o no permite confirmar el acceso"
+      ]
+    },
+    {
+      "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-building-a-sketch-recognition-system-with-convolutional-neural-networks",
+      "id_hallazgo": "HAL-987ea4497dd8",
+      "fecha": "2026-12-23",
+      "publicado": false,
+      "estado": "revision",
+      "datos": {
+        "titulo": "Building a Sketch Recognition System with CNN",
+        "descripcion": "Build an end-to-end drawing recognition system with CNNs. Master data prep, training, and evaluation—from raw sketches to real results. Gain hands-on experience turning messy data into accurate predictions.",
+        "proveedor": "CodeSignal - edX",
+        "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-building-a-sketch-recognition-system-with-convolutional-neural-networks",
+        "idioma": "",
+        "duracion": "P2W",
+        "nivel": "Intermediate",
+        "tema": ""
+      },
+      "motivos": [
+        "Faltan titulo, descripcion, idioma o categoria inequívoca",
+        "No se encontro evidencia de acceso o inscripcion actual",
+        "La pagina menciona una prueba o vista previa",
+        "Condicion del certificado no confirmada o contradictoria"
+      ],
+      "fuente": "edX"
+    },
+    {
+      "url": "https://www.futurelearn.com/courses/climate-solutions-mexico-spanish",
+      "id_hallazgo": "HAL-e5c6ee8c1e54",
+      "fecha": "2026-12-23",
+      "publicado": false,
+      "estado": "no_verificado",
+      "motivos": [
+        "robots.txt impide o no permite confirmar el acceso"
+      ]
+    },
+    {
+      "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-building-a-vector-search-engine-with-pgvector",
+      "id_hallazgo": "HAL-9dfa146e96d6",
+      "fecha": "2026-12-23",
+      "publicado": false,
+      "estado": "revision",
+      "datos": {
+        "titulo": "Building a Vector Search Engine with Pgvector",
+        "descripcion": "This learning path introduces the fundamentals and practical implementation of vector-based search systems, from generating text embeddings to building scalable semantic search with pgvector. Learners will be able to create and manage efficient vector search engines.",
+        "proveedor": "CodeSignal - edX",
+        "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-building-a-vector-search-engine-with-pgvector",
+        "idioma": "",
+        "duracion": "P2W",
+        "nivel": "Intermediate",
+        "tema": ""
+      },
+      "motivos": [
+        "Faltan titulo, descripcion, idioma o categoria inequívoca",
+        "No se encontro evidencia de acceso o inscripcion actual",
+        "La pagina menciona una prueba o vista previa",
+        "Condicion del certificado no confirmada o contradictoria"
+      ],
+      "fuente": "edX"
+    },
+    {
+      "url": "https://www.futurelearn.com/courses/climate-solutions-uae",
+      "id_hallazgo": "HAL-8a25a19a2f34",
+      "fecha": "2026-12-23",
+      "publicado": false,
+      "estado": "no_verificado",
+      "motivos": [
+        "robots.txt impide o no permite confirmar el acceso"
+      ]
+    },
+    {
+      "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-building-a-vector-search-engine-with-pinecone",
+      "id_hallazgo": "HAL-b5a2dd4828af",
+      "fecha": "2026-12-23",
+      "publicado": false,
+      "estado": "revision",
+      "datos": {
+        "titulo": "Building a Vector Search Engine with Pinecone",
+        "descripcion": "This path introduces Pinecone as the backbone for building vector-based search—covering embedding generation, semantic retrieval, and scalable optimization. Learn to create fast, intelligent search systems from the ground up.",
+        "proveedor": "CodeSignal - edX",
+        "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-building-a-vector-search-engine-with-pinecone",
         "idioma": "",
         "duracion": "P2W",
         "nivel": "Intermediate",
