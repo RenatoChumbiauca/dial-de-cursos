@@ -1,18 +1,18 @@
 {
   "version": 2,
-  "ultima_actualizacion": "2026-12-22T19:54:18.771515+00:00",
+  "ultima_actualizacion": "2026-12-23T06:35:03.813235+00:00",
   "cursor": 9,
   "visitas": {
     "GEN-001": 4,
     "GEN-002": 4,
     "GEN-003": 4,
-    "GEN-004": 4,
+    "GEN-004": 5,
     "GEN-005": 1,
     "GEN-006": 1,
-    "MKT-001": 4,
+    "MKT-001": 5,
     "MKT-002": 1,
     "MKT-003": 1,
-    "MKT-004": 3
+    "MKT-004": 4
   },
   "candidatos": [
     {
@@ -3016,9 +3016,20 @@
       "publicado": false
     }
   ],
-  "ultima_ejecucion": "2026-12-22",
+  "ultima_ejecucion": "2026-12-23",
   "ultima_coleccion": null,
-  "errores_ultima_ejecucion": [],
-  "cursor_catalogos": 0,
+  "errores_ultima_ejecucion": [
+    {
+      "fuente": "Semrush Academy",
+      "codigo": null,
+      "error": "Redireccion fuera del dominio oficial"
+    },
+    {
+      "fuente": "OpenLearn",
+      "codigo": 403,
+      "error": "HTTP Error 403: Forbidden"
+    }
+  ],
+  "cursor_catalogos": 3,
   "motor": "catalogos_oficiales_v1"
 }
