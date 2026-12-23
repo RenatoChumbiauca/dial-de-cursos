@@ -23,13 +23,9 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-
   buscar:
-
     if: github.ref == 'refs/heads/main'
-
     runs-on: ubuntu-latest
-
     timeout-minutes: 30
 
     permissions:
@@ -40,7 +36,6 @@ jobs:
       desplegar: ${{ steps.guardar.outputs.desplegar }}
 
     steps:
-
       - name: Descargar repositorio
         uses: actions/checkout@v7
         with:
@@ -57,10 +52,8 @@ jobs:
           MODO: ${{ inputs.modo }}
           EVENTO: ${{ github.event_name }}
         run: |
-          python - <<'PY'
           import json
           import os
-
           from datetime import datetime
           from pathlib import Path
           from zoneinfo import ZoneInfo
@@ -105,37 +98,27 @@ jobs:
               'a',
               encoding='utf-8'
           ) as f:
-
               print(
                   'ejecutar=' + str(ejecutar).lower(),
                   file=f
               )
-
-              print(
-                  'modo=' + modo,
-                  file=f
-              )
-
+              print('modo=' + modo, file=f)
               print(
                   'publicar=' + str(publicar).lower(),
                   file=f
               )
 
           if not ejecutar:
-
               with open(
                   os.environ['GITHUB_STEP_SUMMARY'],
                   'a',
                   encoding='utf-8'
               ) as f:
-
                   print(
-                      'Dia intermedio. El buscador '
-                      'se ejecuta cada tres dias.',
+                      'Dia intermedio. La busqueda se realiza cada tres dias.',
                       file=f
                   )
-
-          PY
+        shell: python
 
       - name: Comprobar archivos Python
         if: steps.control.outputs.ejecutar == 'true'
@@ -143,18 +126,17 @@ jobs:
           python -m py_compile scripts/buscar_cursos.py
           python -m py_compile scripts/depurar_hallazgos.py
           python -m py_compile scripts/verificar_cursos.py
+          python -m py_compile scripts/verificar_fuentes.py
 
       - name: Ejecutar busqueda
         id: busqueda
         if: steps.control.outputs.ejecutar == 'true' && (steps.control.outputs.modo == 'buscar_y_verificar' || steps.control.outputs.modo == 'buscar_y_depurar')
         continue-on-error: true
-        run: |
-          python scripts/buscar_cursos.py
+        run: python scripts/buscar_cursos.py
 
       - name: Depurar hallazgos
         if: steps.control.outputs.ejecutar == 'true'
-        run: |
-          python scripts/depurar_hallazgos.py
+        run: python scripts/depurar_hallazgos.py
 
       - name: Verificar fichas oficiales
         if: steps.control.outputs.ejecutar == 'true' && (steps.control.outputs.modo == 'verificar' || steps.control.outputs.modo == 'buscar_y_verificar' || steps.control.outputs.modo == 'incorporar_verificados')
@@ -162,31 +144,21 @@ jobs:
           PUBLICAR: ${{ steps.control.outputs.publicar }}
         shell: bash
         run: |
-
           set -euo pipefail
 
           if [ "$PUBLICAR" = 'true' ]; then
-
-            python scripts/verificar_cursos.py \
-              --limite 60 \
-              --publicar | tee -a "$GITHUB_STEP_SUMMARY"
-
+            python scripts/verificar_fuentes.py --limite 60 --publicar | tee -a "$GITHUB_STEP_SUMMARY"
           else
-
-            python scripts/verificar_cursos.py \
-              --limite 60 | tee -a "$GITHUB_STEP_SUMMARY"
-
+            python scripts/verificar_fuentes.py --limite 60 | tee -a "$GITHUB_STEP_SUMMARY"
           fi
 
       - name: Guardar resultados
         id: guardar
         if: steps.control.outputs.ejecutar == 'true'
         run: |
-
           set -euo pipefail
 
           git config user.name "github-actions[bot]"
-
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
           git add logs/hallazgos.json
@@ -198,35 +170,25 @@ jobs:
           fi
 
           if git diff --cached --quiet -- data/cursos.json; then
-
             echo 'desplegar=false' >> "$GITHUB_OUTPUT"
-
           else
-
             echo 'desplegar=true' >> "$GITHUB_OUTPUT"
-
           fi
 
           if git diff --cached --quiet; then
-
-            echo "No hay cambios nuevos."
-
+            echo 'No hay cambios nuevos.'
           else
-
-            git commit -m "Buscar y verificar cursos"
-
+            git commit -m "Buscar y verificar cursos por fuentes"
             git pull --rebase origin main
-
             git push origin main
-
           fi
 
       - name: Resumen de busqueda
         if: steps.control.outputs.ejecutar == 'true'
         env:
           RESULTADO: ${{ steps.busqueda.outcome }}
+        shell: python
         run: |
-          python - <<'PY'
           import json
           import os
           from pathlib import Path
@@ -238,9 +200,7 @@ jobs:
           )
 
           resumen = json.loads(
-              Path(
-                  'logs/hallazgos_depurados.json'
-              ).read_text(
+              Path('logs/hallazgos_depurados.json').read_text(
                   encoding='utf-8'
               )
           )['resumen']
@@ -254,34 +214,33 @@ jobs:
               print('\n## Buscador', file=f)
 
               print(
-                  'Resultado de la etapa de busqueda: '
+                  'Resultado de la busqueda: '
                   + os.environ['RESULTADO'],
                   file=f
               )
 
-              for k, v in resumen.items():
-
-                  print(f'- {k}: {v}', file=f)
+              for k, valor in resumen.items():
+                  print(
+                      f'- {k}: {valor}',
+                      file=f
+                  )
 
               if os.environ['RESULTADO'] != 'skipped':
 
-                  for e in bruto.get(
-                      'errores_ultima_ejecucion',
-                      []
+                  for error in bruto.get(
+                      'errores_ultima_ejecucion', []
                   ):
-
                       print(
-                          '- Fuente con error: ' + str(e),
+                          '- Fuente con error: '
+                          + str(error),
                           file=f
                       )
 
           if os.environ['RESULTADO'] == 'failure':
-
               print(
                   '::warning::La busqueda fallo; '
                   'se verificaron los hallazgos guardados.'
               )
-          PY
 
       - name: Configurar GitHub Pages
         if: steps.guardar.outputs.desplegar == 'true'
@@ -290,9 +249,7 @@ jobs:
       - name: Preparar archivos de la web
         if: steps.guardar.outputs.desplegar == 'true'
         run: |
-
           test -f index.html
-
           test -f data/cursos.json
 
           mkdir -p "$RUNNER_TEMP/dial-web"
@@ -305,13 +262,9 @@ jobs:
         with:
           path: ${{ runner.temp }}/dial-web
 
-
   desplegar:
-
     needs: buscar
-
     if: needs.buscar.outputs.desplegar == 'true'
-
     runs-on: ubuntu-latest
 
     permissions:
@@ -324,7 +277,6 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
 
     steps:
-
       - name: Publicar sitio web
         id: deployment
         uses: actions/deploy-pages@v4
