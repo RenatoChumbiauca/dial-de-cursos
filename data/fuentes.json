@@ -11,7 +11,7 @@
     "verificar_certificado": true,
     "verificar_vigencia": true,
     "evitar_duplicados": true,
-    "publicacion_automatica": false
+    "publicacion_automatica": true
   },
   "fuentes": [
     {
