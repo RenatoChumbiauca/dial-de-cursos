@@ -1,0 +1,3139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Administración | Dial de Cursos</title>
+
+<style>
+:root {
+    --navy: #0D1B2E;
+    --teal: #00C9A7;
+    --coral: #FF6B4A;
+    --bg: #f4f6f8;
+    --text: #122336;
+    --muted: #637283;
+    --border: #dde3e8;
+    --green: #006e60;
+    --red: #ae3340;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Montserrat, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    font-size: 14px;
+}
+
+button, input, select, textarea {
+    font: inherit;
+}
+
+h1, h2, h3, p {
+    margin: 0;
+}
+
+a {
+    color: var(--green);
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+button, .button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    border: 1px solid transparent;
+    padding: 11px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 650;
+    line-height: 1.3;
+    text-decoration: none;
+}
+
+button:disabled {
+    opacity: .45;
+    cursor: not-allowed;
+}
+
+button:focus-visible, a:focus-visible {
+    outline: 3px solid var(--teal);
+    outline-offset: 2px;
+}
+
+.primary {
+    background: var(--navy);
+    color: white;
+}
+
+.accent {
+    background: var(--teal);
+    color: var(--navy);
+}
+
+.outline {
+    background: white;
+    border-color: var(--border);
+    color: var(--text);
+}
+
+.soft {
+    background: #e7f7f3;
+    color: var(--green);
+}
+
+.danger {
+    background: white;
+    color: var(--red);
+    border-color: #edced2;
+}
+
+.compact {
+    padding: 8px 10px;
+    font-size: 12px;
+}
+
+.hidden {
+    display: none !important;
+}
+
+.app {
+    display: grid;
+    grid-template-columns: 230px minmax(0, 1fr);
+    min-height: 100vh;
+}
+
+aside {
+    background: var(--navy);
+    color: white;
+    padding: 26px 17px;
+    display: flex;
+    flex-direction: column;
+    position: sticky;
+    top: 0;
+    height: 100vh;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 0 5px 25px;
+    border-bottom: 1px solid #ffffff22;
+    margin-bottom: 25px;
+}
+
+.brand-mark {
+    color: var(--teal);
+    font-size: 28px;
+    font-weight: 800;
+    letter-spacing: -3px;
+}
+
+.brand-copy {
+    font-size: 14px;
+    font-weight: 800;
+    line-height: 1.25;
+}
+
+.brand-copy em {
+    color: var(--coral);
+    font-style: normal;
+}
+
+.brand-copy small {
+    display: block;
+    color: #a1b2c6;
+    font-size: 10px;
+    margin-top: 5px;
+}
+
+nav {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.nav-item {
+    width: 100%;
+    justify-content: flex-start;
+    background: transparent;
+    color: #dbe7ef;
+    text-align: left;
+    font-size: 13px;
+}
+
+.nav-item:hover,
+.nav-item.active {
+    background: #1a344b;
+}
+
+.nav-item.active {
+    border-left: 3px solid var(--teal);
+}
+
+.nav-badge {
+    margin-left: auto;
+    background: #ffffff15;
+    padding: 3px 7px;
+    border-radius: 5px;
+    font-size: 11px;
+}
+
+.nav-item.active .nav-badge {
+    background: var(--teal);
+    color: var(--navy);
+}
+
+.aside-bottom {
+    margin-top: auto;
+    padding: 18px 6px 0;
+    border-top: 1px solid #ffffff22;
+    color: #a7b8c9;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.aside-bottom a {
+    display: block;
+    color: #a7ddd5;
+    margin-bottom: 8px;
+}
+
+main {
+    width: 100%;
+    max-width: 1500px;
+    padding: 30px 32px;
+    margin: auto;
+}
+
+.top,
+.load-head,
+.content-head,
+.foot {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.top {
+    margin-bottom: 22px;
+}
+
+.top h1 {
+    font-size: clamp(23px, 3vw, 32px);
+    letter-spacing: -.8px;
+}
+
+.top p,
+.load-head p,
+.content-head p {
+    margin-top: 6px;
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.top-actions,
+.session-actions,
+.copy-tools {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.load-area,
+.content,
+.stat {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    box-shadow: 0 3px 14px #0d1b2e09;
+}
+
+.load-area {
+    padding: 20px;
+}
+
+.load-area h2,
+.content h2 {
+    font-size: 17px;
+}
+
+.file-line {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-top: 16px;
+}
+
+.file-box {
+    border: 1px solid var(--border);
+    padding: 13px;
+    border-radius: 9px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 9px;
+}
+
+.file-info {
+    min-width: 0;
+}
+
+.file-info strong {
+    font-size: 13px;
+}
+
+.file-state {
+    font-size: 11px;
+    color: var(--muted);
+    margin-top: 5px;
+}
+
+.file-state.ok {
+    color: var(--green);
+    font-weight: 650;
+}
+
+.file-btns {
+    display: flex;
+    align-items: flex-end;
+    flex-direction: column;
+    gap: 6px;
+    flex-shrink: 0;
+}
+
+.file-btns a {
+    font-size: 11px;
+}
+
+.grid-stats {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+    margin: 18px 0;
+}
+
+.stat {
+    padding: 18px;
+}
+
+.stat-label {
+    font-size: 12px;
+    font-weight: 650;
+    color: var(--muted);
+}
+
+.stat-value {
+    font-size: 32px;
+    font-weight: 800;
+    margin-top: 5px;
+}
+
+.stat-note {
+    font-size: 11px;
+    color: var(--muted);
+    margin-top: 4px;
+}
+
+.stat.pending .stat-value {
+    color: #926013;
+}
+
+.stat.ready .stat-value {
+    color: var(--green);
+}
+
+.content {
+    overflow: hidden;
+}
+
+.content-head {
+    padding: 20px;
+    border-bottom: 1px solid var(--border);
+}
+
+.filters {
+    padding: 14px 20px;
+    display: grid;
+    grid-template-columns: minmax(180px, 1fr) 185px 168px;
+    gap: 9px;
+    border-bottom: 1px solid var(--border);
+}
+
+.control {
+    width: 100%;
+    min-width: 0;
+    padding: 10px 12px;
+    border: 1px solid #d7dfe5;
+    border-radius: 7px;
+    background: white;
+    color: var(--text);
+}
+
+.control:focus {
+    outline: 2px solid var(--teal);
+    outline-offset: -1px;
+}
+
+.table-wrap {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+th {
+    padding: 13px;
+    background: #f7f9fa;
+    color: var(--muted);
+    font-size: 11px;
+    text-align: left;
+    text-transform: uppercase;
+}
+
+td {
+    padding: 14px 12px;
+    border-bottom: 1px solid #e9edf0;
+    vertical-align: middle;
+    font-size: 12px;
+    overflow-wrap: anywhere;
+}
+
+.title-cell strong {
+    display: block;
+    font-size: 13px;
+    line-height: 1.4;
+}
+
+.row-sub {
+    display: block;
+    margin-top: 5px;
+    font-size: 11px;
+    color: var(--muted);
+    line-height: 1.4;
+}
+
+.chip {
+    display: inline-block;
+    padding: 5px 8px;
+    border-radius: 5px;
+    background: #edf1f5;
+    font-size: 11px;
+    font-weight: 650;
+    color: #475d70;
+}
+
+.chip.marketing {
+    background: #fff0eb;
+    color: #a5442e;
+}
+
+.chip.ia {
+    background: #e8eefb;
+    color: #385a99;
+}
+
+.chip.sos {
+    background: #e2f6ef;
+    color: #20765d;
+}
+
+.row-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 5px;
+}
+
+.row-actions button,
+.row-actions a {
+    font-size: 11px;
+    padding: 7px 9px;
+}
+
+.empty {
+    padding: 50px 25px;
+    text-align: center;
+    min-height: 220px;
+    display: grid;
+    place-items: center;
+}
+
+.empty h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.empty p {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.6;
+    max-width: 450px;
+}
+
+.pagination {
+    padding: 15px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 12px;
+    color: var(--muted);
+    gap: 10px;
+    border-top: 1px solid var(--border);
+}
+
+.hint {
+    padding: 15px 20px;
+    background: #fbfcfd;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.foot {
+    margin-top: 18px;
+    font-size: 11px;
+    color: var(--muted);
+}
+
+.msg {
+    display: none;
+    margin-top: 13px;
+    padding: 12px;
+    color: var(--green);
+    background: #edf8f5;
+    border: 1px solid #c5e7df;
+    border-radius: 8px;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.msg.visible {
+    display: block;
+}
+
+.msg.error {
+    color: #882935;
+    background: #fff1f1;
+    border-color: #f1d0d0;
+}
+
+.msg.warning {
+    color: #845713;
+    background: #fff8e7;
+    border-color: #f1ddaf;
+}
+
+dialog {
+    width: min(750px, calc(100vw - 28px));
+    max-height: calc(100vh - 32px);
+    overflow: auto;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 0;
+    color: var(--text);
+    box-shadow: 0 22px 75px #0d1b2e44;
+}
+
+dialog::backdrop {
+    background: #0d1b2e88;
+    backdrop-filter: blur(2px);
+}
+
+.modal-head {
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    border-bottom: 1px solid var(--border);
+}
+
+.modal-head h2 {
+    font-size: 20px;
+}
+
+.modal-head p {
+    color: var(--muted);
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+.modal-body {
+    padding: 20px;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    gap: 7px;
+}
+
+.field label {
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.field small {
+    color: var(--muted);
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+.field textarea {
+    min-height: 85px;
+    resize: vertical;
+}
+
+.field-link {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+}
+
+.span2 {
+    grid-column: 1 / -1;
+}
+
+.form-check {
+    background: #eff8f6;
+    border: 1px solid #d1eae3;
+    border-radius: 8px;
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 13px;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.form-check input {
+    accent-color: var(--green);
+    width: 17px;
+    height: 17px;
+    flex-shrink: 0;
+}
+
+.form-footer {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 8px;
+    padding: 16px 20px;
+    border-top: 1px solid var(--border);
+    background: white;
+    position: sticky;
+    bottom: 0;
+}
+
+.error-text {
+    display: none;
+    background: #fff1f2;
+    color: var(--red);
+    padding: 12px;
+    margin-top: 12px;
+    border-radius: 8px;
+}
+
+.error-text.visible {
+    display: block;
+}
+
+.export-help {
+    font-size: 13px;
+    line-height: 1.7;
+    color: var(--muted);
+    margin-bottom: 16px;
+}
+
+.manual-copy {
+    min-height: 190px;
+    font-family: monospace;
+    font-size: 11px;
+    margin-top: 12px;
+}
+
+@media (max-width: 1000px) {
+    .app {
+        grid-template-columns: 190px minmax(0, 1fr);
+    }
+
+    main {
+        padding: 24px;
+    }
+
+    .filters {
+        grid-template-columns: 1fr 150px 140px;
+    }
+}
+
+@media (max-width: 800px) {
+    .app {
+        display: block;
+    }
+
+    aside {
+        position: relative;
+        height: auto;
+        padding: 15px;
+    }
+
+    .brand {
+        padding-bottom: 12px;
+        margin-bottom: 12px;
+    }
+
+    nav {
+        flex-direction: row;
+        overflow-x: auto;
+    }
+
+    .nav-item {
+        width: auto;
+        flex-shrink: 0;
+    }
+
+    .aside-bottom {
+        display: none;
+    }
+
+    main {
+        padding: 18px 12px;
+    }
+
+    .file-line,
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .grid-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .stat {
+        padding: 13px;
+    }
+
+    .stat-value {
+        font-size: 25px;
+    }
+
+    .filters {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .filters input {
+        grid-column: 1 / -1;
+    }
+
+    table {
+        min-width: 680px;
+    }
+
+    .span2 {
+        grid-column: auto;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="app">
+
+<aside>
+
+    <div class="brand">
+        <span class="brand-mark">))</span>
+
+        <div class="brand-copy">
+            MARKETING EN<br>
+            SINTON<em>IA</em>
+            <small>DIAL DE CURSOS</small>
+        </div>
+    </div>
+
+    <nav>
+        <button class="nav-item active" data-view="pending">
+            Pendientes
+            <span class="nav-badge" id="nav-pending">—</span>
+        </button>
+
+        <button class="nav-item" data-view="published">
+            Publicados
+            <span class="nav-badge" id="nav-published">—</span>
+        </button>
+
+        <button class="nav-item" data-view="rejected">
+            Descartados
+            <span class="nav-badge" id="nav-rejected">0</span>
+        </button>
+
+        <button class="nav-item" data-view="retired">
+            Retirados
+            <span class="nav-badge" id="nav-retired">0</span>
+        </button>
+    </nav>
+
+    <div class="aside-bottom">
+        <a href="https://renatochumbiauca.github.io/dial-de-cursos/"
+           target="_blank" rel="noopener noreferrer">
+           Ver página pública ↗
+        </a>
+
+        <a href="https://github.com/RenatoChumbiauca/dial-de-cursos/blob/main/data/fuentes.json"
+           target="_blank" rel="noopener noreferrer">
+           Registro de fuentes ↗
+        </a>
+
+        Sin conexión a IA ni credenciales.
+    </div>
+
+</aside>
+
+<main>
+
+    <header class="top">
+
+        <div>
+            <h1>Administración de cursos</h1>
+            <p>Revisa candidatos y actualiza el catálogo de Dial de Cursos.</p>
+        </div>
+
+        <div class="top-actions">
+            <button class="outline" id="add-course" disabled>
+                + Agregar curso
+            </button>
+
+            <button class="accent" id="open-export" disabled>
+                ↑ Exportar catálogo
+            </button>
+        </div>
+
+    </header>
+
+    <section class="load-area">
+
+        <div class="load-head">
+            <div>
+                <h2>Cargar datos</h2>
+                <p>Conecta los archivos del repositorio o importa copias locales.</p>
+            </div>
+
+            <button class="primary" id="load-online">
+                ↻ Cargar desde GitHub
+            </button>
+        </div>
+
+        <div class="file-line">
+
+            <div class="file-box">
+                <div class="file-info">
+                    <strong>Catálogo publicado</strong>
+                    <div id="catalog-state" class="file-state">
+                        Sin cargar · cursos.json
+                    </div>
+                </div>
+
+                <div class="file-btns">
+                    <button class="outline compact" id="import-catalog">
+                        Importar
+                    </button>
+
+                    <a href="https://github.com/RenatoChumbiauca/dial-de-cursos/blob/main/data/cursos.json"
+                       target="_blank" rel="noopener noreferrer">
+                        Abrir en GitHub ↗
+                    </a>
+                </div>
+            </div>
+
+            <div class="file-box">
+                <div class="file-info">
+                    <strong>Hallazgos del buscador</strong>
+                    <div id="findings-state" class="file-state">
+                        Sin cargar · hallazgos_depurados.json
+                    </div>
+                </div>
+
+                <div class="file-btns">
+                    <button class="outline compact" id="import-findings">
+                        Importar
+                    </button>
+
+                    <a href="https://github.com/RenatoChumbiauca/dial-de-cursos/blob/main/logs/hallazgos_depurados.json"
+                       target="_blank" rel="noopener noreferrer">
+                        Abrir en GitHub ↗
+                    </a>
+                </div>
+            </div>
+
+        </div>
+
+        <div role="status" aria-live="polite" class="msg" id="message"></div>
+
+        <input type="file" id="catalog-file" accept=".json,application/json" hidden>
+        <input type="file" id="findings-file" accept=".json,application/json" hidden>
+        <input type="file" id="session-file" accept=".json,application/json" hidden>
+
+    </section>
+
+    <section class="grid-stats">
+
+        <div class="stat">
+            <div class="stat-label">Cursos en catálogo</div>
+            <div class="stat-value" id="stat-published">—</div>
+            <div class="stat-note" id="category-count">Carga el catálogo</div>
+        </div>
+
+        <div class="stat pending">
+            <div class="stat-label">Pendientes de revisión</div>
+            <div class="stat-value" id="stat-pending">—</div>
+            <div class="stat-note">Sin repetir los publicados</div>
+        </div>
+
+        <div class="stat ready">
+            <div class="stat-label">Nuevas incorporaciones</div>
+            <div class="stat-value" id="stat-new">0</div>
+            <div class="stat-note">En esta sesión</div>
+        </div>
+
+        <div class="stat">
+            <div class="stat-label">Descartados</div>
+            <div class="stat-value" id="stat-rejected">0</div>
+            <div class="stat-note">Guardados localmente</div>
+        </div>
+
+    </section>
+
+    <section class="content">
+
+        <div class="content-head">
+            <div>
+                <h2 id="section-title">Cursos pendientes de revisión</h2>
+                <p id="section-note">Selecciona un candidato y verifica su ficha oficial.</p>
+            </div>
+
+            <span class="chip" id="view-count">0 resultados</span>
+        </div>
+
+        <div class="filters">
+
+            <input id="search"
+                   class="control"
+                   placeholder="Buscar curso, proveedor o URL"
+                   aria-label="Buscar cursos">
+
+            <select id="filter-category" class="control" aria-label="Categoría">
+                <option value="">Todas las categorías</option>
+                <option value="Marketing digital">Marketing</option>
+                <option value="Inteligencia Artificial">Inteligencia artificial</option>
+                <option value="Sostenibilidad">Sostenibilidad</option>
+                <option value="__unknown">Sin categoría</option>
+            </select>
+
+            <select id="filter-source" class="control" aria-label="Fuente">
+                <option value="">Todas las fuentes</option>
+            </select>
+
+        </div>
+
+        <div class="table-wrap" id="table-wrap">
+
+            <table>
+
+                <colgroup>
+                    <col style="width:39%">
+                    <col style="width:16%">
+                    <col style="width:18%">
+                    <col style="width:27%">
+                </colgroup>
+
+                <thead>
+                    <tr>
+                        <th>Curso</th>
+                        <th>Fuente</th>
+                        <th>Categoría</th>
+                        <th style="text-align:right">Acciones</th>
+                    </tr>
+                </thead>
+
+                <tbody id="course-rows"></tbody>
+
+            </table>
+
+        </div>
+
+        <div class="empty hidden" id="empty">
+            <div>
+                <h3 id="empty-title"></h3>
+                <p id="empty-description"></p>
+            </div>
+        </div>
+
+        <div class="pagination hidden" id="pagination">
+
+            <span id="pagination-text"></span>
+
+            <div>
+                <button class="outline compact" id="prev-page">
+                    ← Anterior
+                </button>
+
+                <button class="outline compact" id="next-page">
+                    Siguiente →
+                </button>
+            </div>
+
+        </div>
+
+        <div class="hint" id="table-hint">
+            Los hallazgos son enlaces candidatos.
+            Verifica la disponibilidad, gratuidad y certificación antes de publicar.
+        </div>
+
+    </section>
+
+    <footer class="foot">
+
+        <span id="session-state">
+            Los cambios permanecen en tu navegador hasta exportarlos.
+        </span>
+
+        <div class="session-actions">
+            <button class="outline compact" id="save-session" disabled>
+                Guardar sesión
+            </button>
+
+            <button class="outline compact" id="load-session">
+                Abrir sesión
+            </button>
+
+            <button class="outline compact" id="reset-session">
+                Reiniciar panel
+            </button>
+        </div>
+
+    </footer>
+
+</main>
+
+</div>
+
+<dialog id="course-dialog">
+
+    <form id="course-form">
+
+        <div class="modal-head">
+            <div>
+                <h2 id="form-title">Revisar curso</h2>
+                <p id="form-subtitle">Completa la información de la página oficial.</p>
+            </div>
+
+            <button type="button" class="outline" id="close-course">
+                ×
+            </button>
+        </div>
+
+        <div class="modal-body">
+
+            <div class="form-grid">
+
+                <div class="field span2">
+
+                    <div class="field-link">
+                        <label for="f-url">Enlace oficial *</label>
+
+                        <a id="official-link"
+                           href="#"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            Consultar ficha ↗
+                        </a>
+                    </div>
+
+                    <input type="url" id="f-url" class="control" required>
+
+                    <small id="candidate-hint"></small>
+
+                </div>
+
+                <div class="field span2">
+                    <label for="f-title">Título oficial *</label>
+                    <input id="f-title" class="control" required maxlength="220">
+                </div>
+
+                <div class="field">
+                    <label for="f-provider">Institución y plataforma *</label>
+                    <input id="f-provider" class="control" required maxlength="180">
+                </div>
+
+                <div class="field">
+                    <label for="f-category">Categoría *</label>
+
+                    <select id="f-category" class="control" required>
+                        <option value="">Seleccionar categoría</option>
+                        <option>Marketing digital</option>
+                        <option>Inteligencia Artificial</option>
+                        <option>Sostenibilidad</option>
+                    </select>
+                </div>
+
+                <div class="field">
+                    <label for="f-subcategory">Tema específico</label>
+                    <input id="f-subcategory" class="control" maxlength="100">
+                </div>
+
+                <div class="field">
+                    <label for="f-language">Idioma *</label>
+
+                    <select id="f-language" class="control" required>
+                        <option value="">Seleccionar</option>
+                        <option>Español</option>
+                        <option>Inglés</option>
+                        <option>Español e inglés</option>
+                        <option>Portugués</option>
+                        <option>Francés</option>
+                        <option>Otro</option>
+                        <option>No especificado</option>
+                    </select>
+                </div>
+
+                <div class="field">
+                    <label for="f-level">Nivel</label>
+
+                    <select id="f-level" class="control">
+                        <option value="">No especificado</option>
+                        <option>Inicial</option>
+                        <option>Intermedio</option>
+                        <option>Avanzado</option>
+                        <option>Abierto</option>
+                        <option>Universitario</option>
+                    </select>
+                </div>
+
+                <div class="field">
+                    <label for="f-duration">Duración</label>
+                    <input id="f-duration" class="control" placeholder="Ej. 3 semanas">
+                </div>
+
+                <div class="field">
+
+                    <label for="f-free">Modalidad gratuita *</label>
+
+                    <select id="f-free" class="control" required>
+                        <option value="">Seleccionar modalidad</option>
+                        <option>Gratis con certificado</option>
+                        <option>Gratis con credencial digital</option>
+                        <option>Gratis para auditar</option>
+                        <option>Gratis con acceso limitado</option>
+                        <option>Gratis sin certificado</option>
+                    </select>
+
+                    <small>
+                        Las pruebas de pago y el acceso gratuito a un fragmento
+                        no cuentan como curso gratuito.
+                    </small>
+
+                </div>
+
+                <div class="field">
+                    <label for="f-expiry">Fecha límite (opcional)</label>
+                    <input type="date" id="f-expiry" class="control">
+                </div>
+
+                <div class="field span2">
+                    <label for="f-description">Descripción breve *</label>
+
+                    <textarea id="f-description"
+                              class="control"
+                              required
+                              maxlength="500"
+                              placeholder="Contenido y condiciones de acceso gratuito."></textarea>
+                </div>
+
+                <div class="span2 form-check">
+                    <input type="checkbox" id="f-confirm" required>
+
+                    <label for="f-confirm">
+                        Confirmo haber revisado la disponibilidad,
+                        pertinencia, gratuidad y condiciones de certificación
+                        en la ficha oficial. No es una prueba de pago.
+                    </label>
+                </div>
+
+            </div>
+
+            <div class="error-text" id="form-error" role="alert"></div>
+
+        </div>
+
+        <div class="form-footer">
+            <button type="button" class="outline" id="cancel-course">
+                Cancelar
+            </button>
+
+            <button type="submit" class="accent" id="form-submit">
+                Aprobar e incorporar
+            </button>
+        </div>
+
+    </form>
+
+</dialog>
+
+<dialog id="reject-dialog">
+
+    <form id="reject-form">
+
+        <div class="modal-head">
+            <div>
+                <h2>Descartar candidato</h2>
+                <p id="reject-title"></p>
+            </div>
+
+            <button type="button" class="outline" id="close-reject">
+                ×
+            </button>
+        </div>
+
+        <div class="modal-body">
+
+            <div class="field">
+
+                <label for="reject-reason">Motivo *</label>
+
+                <select class="control" id="reject-reason" required>
+                    <option value="">Seleccionar motivo</option>
+                    <option>No está disponible</option>
+                    <option>No es gratuito</option>
+                    <option>Prueba o acceso parcial</option>
+                    <option>No corresponde a las categorías</option>
+                    <option>No es un curso</option>
+                    <option>Duplicado temático</option>
+                    <option>Otro motivo</option>
+                </select>
+
+            </div>
+
+        </div>
+
+        <div class="form-footer">
+
+            <button type="button" class="outline" id="cancel-reject">
+                Cancelar
+            </button>
+
+            <button type="submit" class="danger">
+                Descartar
+            </button>
+
+        </div>
+
+    </form>
+
+</dialog>
+
+<dialog id="export-dialog">
+
+    <div class="modal-head">
+
+        <div>
+            <h2>Exportar catálogo</h2>
+            <p id="export-summary"></p>
+        </div>
+
+        <button class="outline" id="close-export">
+            ×
+        </button>
+
+    </div>
+
+    <div class="modal-body">
+
+        <div class="export-help">
+
+            <strong>Publica los cambios en GitHub:</strong>
+
+            <ol>
+                <li>Copia el JSON completo.</li>
+                <li>Abre el editor de GitHub.</li>
+                <li>Selecciona todo el contenido anterior y pega el nuevo.</li>
+                <li>Presiona <strong>Commit changes</strong>.</li>
+                <li>Revisa la ejecución de publicación.</li>
+            </ol>
+
+            El archivo exportado incluye todos los cursos vigentes del catálogo.
+
+        </div>
+
+        <div class="copy-tools">
+
+            <button class="primary" id="copy-json">
+                Copiar JSON completo
+            </button>
+
+            <button class="outline" id="download-json">
+                Descargar cursos.json
+            </button>
+
+            <a class="button outline"
+               href="https://github.com/RenatoChumbiauca/dial-de-cursos/edit/main/data/cursos.json"
+               target="_blank"
+               rel="noopener noreferrer">
+                Abrir editor de GitHub ↗
+            </a>
+
+        </div>
+
+        <textarea class="control manual-copy"
+                  id="export-text"
+                  readonly
+                  aria-label="JSON completo del catálogo"></textarea>
+
+        <div class="msg" id="copy-message" role="status"></div>
+
+    </div>
+
+    <div class="form-footer">
+        <button id="done-export" class="outline">
+            Cerrar
+        </button>
+    </div>
+
+</dialog>
+
+<script>
+
+'use strict';
+
+(() => {
+
+    const $ = id => document.getElementById(id);
+
+    const CATEGORIES = [
+        'Marketing digital',
+        'Inteligencia Artificial',
+        'Sostenibilidad'
+    ];
+
+    const FREE = [
+        'Gratis con certificado',
+        'Gratis con credencial digital',
+        'Gratis para auditar',
+        'Gratis con acceso limitado',
+        'Gratis sin certificado'
+    ];
+
+    const PAGE_SIZE = 18;
+
+    const STORE = 'dial-cursos-admin-session-v1';
+
+    const RAW =
+        'https://raw.githubusercontent.com/RenatoChumbiauca/dial-de-cursos/main/';
+
+    const emptyState = () => ({
+        version: 1,
+        catalog: null,
+        findings: null,
+        catalogName: null,
+        findingsName: null,
+        rejected: {},
+        retired: [],
+        addedIds: [],
+        dirty: false
+    });
+
+    let state = emptyState();
+    let view = 'pending';
+    let page = 1;
+    let editing = null;
+    let rejecting = null;
+    let storageAvailable = true;
+
+    const clone = value => JSON.parse(JSON.stringify(value));
+
+    const str = value =>
+        typeof value === 'string' ? value.trim() : '';
+
+    const norm = value =>
+        String(value ?? '')
+            .toLowerCase()
+            .normalize('NFD')
+            .replace(/[\u0300-\u036f]/g, '')
+            .trim();
+
+    const days = () =>
+        new Intl.DateTimeFormat('sv-SE', {
+            timeZone: 'America/Lima',
+            year: 'numeric',
+            month: '2-digit',
+            day: '2-digit'
+        }).format(new Date());
+
+    function category(x) {
+
+        const n = norm(x);
+
+        if (n === 'ia' || n === 'inteligencia artificial') {
+            return 'Inteligencia Artificial';
+        }
+
+        if (n === 'marketing' || n === 'marketing digital') {
+            return 'Marketing digital';
+        }
+
+        if (n === 'sostenibilidad') {
+            return 'Sostenibilidad';
+        }
+
+        return '';
+    }
+
+    function urlSafe(value) {
+
+        try {
+
+            const u = new URL(str(value));
+
+            return u.protocol === 'https:' &&
+                   !u.username &&
+                   !u.password
+                   ? u.href
+                   : null;
+
+        } catch {
+            return null;
+        }
+    }
+
+    function keyUrl(value) {
+
+        try {
+
+            const u = new URL(str(value));
+
+            if (!['https:', 'http:'].includes(u.protocol)) {
+                return '';
+            }
+
+            u.hash = '';
+
+            for (const k of [...u.searchParams.keys()]) {
+
+                if (
+                    /^utm_/i.test(k) ||
+                    [
+                        'ref',
+                        'source',
+                        'fbclid',
+                        'gclid',
+                        'msclkid',
+                        'irclickid',
+                        'irgwc',
+                        'awc'
+                    ].includes(k.toLowerCase())
+                ) {
+                    u.searchParams.delete(k);
+                }
+            }
+
+            u.searchParams.sort();
+
+            return (
+                u.hostname.toLowerCase().replace(/^www\./, '') +
+                (u.pathname.replace(/\/+$/, '') || '/') +
+                (u.search || '')
+            );
+
+        } catch {
+            return '';
+        }
+    }
+
+    function ckey(c) {
+        return keyUrl(c.url) || 'id:' + str(c.id);
+    }
+
+    function catalogRows() {
+        return state.catalog?.cursos || [];
+    }
+
+    function findingsRows() {
+        return state.findings?.candidatos || [];
+    }
+
+    function publishedIndex() {
+
+        const urls = new Set();
+        const ids = new Set();
+
+        for (const c of catalogRows()) {
+
+            if (keyUrl(c.url)) {
+                urls.add(keyUrl(c.url));
+            }
+
+            if (c.id_hallazgo) {
+                ids.add(str(c.id_hallazgo));
+            }
+        }
+
+        return { urls, ids };
+    }
+
+    function candidateIsPublished(c, index = publishedIndex()) {
+
+        return !!(
+            index.urls.has(keyUrl(c.url)) ||
+            index.ids.has(str(c.id))
+        );
+    }
+
+    function uniqueFindings() {
+
+        const known = new Set();
+
+        return findingsRows().filter(c => {
+
+            const k = ckey(c);
+
+            if (!k || known.has(k)) {
+                return false;
+            }
+
+            known.add(k);
+
+            return true;
+        });
+    }
+
+    function pendingRows() {
+
+        const index = publishedIndex();
+
+        return uniqueFindings().filter(c =>
+            !candidateIsPublished(c, index) &&
+            !state.rejected[ckey(c)] &&
+            keyUrl(c.url)
+        );
+    }
+
+    function rejectedRows() {
+
+        const index = publishedIndex();
+
+        return Object.values(state.rejected).filter(
+            c => !candidateIsPublished(c, index)
+        );
+    }
+
+    function counts() {
+
+        return {
+            published: catalogRows().length,
+            pending: pendingRows().length,
+            rejected: rejectedRows().length,
+            retired: state.retired.length,
+            new: catalogRows().filter(
+                c => state.addedIds.includes(c.id)
+            ).length
+        };
+    }
+
+    function displayTitle(c) {
+
+        if (str(c.titulo)) {
+            return str(c.titulo);
+        }
+
+        if (!c.url) {
+            return 'Sin título';
+        }
+
+        try {
+
+            let slug = decodeURIComponent(
+                new URL(c.url)
+                    .pathname
+                    .split('/')
+                    .filter(Boolean)
+                    .pop() || ''
+            );
+
+            slug = slug.replace(/[-_]+/g, ' ').trim();
+
+            return slug
+                ? slug[0].toUpperCase() + slug.slice(1)
+                : 'Sin título';
+
+        } catch {
+
+            return 'Sin título';
+        }
+    }
+
+    function source(c) {
+        return str(c.fuente) ||
+               str(c.proveedor) ||
+               'Sin fuente';
+    }
+
+    function label(c) {
+
+        const cat = category(c.tema || c.categoria_propuesta);
+
+        return cat === 'Marketing digital'
+            ? 'Marketing'
+            : cat || 'Sin categoría';
+    }
+
+    function catClass(c) {
+
+        const k = category(c.tema || c.categoria_propuesta);
+
+        if (k === 'Marketing digital') return 'marketing';
+        if (k === 'Inteligencia Artificial') return 'ia';
+        if (k === 'Sostenibilidad') return 'sos';
+
+        return '';
+    }
+
+    function setMessage(msg, type = '') {
+
+        const el = $('message');
+
+        el.textContent = msg;
+        el.className = 'msg visible' + (type ? ' ' + type : '');
+    }
+
+    function clearMessage() {
+
+        $('message').className = 'msg';
+        $('message').textContent = '';
+    }
+
+    function validCatalog(data) {
+
+        if (
+            !data ||
+            typeof data !== 'object' ||
+            !Array.isArray(data.cursos) ||
+            data.cursos.some(c =>
+                !c ||
+                typeof c !== 'object' ||
+                Array.isArray(c)
+            )
+        ) {
+
+            throw new Error(
+                'No es un catálogo válido. Selecciona data/cursos.json.'
+            );
+        }
+
+        return data;
+    }
+
+    function validFindings(data) {
+
+        if (
+            !data ||
+            typeof data !== 'object' ||
+            !Array.isArray(data.candidatos) ||
+            data.candidatos.some(c =>
+                !c ||
+                typeof c !== 'object' ||
+                Array.isArray(c)
+            )
+        ) {
+
+            throw new Error(
+                'Selecciona logs/hallazgos_depurados.json.'
+            );
+        }
+
+        return data;
+    }
+
+    function validateSession(s) {
+
+        if (
+            !s ||
+            s.version !== 1 ||
+            !Array.isArray(s.retired) ||
+            !Array.isArray(s.addedIds) ||
+            !s.rejected ||
+            typeof s.rejected !== 'object' ||
+            Array.isArray(s.rejected)
+        ) {
+
+            throw new Error(
+                'No es una sesión válida del panel.'
+            );
+        }
+
+        if (s.catalog) validCatalog(s.catalog);
+        if (s.findings) validFindings(s.findings);
+
+        return {
+            ...emptyState(),
+            ...s
+        };
+    }
+
+    function durable() {
+
+        try {
+
+            localStorage.setItem(
+                STORE,
+                JSON.stringify(state)
+            );
+
+            storageAvailable = true;
+
+        } catch {
+
+            storageAvailable = false;
+        }
+    }
+
+    function restore() {
+
+        try {
+
+            const raw = localStorage.getItem(STORE);
+
+            if (raw) {
+
+                state = validateSession(JSON.parse(raw));
+
+                setMessage(
+                    'Sesión recuperada. Exporta los cambios pendientes antes de cargar otro catálogo.'
+                );
+            }
+
+        } catch {
+
+            storageAvailable = false;
+            state = emptyState();
+        }
+    }
+
+    function updateStorageNote() {
+
+        $('session-state').textContent =
+            (state.dirty ? 'Catálogo con cambios locales. ' : '') +
+            (
+                storageAvailable
+                    ? 'Sesión guardada en este navegador.'
+                    : 'Usa “Guardar sesión” para conservar tus cambios.'
+            );
+    }
+
+    function updateUI(reset = false) {
+
+        if (reset) page = 1;
+
+        durable();
+
+        const c = counts();
+
+        $('stat-published').textContent =
+            state.catalog ? c.published : '—';
+
+        $('stat-pending').textContent =
+            state.catalog && state.findings ? c.pending : '—';
+
+        $('stat-new').textContent = c.new;
+
+        $('stat-rejected').textContent = c.rejected;
+
+        $('nav-pending').textContent =
+            state.catalog && state.findings ? c.pending : '—';
+
+        $('nav-published').textContent =
+            state.catalog ? c.published : '—';
+
+        $('nav-rejected').textContent = c.rejected;
+
+        $('nav-retired').textContent = c.retired;
+
+        const catcounts = CATEGORIES.map(k =>
+            catalogRows().filter(r => category(r.tema) === k).length
+        );
+
+        $('category-count').textContent =
+            state.catalog
+                ? catcounts[0] + ' MKT · ' +
+                  catcounts[1] + ' IA · ' +
+                  catcounts[2] + ' SOS'
+                : 'Carga el catálogo';
+
+        $('catalog-state').textContent =
+            state.catalog
+                ? c.published + ' registros · ' +
+                  (state.dirty ? 'cambios locales' : 'cargado')
+                : 'Sin cargar · cursos.json';
+
+        $('catalog-state').className =
+            'file-state' + (state.catalog ? ' ok' : '');
+
+        $('findings-state').textContent =
+            state.findings
+                ? findingsRows().length + ' candidatos importados'
+                : 'Sin cargar · hallazgos_depurados.json';
+
+        $('findings-state').className =
+            'file-state' + (state.findings ? ' ok' : '');
+
+        $('add-course').disabled = !state.catalog;
+
+        $('open-export').disabled = !state.catalog;
+
+        $('save-session').disabled =
+            !state.catalog &&
+            !state.findings &&
+            !Object.keys(state.rejected).length;
+
+        document.querySelectorAll('.nav-item').forEach(b => {
+
+            b.classList.toggle(
+                'active',
+                b.dataset.view === view
+            );
+
+            if (b.dataset.view === view) {
+                b.setAttribute('aria-current', 'page');
+            } else {
+                b.removeAttribute('aria-current');
+            }
+        });
+
+        renderTable();
+
+        updateStorageNote();
+    }
+
+    function currentList() {
+
+        switch (view) {
+
+            case 'published':
+                return catalogRows();
+
+            case 'rejected':
+                return rejectedRows();
+
+            case 'retired':
+                return state.retired;
+
+            default:
+                return state.catalog && state.findings
+                    ? pendingRows()
+                    : [];
+        }
+    }
+
+    const headings = {
+
+        pending: [
+            'Cursos pendientes de revisión',
+            'Selecciona un candidato y verifica su ficha oficial.'
+        ],
+
+        published: [
+            'Cursos publicados / en edición',
+            'Edita o retira los registros del catálogo.'
+        ],
+
+        rejected: [
+            'Candidatos descartados',
+            'Recupera un candidato si cambian sus condiciones.'
+        ],
+
+        retired: [
+            'Cursos retirados',
+            'Restaura los cursos retirados durante esta sesión.'
+        ]
+    };
+
+    function node(tag, txt, cls) {
+
+        const n = document.createElement(tag);
+
+        if (txt !== undefined) {
+            n.textContent = txt;
+        }
+
+        if (cls) {
+            n.className = cls;
+        }
+
+        return n;
+    }
+
+    function action(label, cls, fn) {
+
+        const b = node(
+            'button',
+            label,
+            'button compact ' + cls
+        );
+
+        b.type = 'button';
+
+        b.addEventListener('click', fn);
+
+        return b;
+    }
+
+    function externalLink(url) {
+
+        const href = urlSafe(url);
+
+        if (!href) return null;
+
+        const a = node(
+            'a',
+            'Consultar ↗',
+            'button outline compact'
+        );
+
+        a.href = href;
+        a.target = '_blank';
+        a.rel = 'noopener noreferrer';
+
+        return a;
+    }
+
+    function renderTable() {
+
+        $('section-title').textContent = headings[view][0];
+        $('section-note').textContent = headings[view][1];
+
+        const all = currentList();
+
+        const sourceSel = $('filter-source');
+
+        const old = sourceSel.value;
+
+        const sources = [...new Set(all.map(source))]
+            .sort((a, b) => a.localeCompare(b, 'es'));
+
+        sourceSel.replaceChildren(
+            new Option('Todas las fuentes', '')
+        );
+
+        sources.forEach(s =>
+            sourceSel.add(new Option(s, s))
+        );
+
+        if (sources.includes(old)) {
+            sourceSel.value = old;
+        }
+
+        const q = norm($('search').value);
+        const filterCat = $('filter-category').value;
+        const filterSource = sourceSel.value;
+
+        const filtered = all.filter(c => {
+
+            const ca = category(c.tema || c.categoria_propuesta);
+
+            return (
+                (
+                    !q ||
+                    norm([
+                        displayTitle(c),
+                        source(c),
+                        c.url,
+                        c.descripcion,
+                        c.motivo
+                    ].join(' ')).includes(q)
+                ) &&
+                (
+                    !filterCat ||
+                    (filterCat === '__unknown'
+                        ? !ca
+                        : ca === filterCat)
+                ) &&
+                (
+                    !filterSource ||
+                    source(c) === filterSource
+                )
+            );
+        });
+
+        $('view-count').textContent =
+            filtered.length + ' resultado' +
+            (filtered.length === 1 ? '' : 's');
+
+        const pages = Math.max(
+            1,
+            Math.ceil(filtered.length / PAGE_SIZE)
+        );
+
+        page = Math.min(Math.max(1, page), pages);
+
+        const start = (page - 1) * PAGE_SIZE;
+
+        const items = filtered.slice(
+            start,
+            start + PAGE_SIZE
+        );
+
+        $('course-rows').replaceChildren();
+
+        $('table-wrap').classList.toggle('hidden', !items.length);
+
+        $('empty').classList.toggle('hidden', !!items.length);
+
+        $('pagination').classList.toggle('hidden', !items.length);
+
+        if (!items.length) {
+
+            let title = 'No hay resultados';
+
+            let desc = 'Prueba con otra búsqueda o categoría.';
+
+            if (!state.catalog) {
+
+                title = 'Carga el catálogo para empezar';
+
+                desc =
+                    'Presiona “Cargar desde GitHub” o importa cursos.json.';
+
+            } else if (view === 'pending' && !state.findings) {
+
+                title = 'Carga los hallazgos';
+
+                desc =
+                    'Importa hallazgos_depurados.json para revisar los cursos encontrados.';
+
+            } else if (!all.length) {
+
+                title =
+                    view === 'pending'
+                        ? 'No quedan candidatos para revisar'
+                        : view === 'published'
+                            ? 'El catálogo no tiene cursos'
+                            : view === 'rejected'
+                                ? 'No has descartado candidatos'
+                                : 'No has retirado cursos';
+
+                desc =
+                    view === 'pending'
+                        ? 'Actualiza los hallazgos cuando haya nuevas búsquedas.'
+                        : 'Los registros correspondientes aparecerán aquí.';
+            }
+
+            $('empty-title').textContent = title;
+
+            $('empty-description').textContent = desc;
+        }
+
+        for (const c of items) {
+
+            const tr = node('tr');
+
+            const t = node('td', undefined, 'title-cell');
+
+            t.append(node('strong', displayTitle(c)));
+
+            let sub =
+                view === 'pending'
+                    ? 'Título provisional del enlace · ' +
+                      str(c.fecha_deteccion)
+                    : view === 'rejected'
+                        ? str(c.motivo) || 'Descartado'
+                        : view === 'retired'
+                            ? 'Retirado · ' + (c.retirado_el || '')
+                            : str(c.gratuidad) ||
+                              'Sin condición registrada';
+
+            if (view === 'pending' && str(c.titulo)) {
+
+                sub = 'Detectado ' + str(c.fecha_deteccion);
+            }
+
+            t.append(node('span', sub, 'row-sub'));
+
+            if (view === 'pending') {
+
+                t.append(
+                    node('span', str(c.url), 'row-sub')
+                );
+            }
+
+            const s = node('td', source(c));
+
+            const cat = node('td');
+
+            cat.append(
+                node('span', label(c), 'chip ' + catClass(c))
+            );
+
+            const ac = node('td');
+
+            const row = node('div', undefined, 'row-actions');
+
+            const l = externalLink(c.url);
+
+            if (l) row.append(l);
+
+            if (view === 'pending') {
+
+                row.append(
+                    action(
+                        'Revisar',
+                        'soft',
+                        () => openCourse('candidate', c)
+                    ),
+
+                    action(
+                        'Descartar',
+                        'outline',
+                        () => openReject(c)
+                    )
+                );
+
+            } else if (view === 'published') {
+
+                row.append(
+                    action(
+                        'Editar',
+                        'soft',
+                        () => openCourse('edit', c)
+                    ),
+
+                    action(
+                        'Retirar',
+                        'danger',
+                        () => retire(c)
+                    )
+                );
+
+            } else if (view === 'rejected') {
+
+                row.append(
+                    action(
+                        'Restaurar',
+                        'soft',
+                        () => restoreRejected(c)
+                    )
+                );
+
+            } else {
+
+                row.append(
+                    action(
+                        'Restaurar',
+                        'soft',
+                        () => restoreRetired(c)
+                    )
+                );
+            }
+
+            ac.append(row);
+
+            tr.append(t, s, cat, ac);
+
+            $('course-rows').append(tr);
+        }
+
+        $('pagination-text').textContent =
+            filtered.length
+                ? 'Mostrando ' + (start + 1) +
+                  '–' + (start + items.length) +
+                  ' de ' + filtered.length
+                : '';
+
+        $('prev-page').disabled = page === 1;
+
+        $('next-page').disabled = page >= pages;
+
+        $('table-hint').textContent =
+            view === 'pending'
+                ? 'Verifica disponibilidad, gratuidad y certificación antes de publicar.'
+                : view === 'published'
+                    ? 'La exportación contiene el catálogo completo, incluso los registros ocultos por los filtros.'
+                    : view === 'rejected'
+                        ? 'Los descartes se conservan en la sesión local.'
+                        : 'Los cursos retirados no se incluirán en el catálogo exportado.';
+    }
+
+    function switchView(v) {
+
+        view = v;
+        page = 1;
+
+        $('search').value = '';
+        $('filter-category').value = '';
+        $('filter-source').value = '';
+
+        updateUI();
+    }
+
+    function candidateHref() {
+
+        const safe = urlSafe($('f-url').value);
+
+        $('official-link').classList.toggle('hidden', !safe);
+
+        if (safe) {
+
+            $('official-link').href = safe;
+
+        } else {
+
+            $('official-link').removeAttribute('href');
+        }
+    }
+
+    function setSelect(id, value) {
+
+        const el = $(id);
+
+        const v = str(value);
+
+        if (
+            v &&
+            !Array.from(el.options).some(o => o.value === v)
+        ) {
+
+            el.add(new Option(v, v));
+        }
+
+        el.value = v;
+    }
+
+    function openCourse(mode, c = {}) {
+
+        if (!state.catalog) {
+
+            return setMessage(
+                'Carga primero el catálogo.',
+                'warning'
+            );
+        }
+
+        editing = { mode, c };
+
+        $('course-form').reset();
+
+        $('form-error').className = 'error-text';
+
+        $('form-title').textContent =
+            mode === 'edit'
+                ? 'Editar curso'
+                : mode === 'candidate'
+                    ? 'Revisar candidato'
+                    : 'Agregar curso manualmente';
+
+        $('form-subtitle').textContent =
+            mode === 'candidate'
+                ? 'Confirma los datos antes de incorporarlo.'
+                : 'Completa y verifica la ficha oficial.';
+
+        $('form-submit').textContent =
+            mode === 'edit'
+                ? 'Guardar cambios'
+                : mode === 'candidate'
+                    ? 'Aprobar e incorporar'
+                    : 'Agregar al catálogo';
+
+        $('f-url').value = str(c.url);
+
+        $('f-title').value = str(c.titulo);
+
+        $('f-provider').value = str(c.proveedor);
+
+        $('f-category').value =
+            category(c.tema || c.categoria_propuesta);
+
+        $('f-subcategory').value = str(c.subcategoria);
+
+        setSelect('f-language', c.idioma);
+
+        setSelect('f-level', c.nivel);
+
+        $('f-duration').value = str(c.duracion);
+
+        $('f-free').value =
+            FREE.includes(c.gratuidad) ? c.gratuidad : '';
+
+        $('f-expiry').value =
+            /^\d{4}-\d{2}-\d{2}$/.test(str(c.vence_el))
+                ? c.vence_el
+                : '';
+
+        $('f-description').value = str(c.descripcion);
+
+        $('f-confirm').checked = false;
+
+        $('candidate-hint').textContent =
+            mode === 'candidate'
+                ? 'Fuente detectada: ' + source(c) + '.'
+                : '';
+
+        candidateHref();
+
+        $('course-dialog').showModal();
+
+        $('f-title').focus();
+    }
+
+    function formError(message) {
+
+        $('form-error').textContent = message;
+
+        $('form-error').className = 'error-text visible';
+    }
+
+    function makeId(c, cat) {
+
+        const prefix =
+            cat === 'Marketing digital'
+                ? 'MKT'
+                : cat === 'Inteligencia Artificial'
+                    ? 'IA'
+                    : 'SOS';
+
+        let suffix = str(c.id).replace(/^HAL-/, '');
+
+        if (!suffix) {
+
+            suffix =
+                'MAN-' +
+                Date.now().toString(36) +
+                '-' +
+                Math.random().toString(36).slice(2, 7);
+        }
+
+        const base = prefix + '-' + suffix;
+
+        let id = base;
+
+        let n = 2;
+
+        while (
+            catalogRows().some(x => x.id === id) ||
+            state.retired.some(x => x.id === id)
+        ) {
+
+            id = base + '-' + n++;
+        }
+
+        return id;
+    }
+
+    function touchCatalog() {
+
+        state.catalog.ultima_actualizacion = days();
+
+        state.dirty = true;
+    }
+
+    function saveCourse(e) {
+
+        e.preventDefault();
+
+        if (!editing || !state.catalog) return;
+
+        const { mode, c } = editing;
+
+        const url = urlSafe($('f-url').value);
+        const cat = category($('f-category').value);
+        const title = str($('f-title').value);
+        const provider = str($('f-provider').value);
+        const lang = str($('f-language').value);
+        const free = str($('f-free').value);
+        const description = str($('f-description').value);
+        const expiry = str($('f-expiry').value);
+
+        if (
+            !url ||
+            !title ||
+            !provider ||
+            !cat ||
+            !lang ||
+            !FREE.includes(free) ||
+            !description ||
+            !$('f-confirm').checked
+        ) {
+
+            return formError(
+                'Completa los campos obligatorios y confirma la verificación.'
+            );
+        }
+
+        if (expiry && expiry < days()) {
+
+            return formError(
+                'La fecha límite ya pasó. No incorpores un curso vencido.'
+            );
+        }
+
+        if (
+            catalogRows().some(
+                x => x !== c && keyUrl(x.url) === keyUrl(url)
+            )
+        ) {
+
+            return formError(
+                'Este enlace ya está en el catálogo. Edítalo desde Publicados.'
+            );
+        }
+
+        const old = mode === 'edit' ? c : {};
+
+        const id =
+            mode === 'edit'
+                ? old.id
+                : makeId(mode === 'candidate' ? c : {}, cat);
+
+        const record = {
+
+            ...old,
+
+            id: id,
+
+            titulo: title,
+
+            proveedor: provider,
+
+            url: url,
+
+            tema: cat,
+
+            subcategoria:
+                str($('f-subcategory').value) || null,
+
+            idioma: lang,
+
+            nivel:
+                str($('f-level').value) || null,
+
+            duracion:
+                str($('f-duration').value) || null,
+
+            gratuidad: free,
+
+            certificado_incluido:
+                free === 'Gratis con certificado',
+
+            perfil_sugerido:
+                old.perfil_sugerido || 'Profesional',
+
+            descripcion: description,
+
+            fecha_incorporacion:
+                old.fecha_incorporacion || days(),
+
+            ultima_verificacion: days(),
+
+            origen:
+                old.origen ||
+                (
+                    mode === 'candidate'
+                        ? 'Búsqueda automática y revisión editorial'
+                        : 'Revisión editorial manual'
+                ),
+
+            senales:
+                old.senales ?? 1,
+
+            fuentes_de_senal:
+                old.fuentes_de_senal ||
+                [
+                    mode === 'candidate'
+                        ? source(c)
+                        : 'Ficha oficial del proveedor'
+                ],
+
+            puntaje_calidad:
+                old.puntaje_calidad || 'medio',
+
+            vence_el:
+                expiry || null,
+
+            verificado_en_pagina: true,
+
+            es_prueba: false
+        };
+
+        if (free === 'Gratis con credencial digital') {
+
+            record.credencial_digital_incluida = true;
+
+        } else if ('credencial_digital_incluida' in record) {
+
+            record.credencial_digital_incluida = false;
+        }
+
+        if (mode === 'candidate' && c.id) {
+
+            record.id_hallazgo = c.id;
+        }
+
+        if (mode === 'edit') {
+
+            const idx = catalogRows().indexOf(c);
+
+            if (idx < 0) {
+
+                return formError(
+                    'El registro cambió. Cierra el formulario y vuelve a abrirlo.'
+                );
+            }
+
+            state.catalog.cursos[idx] = record;
+
+        } else {
+
+            state.catalog.cursos.push(record);
+
+            state.addedIds.push(id);
+        }
+
+        delete state.rejected[ckey(c)];
+
+        delete state.rejected[ckey(record)];
+
+        touchCatalog();
+
+        $('course-dialog').close();
+
+        editing = null;
+
+        updateUI();
+
+        setMessage(
+            mode === 'edit'
+                ? 'Curso actualizado localmente.'
+                : 'Curso incorporado al catálogo local. Exporta al terminar.'
+        );
+    }
+
+    function openReject(c) {
+
+        rejecting = c;
+
+        $('reject-form').reset();
+
+        $('reject-title').textContent = displayTitle(c);
+
+        $('reject-dialog').showModal();
+    }
+
+    function saveReject(e) {
+
+        e.preventDefault();
+
+        if (!rejecting || !$('reject-reason').value) {
+            return;
+        }
+
+        const c = rejecting;
+
+        state.rejected[ckey(c)] = {
+
+            ...clone(c),
+
+            motivo: $('reject-reason').value,
+
+            fecha_descarte: days()
+        };
+
+        $('reject-dialog').close();
+
+        rejecting = null;
+
+        updateUI();
+
+        setMessage(
+            'Candidato descartado. Está disponible en Descartados.'
+        );
+    }
+
+    function restoreRejected(c) {
+
+        delete state.rejected[ckey(c)];
+
+        updateUI();
+
+        setMessage('Candidato devuelto a revisión.');
+    }
+
+    function retire(c) {
+
+        if (
+            !confirm(
+                '¿Retirar este curso del catálogo local?'
+            )
+        ) {
+            return;
+        }
+
+        const i = catalogRows().indexOf(c);
+
+        if (i < 0) return;
+
+        state.catalog.cursos.splice(i, 1);
+
+        state.retired.push({
+            ...clone(c),
+            retirado_el: days()
+        });
+
+        if (keyUrl(c.url)) {
+
+            const hallazgo = uniqueFindings().find(
+                h =>
+                    keyUrl(h.url) === keyUrl(c.url) ||
+                    h.id === c.id_hallazgo
+            ) || {
+
+                id: c.id_hallazgo,
+
+                titulo: c.titulo,
+
+                url: c.url,
+
+                fuente: c.proveedor,
+
+                categoria_propuesta: c.tema
+            };
+
+            state.rejected[ckey(hallazgo)] = {
+
+                ...clone(hallazgo),
+
+                motivo: 'Retirado del catálogo',
+
+                fecha_descarte: days()
+            };
+        }
+
+        touchCatalog();
+
+        updateUI();
+
+        setMessage(
+            'Curso retirado localmente. La web todavía no se ha modificado.'
+        );
+    }
+
+    function restoreRetired(c) {
+
+        if (
+            catalogRows().some(
+                r =>
+                    r.id === c.id ||
+                    keyUrl(r.url) === keyUrl(c.url)
+            )
+        ) {
+
+            return setMessage(
+                'El curso ya existe en el catálogo.',
+                'warning'
+            );
+        }
+
+        const index = state.retired.indexOf(c);
+
+        if (index < 0) return;
+
+        const record = clone(c);
+
+        delete record.retirado_el;
+
+        state.catalog.cursos.push(record);
+
+        state.retired.splice(index, 1);
+
+        delete state.rejected[ckey(c)];
+
+        touchCatalog();
+
+        updateUI();
+
+        setMessage('Curso restaurado localmente.');
+    }
+
+    function checkOverwrite() {
+
+        return !state.dirty ||
+
+            confirm(
+                'Hay cambios locales sin confirmar en GitHub. ' +
+                'Cargar otro catálogo reemplazará esos cambios. ¿Continuar?'
+            );
+    }
+
+    function applyCatalog(data, name) {
+
+        state.catalog = clone(validCatalog(data));
+
+        state.catalogName = name;
+
+        state.addedIds = [];
+
+        state.retired = [];
+
+        state.dirty = false;
+    }
+
+    function applyFindings(data, name) {
+
+        state.findings = clone(validFindings(data));
+
+        state.findingsName = name;
+    }
+
+    async function importFile(input, type) {
+
+        const f = input.files?.[0];
+
+        if (!f) return;
+
+        try {
+
+            if (f.size > 30 * 1024 * 1024) {
+
+                throw new Error(
+                    'El archivo supera 30 MB.'
+                );
+            }
+
+            const value = JSON.parse(await f.text());
+
+            if (type === 'catalog') {
+
+                validCatalog(value);
+
+                if (!checkOverwrite()) return;
+
+                applyCatalog(value, f.name);
+
+            } else if (type === 'findings') {
+
+                applyFindings(value, f.name);
+
+            } else {
+
+                const verified = validateSession(value);
+
+                if (!checkOverwrite()) return;
+
+                state = clone(verified);
+            }
+
+            updateUI(true);
+
+            setMessage(
+                type === 'session'
+                    ? 'Sesión cargada.'
+                    : type === 'catalog'
+                        ? 'Catálogo importado correctamente.'
+                        : 'Hallazgos importados correctamente.'
+            );
+
+        } catch (err) {
+
+            setMessage(
+                err.message || 'No se pudo leer el archivo.',
+                'error'
+            );
+
+        } finally {
+
+            input.value = '';
+        }
+    }
+
+    async function loadOnline() {
+
+        if (!checkOverwrite()) return;
+
+        const b = $('load-online');
+
+        b.disabled = true;
+
+        b.textContent = 'Cargando…';
+
+        clearMessage();
+
+        try {
+
+            const controller = new AbortController();
+
+            const timeout = setTimeout(
+                () => controller.abort(),
+                15000
+            );
+
+            try {
+
+                const [a, f] = await Promise.all([
+
+                    fetch(
+                        RAW + 'data/cursos.json',
+                        {
+                            cache: 'no-store',
+                            signal: controller.signal,
+                            credentials: 'omit'
+                        }
+                    ),
+
+                    fetch(
+                        RAW + 'logs/hallazgos_depurados.json',
+                        {
+                            cache: 'no-store',
+                            signal: controller.signal,
+                            credentials: 'omit'
+                        }
+                    )
+                ]);
+
+                if (!a.ok || !f.ok) {
+
+                    throw new Error(
+                        'GitHub no devolvió ambos archivos.'
+                    );
+                }
+
+                const [catalog, findings] = await Promise.all([
+                    a.json(),
+                    f.json()
+                ]);
+
+                validCatalog(catalog);
+
+                validFindings(findings);
+
+                applyCatalog(catalog, 'GitHub');
+
+                applyFindings(findings, 'GitHub');
+
+                updateUI(true);
+
+                setMessage(
+                    'Datos cargados desde GitHub. ' +
+                    'Los cambios se publicarán después de exportarlos y confirmarlos en GitHub.'
+                );
+
+            } finally {
+
+                clearTimeout(timeout);
+            }
+
+        } catch (err) {
+
+            setMessage(
+                'No se pudieron cargar ambos archivos directamente. ' +
+                'Abre los enlaces de GitHub, descarga los archivos JSON ' +
+                'y luego presiona Importar. Tus datos se conservaron.',
+                'warning'
+            );
+
+        } finally {
+
+            b.disabled = false;
+
+            b.textContent = '↻ Cargar desde GitHub';
+        }
+    }
+
+    function catalogText() {
+
+        return JSON.stringify(
+            state.catalog,
+            null,
+            2
+        ) + '\n';
+    }
+
+    function download(name, data) {
+
+        const blob = new Blob(
+            [data],
+            {
+                type: 'application/json;charset=utf-8'
+            }
+        );
+
+        const url = URL.createObjectURL(blob);
+
+        const a = document.createElement('a');
+
+        a.href = url;
+
+        a.download = name;
+
+        document.body.append(a);
+
+        a.click();
+
+        a.remove();
+
+        setTimeout(
+            () => URL.revokeObjectURL(url),
+            1000
+        );
+    }
+
+    function showExport() {
+
+        if (!state.catalog) return;
+
+        $('export-text').value = catalogText();
+
+        $('export-summary').textContent =
+            catalogRows().length +
+            ' cursos · ' +
+            counts().new +
+            ' nuevos en esta sesión';
+
+        $('copy-message').className = 'msg';
+
+        $('export-dialog').showModal();
+    }
+
+    async function copyCatalog() {
+
+        if (!state.catalog) return;
+
+        const target = $('export-text');
+
+        target.focus();
+
+        target.select();
+
+        let copied = false;
+
+        try {
+
+            if (
+                navigator.clipboard &&
+                navigator.clipboard.writeText
+            ) {
+
+                await navigator.clipboard.writeText(target.value);
+
+                copied = true;
+            }
+
+        } catch {}
+
+        if (!copied) {
+
+            try {
+
+                copied = document.execCommand('copy');
+
+            } catch {}
+        }
+
+        $('copy-message').textContent =
+            copied
+                ? 'JSON completo copiado. Abre el editor de GitHub.'
+                : 'El texto está seleccionado. Presiona Ctrl+C o Cmd+C.';
+
+        $('copy-message').className =
+            'msg visible' + (copied ? '' : ' warning');
+    }
+
+    function reset() {
+
+        if (
+            !confirm(
+                '¿Reiniciar el panel y borrar datos locales, descartes ' +
+                'y cursos sin publicar? GitHub no cambiará.'
+            )
+        ) {
+
+            return;
+        }
+
+        state = emptyState();
+
+        switchView('pending');
+
+        clearMessage();
+
+        setMessage('Panel reiniciado. Carga los archivos.');
+    }
+
+    $('load-online').addEventListener(
+        'click',
+        loadOnline
+    );
+
+    for (const type of ['catalog', 'findings', 'session']) {
+
+        const input = $(type + '-file');
+
+        input.addEventListener(
+            'change',
+            () => importFile(input, type)
+        );
+
+        $(type === 'session'
+            ? 'load-session'
+            : 'import-' + type
+        ).addEventListener(
+            'click',
+            () => input.click()
+        );
+    }
+
+    document.querySelectorAll('.nav-item').forEach(b => {
+
+        b.addEventListener(
+            'click',
+            () => switchView(b.dataset.view)
+        );
+    });
+
+    for (const id of ['search', 'filter-category', 'filter-source']) {
+
+        $(id).addEventListener(
+
+            id === 'search' ? 'input' : 'change',
+
+            () => {
+
+                page = 1;
+
+                renderTable();
+            }
+        );
+    }
+
+    $('prev-page').addEventListener('click', () => {
+
+        page--;
+
+        renderTable();
+    });
+
+    $('next-page').addEventListener('click', () => {
+
+        page++;
+
+        renderTable();
+    });
+
+    $('add-course').addEventListener(
+        'click',
+        () => openCourse('manual')
+    );
+
+    $('f-url').addEventListener(
+        'input',
+        candidateHref
+    );
+
+    $('course-form').addEventListener(
+        'submit',
+        saveCourse
+    );
+
+    for (const id of ['close-course', 'cancel-course']) {
+
+        $(id).addEventListener('click', () => {
+
+            $('course-dialog').close();
+
+            editing = null;
+        });
+    }
+
+    $('reject-form').addEventListener(
+        'submit',
+        saveReject
+    );
+
+    for (const id of ['close-reject', 'cancel-reject']) {
+
+        $(id).addEventListener('click', () => {
+
+            $('reject-dialog').close();
+
+            rejecting = null;
+        });
+    }
+
+    $('open-export').addEventListener(
+        'click',
+        showExport
+    );
+
+    for (const id of ['close-export', 'done-export']) {
+
+        $(id).addEventListener(
+            'click',
+            () => $('export-dialog').close()
+        );
+    }
+
+    $('copy-json').addEventListener(
+        'click',
+        copyCatalog
+    );
+
+    $('download-json').addEventListener(
+        'click',
+        () => download('cursos.json', catalogText())
+    );
+
+    $('save-session').addEventListener(
+        'click',
+        () => download(
+            'sesion-dial-de-cursos.json',
+            JSON.stringify(state, null, 2) + '\n'
+        )
+    );
+
+    $('reset-session').addEventListener(
+        'click',
+        reset
+    );
+
+    restore();
+
+    updateUI();
+
+})();
+
+</script>
+
+</body>
+</html>
