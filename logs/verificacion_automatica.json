@@ -1,0 +1,1657 @@
+{
+  "version": 1,
+  "fecha": "2026-12-23",
+  "modo": "vista_previa",
+  "resumen": {
+    "revision": 52,
+    "archivado": 6,
+    "no_verificado": 26,
+    "cerrado": 1,
+    "cursos_incorporados": 0,
+    "cursos_retirados": 0,
+    "candidatos_aprobables": 0,
+    "publicados_con_alerta": 0
+  },
+  "resultados": [
+    {
+      "id_hallazgo": "MKT-HUB-001",
+      "url": "https://academy.hubspot.com/es/courses/digital-marketing",
+      "fecha": "2026-12-23",
+      "estado": "revision",
+      "fuente": "HubSpot Academy",
+      "datos": {
+        "titulo": "",
+        "descripcion": "",
+        "proveedor": "HubSpot Academy",
+        "url": "https://academy.hubspot.com/es/courses/digital-marketing",
+        "idioma": "",
+        "duracion": null,
+        "nivel": null,
+        "tema": ""
+      },
+      "motivos": [
+        "No se identifico una ficha individual Course en los datos estructurados",
+        "Faltan titulo, descripcion, idioma o categoria inequívoca",
+        "No se encontro evidencia de acceso o inscripcion actual",
+        "No hay evidencia expresa de acceso gratuito al curso",
+        "Condicion del certificado no confirmada o contradictoria"
+      ],
+      "publicado": true
+    },
+    {
+      "id_hallazgo": "MKT-HUB-002",
+      "url": "https://academy.hubspot.com/es/courses/social-media",
+      "fecha": "2026-12-23",
+      "estado": "revision",
+      "fuente": "HubSpot Academy",
+      "datos": {
+        "titulo": "",
+        "descripcion": "",
+        "proveedor": "HubSpot Academy",
+        "url": "https://academy.hubspot.com/es/courses/social-media",
+        "idioma": "",
+        "duracion": null,
+        "nivel": null,
+        "tema": ""
+      },
+      "motivos": [
+        "No se identifico una ficha individual Course en los datos estructurados",
+        "Faltan titulo, descripcion, idioma o categoria inequívoca",
+        "No se encontro evidencia de acceso o inscripcion actual",
+        "No hay evidencia expresa de acceso gratuito al curso",
+        "Condicion del certificado no confirmada o contradictoria"
+      ],
+      "publicado": true
+    },
+    {
+      "id_hallazgo": "MKT-HUB-003",
+      "url": "https://academy.hubspot.com/es/courses/content-marketing",
+      "fecha": "2026-12-23",
+      "estado": "revision",
+      "fuente": "HubSpot Academy",
+      "datos": {
+        "titulo": "",
+        "descripcion": "",
+        "proveedor": "HubSpot Academy",
+        "url": "https://academy.hubspot.com/es/courses/content-marketing",
+        "idioma": "",
+        "duracion": null,
+        "nivel": null,
+        "tema": ""
+      },
+      "motivos": [
+        "No se identifico una ficha individual Course en los datos estructurados",
+        "Faltan titulo, descripcion, idioma o categoria inequívoca",
+        "No se encontro evidencia de acceso o inscripcion actual",
+        "No hay evidencia expresa de acceso gratuito al curso",
+        "Condicion del certificado no confirmada o contradictoria"
+      ],
+      "publicado": true
+    },
+    {
+      "id_hallazgo": "MKT-HUB-004",
+      "url": "https://academy.hubspot.com/es/courses/email-marketing",
+      "fecha": "2026-12-23",
+      "estado": "revision",
+      "fuente": "HubSpot Academy",
+      "datos": {
+        "titulo": "",
+        "descripcion": "",
+        "proveedor": "HubSpot Academy",
+        "url": "https://academy.hubspot.com/es/courses/email-marketing",
+        "idioma": "",
+        "duracion": null,
+        "nivel": null,
+        "tema": ""
+      },
+      "motivos": [
+        "No se identifico una ficha individual Course en los datos estructurados",
+        "Faltan titulo, descripcion, idioma o categoria inequívoca",
+        "No se encontro evidencia de acceso o inscripcion actual",
+        "No hay evidencia expresa de acceso gratuito al curso",
+        "Condicion del certificado no confirmada o contradictoria"
+      ],
+      "publicado": true
+    },
+    {
+      "id_hallazgo": "MKT-HUB-005",
+      "url": "https://academy.hubspot.com/es/courses/inbound-marketing",
+      "fecha": "2026-12-23",
+      "estado": "revision",
+      "fuente": "HubSpot Academy",
+      "datos": {
+        "titulo": "",
+        "descripcion": "",
+        "proveedor": "HubSpot Academy",
+        "url": "https://academy.hubspot.com/es/courses/inbound-marketing",
+        "idioma": "",
+        "duracion": null,
+        "nivel": null,
+        "tema": ""
+      },
+      "motivos": [
+        "No se identifico una ficha individual Course en los datos estructurados",
+        "Faltan titulo, descripcion, idioma o categoria inequívoca",
+        "No se encontro evidencia de acceso o inscripcion actual",
+        "No hay evidencia expresa de acceso gratuito al curso",
+        "Condicion del certificado no confirmada o contradictoria"
+      ],
+      "publicado": true
+    },
+    {
+      "id_hallazgo": "SOS-010",
+      "url": "https://knowledge.iadb.org/es/curso/infraestructura-sostenible-una-vision-integral-para-el-desarrollo",
+      "fecha": "2026-12-23",
+      "estado": "revision",
+      "motivos": [
+        "Dominio fuera de fuentes oficiales habilitadas"
+      ],
+      "publicado": true
+    },
+    {
+      "id_hallazgo": "SOS-008",
+      "url": "https://www.edx.org/learn/health-safety/inter-american-development-bank-saneamiento-optimo",
+      "fecha": "2026-12-23",
+      "estado": "revision",
+      "fuente": "edX",
+      "datos": {
+        "titulo": "Saneamiento óptimo: un paradigma integral y sostenible",
+        "descripcion": "Implementa estrategias innovadoras en el sector de agua y saneamiento para mejorar la planificación, diseño, gestión y operación de los servicios de saneamiento en las ciudades con base en el paradigma integral y sostenible del saneamiento óptimo del Banco Interamericano de Desarrollo.",
+        "proveedor": "Inter-American Development Bank - edX",
+        "url": "https://www.edx.org/learn/health-safety/inter-american-development-bank-saneamiento-optimo",
+        "idioma": "",
+        "duracion": "P4W",
+        "nivel": "Introductory",
+        "tema": "Sostenibilidad"
+      },
+      "motivos": [
+        "Faltan titulo, descripcion, idioma o categoria inequívoca",
+        "No se encontro evidencia de acceso o inscripcion actual",
+        "Condicion del certificado no confirmada o contradictoria"
+      ],
+      "publicado": true
+    },
+    {
+      "id_hallazgo": "HAL-68820c248a9d",
+      "url": "https://www.edx.org/learn/agriculture/sdg-academy-sustainable-food-systems-a-mediterranean-perspective",
+      "fecha": "2026-12-23",
+      "estado": "revision",
+      "fuente": "edX",
+      "datos": {
+        "titulo": "Sustainable Food Systems: A Mediterranean Perspective",
+        "descripcion": "How do we produce more, better quality, and safer food while simultaneously achieving social and environmental goals?",
+        "proveedor": "SDG Academy - edX",
+        "url": "https://www.edx.org/learn/agriculture/sdg-academy-sustainable-food-systems-a-mediterranean-perspective",
+        "idioma": "",
+        "duracion": "P10W",
+        "nivel": "Intermediate",
+        "tema": "Sostenibilidad"
+      },
+      "motivos": [
+        "Faltan titulo, descripcion, idioma o categoria inequívoca",
+        "No se encontro evidencia de acceso o inscripcion actual",
+        "La pagina menciona una prueba o vista previa",
+        "Condicion del certificado no confirmada o contradictoria"
+      ],
+      "publicado": true
+    },
+    {
+      "id_hallazgo": "HAL-10a2898c647b",
+      "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-artificial-intelligence-ethics",
+      "fecha": "2026-12-23",
+      "estado": "revision",
+      "fuente": "edX",
+      "datos": {
+        "titulo": "Artificial Intelligence Ethics",
+        "descripcion": "Explore the ethical foundations, risks, and governance practices needed to develop and evaluate AI systems responsibly. This beginner-friendly path covers privacy, bias, accountability, transparency, and future AI challenges.",
+        "proveedor": "CodeSignal - edX",
+        "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-artificial-intelligence-ethics",
+        "idioma": "",
+        "duracion": "P1W",
+        "nivel": "Introductory",
+        "tema": "Inteligencia Artificial"
+      },
+      "motivos": [
+        "Faltan titulo, descripcion, idioma o categoria inequívoca",
+        "No se encontro evidencia de acceso o inscripcion actual",
+        "La pagina menciona una prueba o vista previa",
+        "Condicion del certificado no confirmada o contradictoria"
+      ],
+      "publicado": true
+    },
+    {
+      "id_hallazgo": "HAL-55ac6f65caa3",
+      "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-building-a-12-factor-agents-app-in-python",
+      "fecha": "2026-12-23",
+      "estado": "revision",
+      "fuente": "edX",
+      "datos": {
+        "titulo": "Building a 12-Factor Agents App in Python",
+        "descripcion": "Build a production-oriented agentic application in Python using the 12-Factor Agents methodology, from structured tool use and stateless execution to persistent APIs and human-in-the-loop workflows.",
+        "proveedor": "CodeSignal - edX",
+        "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-building-a-12-factor-agents-app-in-python",
+        "idioma": "",
+        "duracion": "P4W",
+        "nivel": "Advanced",
+        "tema": ""
+      },
+      "motivos": [
+        "Faltan titulo, descripcion, idioma o categoria inequívoca",
+        "No se encontro evidencia de acceso o inscripcion actual",
+        "La pagina menciona una prueba o vista previa",
+        "Condicion del certificado no confirmada o contradictoria"
+      ],
+      "publicado": true
+    },
+    {
+      "id_hallazgo": "HAL-b542901b027f",
+      "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-building-a-chatbot-with-fastapi-and-openai",
+      "fecha": "2026-12-23",
+      "estado": "revision",
+      "fuente": "edX",
+      "datos": {
+        "titulo": "Building a Chatbot with FastAPI and OpenAI",
+        "descripcion": "Build an AI-powered chatbot web application with Python and FastAPI. Learn to connect a conversational model API to a responsive chat interface and deploy the core service behind it.",
+        "proveedor": "CodeSignal - edX",
+        "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-building-a-chatbot-with-fastapi-and-openai",
+        "idioma": "",
+        "duracion": "P3W",
+        "nivel": "Intermediate",
+        "tema": ""
+      },
+      "motivos": [
+        "Faltan titulo, descripcion, idioma o categoria inequívoca",
+        "No se encontro evidencia de acceso o inscripcion actual",
+        "La pagina menciona una prueba o vista previa",
+        "Condicion del certificado no confirmada o contradictoria"
+      ],
+      "publicado": true
+    },
+    {
+      "id_hallazgo": "HAL-4bea2736c137",
+      "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-building-ai-agents-with-custom-tools",
+      "fecha": "2026-12-23",
+      "estado": "revision",
+      "fuente": "edX",
+      "datos": {
+        "titulo": "Building AI Agents with Custom Tools",
+        "descripcion": "Learn to build AI agents that use custom tools, retrieval workflows, and multi-agent collaboration. This intermediate path moves from foundational chat assistants to systems that can automate more complex tasks.",
+        "proveedor": "CodeSignal - edX",
+        "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-building-ai-agents-with-custom-tools",
+        "idioma": "",
+        "duracion": "P2W",
+        "nivel": "Intermediate",
+        "tema": ""
+      },
+      "motivos": [
+        "Faltan titulo, descripcion, idioma o categoria inequívoca",
+        "No se encontro evidencia de acceso o inscripcion actual",
+        "La pagina menciona una prueba o vista previa",
+        "Condicion del certificado no confirmada o contradictoria"
+      ],
+      "publicado": true
+    },
+    {
+      "id_hallazgo": "HAL-d3127c085b6a",
+      "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-building-effective-agents-claude-python",
+      "fecha": "2026-12-23",
+      "estado": "revision",
+      "fuente": "edX",
+      "datos": {
+        "titulo": "Building Effective Agents with Claude in Python",
+        "descripcion": "Build Claude-powered agents in Python using direct API calls, tool integration, workflow orchestration, and asynchronous execution. Learn to design multi-agent systems without relying on agent frameworks.",
+        "proveedor": "CodeSignal - edX",
+        "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-building-effective-agents-claude-python",
+        "idioma": "",
+        "duracion": "P3W",
+        "nivel": "Intermediate",
+        "tema": ""
+      },
+      "motivos": [
+        "Faltan titulo, descripcion, idioma o categoria inequívoca",
+        "No se encontro evidencia de acceso o inscripcion actual",
+        "La pagina menciona una prueba o vista previa",
+        "Condicion del certificado no confirmada o contradictoria"
+      ],
+      "publicado": true
+    },
+    {
+      "id_hallazgo": "HAL-95c7fa0c2a75",
+      "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-building-effective-agents-with-claude-in-typescript",
+      "fecha": "2026-12-23",
+      "estado": "revision",
+      "fuente": "edX",
+      "datos": {
+        "titulo": "Building Effective Agents with Claude in TypeScript",
+        "descripcion": "Build Claude-based agents in TypeScript using direct API calls, tool integration, workflow orchestration, and concurrent execution. Learn patterns for creating reliable single-agent and multi-agent systems without relying on frameworks.",
+        "proveedor": "CodeSignal - edX",
+        "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-building-effective-agents-with-claude-in-typescript",
+        "idioma": "",
+        "duracion": "P2W",
+        "nivel": "Intermediate",
+        "tema": ""
+      },
+      "motivos": [
+        "Faltan titulo, descripcion, idioma o categoria inequívoca",
+        "No se encontro evidencia de acceso o inscripcion actual",
+        "La pagina menciona una prueba o vista previa",
+        "Condicion del certificado no confirmada o contradictoria"
+      ],
+      "publicado": true
+    },
+    {
+      "id_hallazgo": "HAL-fef3054658c8",
+      "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-claude-agent-sdk-mastery-journey-in-python",
+      "fecha": "2026-12-23",
+      "estado": "revision",
+      "fuente": "edX",
+      "datos": {
+        "titulo": "Claude Agent SDK Mastery Journey in Python",
+        "descripcion": "Master the Claude Agent SDK in Python as you grow from traditional dev to Agentic AI Engineer: start with orchestration, guardrails, and built‑in tools, then build stateful MCP workflows with custom tools and sub‑agents, and finish with hooks, CLAUDE.md context, and Agent Skills.",
+        "proveedor": "CodeSignal - edX",
+        "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-claude-agent-sdk-mastery-journey-in-python",
+        "idioma": "",
+        "duracion": "P3W",
+        "nivel": "Advanced",
+        "tema": ""
+      },
+      "motivos": [
+        "Faltan titulo, descripcion, idioma o categoria inequívoca",
+        "No se encontro evidencia de acceso o inscripcion actual",
+        "La pagina menciona una prueba o vista previa",
+        "Condicion del certificado no confirmada o contradictoria"
+      ],
+      "publicado": true
+    },
+    {
+      "id_hallazgo": "HAL-be45b0ef7a59",
+      "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-effective-prompt-engineering-with-chat-ai",
+      "fecha": "2026-12-23",
+      "estado": "revision",
+      "fuente": "edX",
+      "datos": {
+        "titulo": "Effective Prompt Engineering with Chat AI",
+        "descripcion": "Learn practical prompt engineering techniques for working with AI chat tools. Practice writing clear instructions, controlling outputs, and refining responses for specific goals.",
+        "proveedor": "CodeSignal - edX",
+        "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-effective-prompt-engineering-with-chat-ai",
+        "idioma": "",
+        "duracion": "P2W",
+        "nivel": "Introductory",
+        "tema": "Inteligencia Artificial"
+      },
+      "motivos": [
+        "Faltan titulo, descripcion, idioma o categoria inequívoca",
+        "No se encontro evidencia de acceso o inscripcion actual",
+        "La pagina menciona una prueba o vista previa",
+        "Condicion del certificado no confirmada o contradictoria"
+      ],
+      "publicado": true
+    },
+    {
+      "id_hallazgo": "HAL-89b9c79cd600",
+      "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-generative-ai-for-everyone",
+      "fecha": "2026-12-23",
+      "estado": "revision",
+      "fuente": "edX",
+      "datos": {
+        "titulo": "Generative AI for Everyone",
+        "descripcion": "Build a practical foundation in generative AI for everyday work, communication, and content creation. Learn how to use AI tools for text, images, voice, video, and professional productivity tasks.",
+        "proveedor": "CodeSignal - edX",
+        "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-generative-ai-for-everyone",
+        "idioma": "",
+        "duracion": "P2W",
+        "nivel": "Introductory",
+        "tema": "Inteligencia Artificial"
+      },
+      "motivos": [
+        "Faltan titulo, descripcion, idioma o categoria inequívoca",
+        "No se encontro evidencia de acceso o inscripcion actual",
+        "La pagina menciona una prueba o vista previa",
+        "Condicion del certificado no confirmada o contradictoria"
+      ],
+      "publicado": true
+    },
+    {
+      "id_hallazgo": "HAL-7263eacbdadb",
+      "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-introduction-to-natural-language-processing",
+      "fecha": "2026-12-23",
+      "estado": "revision",
+      "fuente": "edX",
+      "datos": {
+        "titulo": "Introduction to Natural Language Processing",
+        "descripcion": "Build a practical foundation in natural language processing using Python. Learn to explore, preprocess, vectorize, and classify text data with common machine learning techniques.",
+        "proveedor": "CodeSignal - edX",
+        "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-introduction-to-natural-language-processing",
+        "idioma": "",
+        "duracion": "P3W",
+        "nivel": "Intermediate",
+        "tema": "Inteligencia Artificial"
+      },
+      "motivos": [
+        "Faltan titulo, descripcion, idioma o categoria inequívoca",
+        "No se encontro evidencia de acceso o inscripcion actual",
+        "La pagina menciona una prueba o vista previa",
+        "Condicion del certificado no confirmada o contradictoria"
+      ],
+      "publicado": true
+    },
+    {
+      "id_hallazgo": "HAL-ae12c9e5b991",
+      "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-learning-claude-code-basics",
+      "fecha": "2026-12-23",
+      "estado": "revision",
+      "fuente": "edX",
+      "datos": {
+        "titulo": "Learning Claude Code Basics",
+        "descripcion": "Learn the basics of working with an agentic coding assistant in the terminal. Practice configuring projects, managing context, using planning workflows, and extending capabilities with reusable skills.",
+        "proveedor": "CodeSignal - edX",
+        "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-learning-claude-code-basics",
+        "idioma": "",
+        "duracion": "P1W",
+        "nivel": "Introductory",
+        "tema": ""
+      },
+      "motivos": [
+        "Faltan titulo, descripcion, idioma o categoria inequívoca",
+        "No se encontro evidencia de acceso o inscripcion actual",
+        "La pagina menciona una prueba o vista previa",
+        "Condicion del certificado no confirmada o contradictoria"
+      ],
+      "publicado": true
+    },
+    {
+      "id_hallazgo": "HAL-75e2a6198e1c",
+      "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-mcp-servers-made-easy-with-python-and-openai-agents",
+      "fecha": "2026-12-23",
+      "estado": "revision",
+      "fuente": "edX",
+      "datos": {
+        "titulo": "MCP Servers Made Easy with Python and OpenAI Agents",
+        "descripcion": "Learn to build Python-based MCP servers that let AI agents use tools, access data, and take action across services. This intermediate path covers server development, agent integration, transport options, caching, web integration, and authentication.",
+        "proveedor": "CodeSignal - edX",
+        "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-mcp-servers-made-easy-with-python-and-openai-agents",
+        "idioma": "",
+        "duracion": "P2W",
+        "nivel": "Intermediate",
+        "tema": ""
+      },
+      "motivos": [
+        "Faltan titulo, descripcion, idioma o categoria inequívoca",
+        "No se encontro evidencia de acceso o inscripcion actual",
+        "La pagina menciona una prueba o vista previa",
+        "Condicion del certificado no confirmada o contradictoria"
+      ],
+      "publicado": true
+    },
+    {
+      "id_hallazgo": "HAL-8b07e2f9931a",
+      "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-prompt-engineering-for-everyone",
+      "fecha": "2026-12-23",
+      "estado": "revision",
+      "fuente": "edX",
+      "datos": {
+        "titulo": "Prompt Engineering for Everyone",
+        "descripcion": "Learn the fundamentals of prompt engineering for working with large language models. Practice writing prompts that guide text generation, formatting, revision, and response length.",
+        "proveedor": "CodeSignal - edX",
+        "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-prompt-engineering-for-everyone",
+        "idioma": "",
+        "duracion": "P2W",
+        "nivel": "Introductory",
+        "tema": "Inteligencia Artificial"
+      },
+      "motivos": [
+        "Faltan titulo, descripcion, idioma o categoria inequívoca",
+        "No se encontro evidencia de acceso o inscripcion actual",
+        "La pagina menciona una prueba o vista previa",
+        "Condicion del certificado no confirmada o contradictoria"
+      ],
+      "publicado": true
+    },
+    {
+      "id_hallazgo": "HAL-341943a5aa71",
+      "url": "https://www.edx.org/learn/artificial-intelligence/google-cloud-smart-analytics-machine-learning-and-ai-on-google-cloud",
+      "fecha": "2026-12-23",
+      "estado": "revision",
+      "fuente": "edX",
+      "datos": {
+        "titulo": "Smart Analytics, Machine Learning, and AI on Google Cloud",
+        "descripcion": "This course covers several ways machine learning can be included in data pipelines on Google Cloud depending on the level of customization required.",
+        "proveedor": "Google Cloud - edX",
+        "url": "https://www.edx.org/learn/artificial-intelligence/google-cloud-smart-analytics-machine-learning-and-ai-on-google-cloud",
+        "idioma": "",
+        "duracion": "P1W",
+        "nivel": "Introductory",
+        "tema": "Inteligencia Artificial"
+      },
+      "motivos": [
+        "Faltan titulo, descripcion, idioma o categoria inequívoca",
+        "No se encontro evidencia de acceso o inscripcion actual",
+        "Condicion del certificado no confirmada o contradictoria"
+      ],
+      "publicado": true
+    },
+    {
+      "id_hallazgo": "HAL-72a6686b3c3a",
+      "url": "https://www.edx.org/learn/artificial-intelligence/harvard-university-cs50-s-introduction-to-artificial-intelligence-with-python",
+      "fecha": "2026-12-23",
+      "estado": "revision",
+      "fuente": "edX",
+      "datos": {
+        "titulo": "CS50's Introduction to Artificial Intelligence with Python",
+        "descripcion": "Learn to use machine learning in Python in this introductory course on artificial intelligence.",
+        "proveedor": "Harvard University - edX",
+        "url": "https://www.edx.org/learn/artificial-intelligence/harvard-university-cs50-s-introduction-to-artificial-intelligence-with-python",
+        "idioma": "",
+        "duracion": "P7W",
+        "nivel": "Introductory",
+        "tema": "Inteligencia Artificial"
+      },
+      "motivos": [
+        "Faltan titulo, descripcion, idioma o categoria inequívoca",
+        "No se encontro evidencia de acceso o inscripcion actual",
+        "La pagina menciona una prueba o vista previa",
+        "Condicion del certificado no confirmada o contradictoria"
+      ],
+      "publicado": true
+    },
+    {
+      "id_hallazgo": "HAL-8b7b0c46d210",
+      "url": "https://www.edx.org/learn/artificial-intelligence/hp-ai-at-work-tools-workflows-real-world-application",
+      "fecha": "2026-12-23",
+      "estado": "revision",
+      "fuente": "edX",
+      "datos": {
+        "titulo": "AI at Work: Tools, Workflows & Real-World Application",
+        "descripcion": "Move from AI awareness to AI action: master tools, workflows, and applied prompt engineering across real professional contexts — one self-paced course, built for practitioners at every level. Get a free verified certificate with referral code 6FJGJOTX7MFH5M2H",
+        "proveedor": "HP - edX",
+        "url": "https://www.edx.org/learn/artificial-intelligence/hp-ai-at-work-tools-workflows-real-world-application",
+        "idioma": "",
+        "duracion": "P4W",
+        "nivel": "Intermediate",
+        "tema": "Inteligencia Artificial"
+      },
+      "motivos": [
+        "Faltan titulo, descripcion, idioma o categoria inequívoca",
+        "No se encontro evidencia de acceso o inscripcion actual",
+        "La pagina menciona una prueba o vista previa",
+        "Condicion del certificado no confirmada o contradictoria"
+      ],
+      "publicado": true
+    },
+    {
+      "id_hallazgo": "HAL-6afbbdba92b7",
+      "url": "https://www.edx.org/learn/artificial-intelligence/hp-ai-in-society-ethics-leadership-and-the-road-ahead",
+      "fecha": "2026-12-23",
+      "estado": "revision",
+      "fuente": "edX",
+      "datos": {
+        "titulo": "AI in Society: Ethics, Leadership, and the Road Ahead",
+        "descripcion": "Examine how AI is reshaping society — bias and fairness, safety and security, the future of work, healthcare breakthroughs, business impact, regulation, and the road to AGI. Course 3 of the HP AI Foundations, Practice, and Leadership programme. Designed for learners at any stage. Get a free verified certificate with referral code 6FJGJOTX7MFH5M2H",
+        "proveedor": "HP - edX",
+        "url": "https://www.edx.org/learn/artificial-intelligence/hp-ai-in-society-ethics-leadership-and-the-road-ahead",
+        "idioma": "",
+        "duracion": "P3W",
+        "nivel": "Intermediate",
+        "tema": ""
+      },
+      "motivos": [
+        "Faltan titulo, descripcion, idioma o categoria inequívoca",
+        "No se encontro evidencia de acceso o inscripcion actual",
+        "La pagina menciona una prueba o vista previa",
+        "Condicion del certificado no confirmada o contradictoria"
+      ],
+      "publicado": true
+    },
+    {
+      "id_hallazgo": "HAL-b760ce7ffc34",
+      "url": "https://www.edx.org/learn/android-development/universidad-galileo-marketing-your-android-apps",
+      "fecha": "2026-12-23",
+      "estado": "archivado",
+      "fuente": "edX",
+      "datos": {
+        "titulo": "Marketing your Android apps",
+        "descripcion": "Creating and designing marketing activities to promote, monetize and increase the number of your app users.",
+        "proveedor": "Universidad Galileo - edX",
+        "url": "https://www.edx.org/learn/android-development/universidad-galileo-marketing-your-android-apps",
+        "idioma": "",
+        "duracion": "P5W",
+        "nivel": "Intermediate",
+        "tema": "Marketing digital"
+      },
+      "motivos": [
+        "La ficha declara el curso archivado o no disponible"
+      ],
+      "publicado": false
+    },
+    {
+      "id_hallazgo": "HAL-fd544ace7e58",
+      "url": "https://www.futurelearn.com/courses/3-pillars-of-successful-marketing-segmentation-targeting-and-positioning",
+      "fecha": "2026-12-23",
+      "estado": "no_verificado",
+      "motivos": [
+        "robots.txt impide o no permite confirmar el acceso"
+      ],
+      "publicado": false
+    },
+    {
+      "id_hallazgo": "HAL-a024cb10d1c1",
+      "url": "https://www.coursera.org/learn/10kw-digital-marketing",
+      "fecha": "2026-12-23",
+      "estado": "revision",
+      "fuente": "Coursera",
+      "datos": {
+        "titulo": "Digital Marketing Strategy with Goldman Sachs 10,000 Women",
+        "descripcion": "This elective course is an introduction to digital marketing, with a particular focus on social media campaigns. The course supplements the Goldman Sachs 10,000 Women course collection, designed for entrepreneurs ready to take their business to the next level. In this course, you will learn top tips for an effective digital marketing campaign and how to plan and evaluate social media campaigns to maximize business opportunities. You will develop a practical understanding of the planning proce",
+        "proveedor": "Goldman Sachs - Coursera",
+        "url": "https://www.coursera.org/learn/10kw-digital-marketing",
+        "idioma": "Inglés",
+        "duracion": null,
+        "nivel": "Mixed",
+        "tema": "Marketing digital"
+      },
+      "motivos": [
+        "No hay evidencia expresa de acceso gratuito al curso",
+        "Condicion del certificado no confirmada o contradictoria"
+      ],
+      "publicado": false
+    },
+    {
+      "id_hallazgo": "HAL-41f57e0dc7b9",
+      "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-building-a-content-generator-site-with-django-and-claude",
+      "fecha": "2026-12-23",
+      "estado": "revision",
+      "fuente": "edX",
+      "datos": {
+        "titulo": "Building a Content Generator Site with Django and Claude",
+        "descripcion": "Learn to create compelling AI-generated content using Anthropic's Claude API and Django. Start with basic prompt crafting, build a full-featured story generation backend, then develop a polished web app interface with HTML, CSS, and JavaScript.",
+        "proveedor": "CodeSignal - edX",
+        "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-building-a-content-generator-site-with-django-and-claude",
+        "idioma": "",
+        "duracion": "P1W",
+        "nivel": "Introductory",
+        "tema": ""
+      },
+      "motivos": [
+        "Faltan titulo, descripcion, idioma o categoria inequívoca",
+        "No se encontro evidencia de acceso o inscripcion actual",
+        "La pagina menciona una prueba o vista previa",
+        "Condicion del certificado no confirmada o contradictoria"
+      ],
+      "publicado": false
+    },
+    {
+      "id_hallazgo": "HAL-df53485e0a34",
+      "url": "https://www.futurelearn.com/courses/a-reporters-toolkit-for-the-digital-and-social-media-age",
+      "fecha": "2026-12-23",
+      "estado": "no_verificado",
+      "motivos": [
+        "robots.txt impide o no permite confirmar el acceso"
+      ],
+      "publicado": false
+    },
+    {
+      "id_hallazgo": "HAL-2cbc0d759b59",
+      "url": "https://www.coursera.org/learn/17-critical-questions-to-improve-your-marketing-strategy",
+      "fecha": "2026-12-23",
+      "estado": "revision",
+      "fuente": "Coursera",
+      "datos": {
+        "titulo": "17 Critical Questions to Improve Your Marketing Strategy See how employees at top companies are mastering in-demand skills",
+        "descripcion": "Offered by Madecraft. Diagnose what is holding your marketing back and build a strategy that drives measurable results. Marketing moves ... Enroll for free.",
+        "proveedor": "Coursera",
+        "url": "https://www.coursera.org/learn/17-critical-questions-to-improve-your-marketing-strategy",
+        "idioma": "",
+        "duracion": null,
+        "nivel": null,
+        "tema": "Marketing digital"
+      },
+      "motivos": [
+        "No se identifico una ficha individual Course en los datos estructurados",
+        "Faltan titulo, descripcion, idioma o categoria inequívoca",
+        "No hay evidencia expresa de acceso gratuito al curso",
+        "Condicion del certificado no confirmada o contradictoria"
+      ],
+      "publicado": false
+    },
+    {
+      "id_hallazgo": "HAL-7808803a497a",
+      "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-building-a-content-generator-site-with-fastapi-and-claude",
+      "fecha": "2026-12-23",
+      "estado": "revision",
+      "fuente": "edX",
+      "datos": {
+        "titulo": "Building a Content Generator Site with FastAPI and Claude",
+        "descripcion": "Learn to create compelling AI-generated content using Anthropic's Claude API and FastAPI. Start with basic prompt crafting, build a full-featured story generation backend, then develop a polished web app interface with HTML, CSS, and JavaScript.",
+        "proveedor": "CodeSignal - edX",
+        "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-building-a-content-generator-site-with-fastapi-and-claude",
+        "idioma": "",
+        "duracion": "P1W",
+        "nivel": "Introductory",
+        "tema": ""
+      },
+      "motivos": [
+        "Faltan titulo, descripcion, idioma o categoria inequívoca",
+        "No se encontro evidencia de acceso o inscripcion actual",
+        "La pagina menciona una prueba o vista previa",
+        "Condicion del certificado no confirmada o contradictoria"
+      ],
+      "publicado": false
+    },
+    {
+      "id_hallazgo": "HAL-0db23604d047",
+      "url": "https://www.futurelearn.com/courses/a-reporters-toolkit-for-the-digital-and-social-media-age-sc",
+      "fecha": "2026-12-23",
+      "estado": "no_verificado",
+      "motivos": [
+        "robots.txt impide o no permite confirmar el acceso"
+      ],
+      "publicado": false
+    },
+    {
+      "id_hallazgo": "HAL-abe42f8545c5",
+      "url": "https://www.coursera.org/learn/7-day-personal-branding-challenge-get-paid-to-be-you",
+      "fecha": "2026-12-23",
+      "estado": "revision",
+      "fuente": "Coursera",
+      "datos": {
+        "titulo": "7-Day Personal Branding Challenge: Get Paid to Be You See how employees at top companies are mastering in-demand skills",
+        "descripcion": "Offered by Skillshare. Do you want to share your talents or sell your skills but don’t know how to get started? In this course taught by ... Enroll for free.",
+        "proveedor": "Coursera",
+        "url": "https://www.coursera.org/learn/7-day-personal-branding-challenge-get-paid-to-be-you",
+        "idioma": "",
+        "duracion": null,
+        "nivel": null,
+        "tema": "Marketing digital"
+      },
+      "motivos": [
+        "No se identifico una ficha individual Course en los datos estructurados",
+        "Faltan titulo, descripcion, idioma o categoria inequívoca",
+        "No hay evidencia expresa de acceso gratuito al curso",
+        "Condicion del certificado no confirmada o contradictoria"
+      ],
+      "publicado": false
+    },
+    {
+      "id_hallazgo": "HAL-7672ba9952de",
+      "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-building-a-content-generator-site-with-flask-and-claude",
+      "fecha": "2026-12-23",
+      "estado": "revision",
+      "fuente": "edX",
+      "datos": {
+        "titulo": "Building a Content Generator Site with Flask and Claude",
+        "descripcion": "Learn to create compelling AI-generated content using Anthropic's Claude API and Flask. Start with basic prompt crafting, build a full-featured story generation backend, then develop a polished web app interface with HTML, CSS, and JavaScript.",
+        "proveedor": "CodeSignal - edX",
+        "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-building-a-content-generator-site-with-flask-and-claude",
+        "idioma": "",
+        "duracion": "P1W",
+        "nivel": "Introductory",
+        "tema": ""
+      },
+      "motivos": [
+        "Faltan titulo, descripcion, idioma o categoria inequívoca",
+        "No se encontro evidencia de acceso o inscripcion actual",
+        "La pagina menciona una prueba o vista previa",
+        "Condicion del certificado no confirmada o contradictoria"
+      ],
+      "publicado": false
+    },
+    {
+      "id_hallazgo": "HAL-863e0ccc7224",
+      "url": "https://www.futurelearn.com/courses/adaptation-and-standardisation-in-international-marketing",
+      "fecha": "2026-12-23",
+      "estado": "no_verificado",
+      "motivos": [
+        "robots.txt impide o no permite confirmar el acceso"
+      ],
+      "publicado": false
+    },
+    {
+      "id_hallazgo": "HAL-8eb079f54953",
+      "url": "https://www.coursera.org/learn/a-beginners-guide-to-unlocking-content-marketing",
+      "fecha": "2026-12-23",
+      "estado": "revision",
+      "fuente": "Coursera",
+      "datos": {
+        "titulo": "A Beginner's Guide to Unlocking Content Marketing See how employees at top companies are mastering in-demand skills",
+        "descripcion": "Offered by Madecraft. By the end of this course, you'll be able to design a focused content marketing strategy, build a unique brand ... Enroll for free.",
+        "proveedor": "Coursera",
+        "url": "https://www.coursera.org/learn/a-beginners-guide-to-unlocking-content-marketing",
+        "idioma": "",
+        "duracion": null,
+        "nivel": null,
+        "tema": "Marketing digital"
+      },
+      "motivos": [
+        "No se identifico una ficha individual Course en los datos estructurados",
+        "Faltan titulo, descripcion, idioma o categoria inequívoca",
+        "No hay evidencia expresa de acceso gratuito al curso",
+        "Condicion del certificado no confirmada o contradictoria"
+      ],
+      "publicado": false
+    },
+    {
+      "id_hallazgo": "HAL-fb7fcfd9e238",
+      "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-building-a-smart-email-assistant-with-mastra",
+      "fecha": "2026-12-23",
+      "estado": "revision",
+      "fuente": "edX",
+      "datos": {
+        "titulo": "Building a Smart Email Assistant with Mastra",
+        "descripcion": "Build a smart email assistant with Mastra by creating agents, incorporating document context with RAG, and designing reliable multi-step workflows.",
+        "proveedor": "CodeSignal - edX",
+        "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-building-a-smart-email-assistant-with-mastra",
+        "idioma": "",
+        "duracion": "P2W",
+        "nivel": "Intermediate",
+        "tema": ""
+      },
+      "motivos": [
+        "Faltan titulo, descripcion, idioma o categoria inequívoca",
+        "No se encontro evidencia de acceso o inscripcion actual",
+        "La pagina menciona una prueba o vista previa",
+        "Condicion del certificado no confirmada o contradictoria"
+      ],
+      "publicado": false
+    },
+    {
+      "id_hallazgo": "HAL-15eb21da6a70",
+      "url": "https://www.futurelearn.com/courses/adaptation-and-standardisation-in-international-marketing-sc",
+      "fecha": "2026-12-23",
+      "estado": "no_verificado",
+      "motivos": [
+        "robots.txt impide o no permite confirmar el acceso"
+      ],
+      "publicado": false
+    },
+    {
+      "id_hallazgo": "HAL-b465043bc882",
+      "url": "https://www.coursera.org/learn/abm-account-based-marketing",
+      "fecha": "2026-12-23",
+      "estado": "revision",
+      "fuente": "Coursera",
+      "datos": {
+        "titulo": "ABM - Account Based Marketing To Get The Biggest 5% Clients See how employees at top companies are mastering in-demand skills",
+        "descripcion": "Offered by Alex Genadinik. Do you have a dream client? Are you wondering why the dream clients don't appear in reality? In this course, ... Enroll for free.",
+        "proveedor": "Coursera",
+        "url": "https://www.coursera.org/learn/abm-account-based-marketing",
+        "idioma": "",
+        "duracion": null,
+        "nivel": null,
+        "tema": "Marketing digital"
+      },
+      "motivos": [
+        "No se identifico una ficha individual Course en los datos estructurados",
+        "Faltan titulo, descripcion, idioma o categoria inequívoca",
+        "No hay evidencia expresa de acceso gratuito al curso",
+        "Condicion del certificado no confirmada o contradictoria"
+      ],
+      "publicado": false
+    },
+    {
+      "id_hallazgo": "HAL-0840fec9ba6a",
+      "url": "https://www.futurelearn.com/courses/anthropology-social-media",
+      "fecha": "2026-12-23",
+      "estado": "no_verificado",
+      "motivos": [
+        "robots.txt impide o no permite confirmar el acceso"
+      ],
+      "publicado": false
+    },
+    {
+      "id_hallazgo": "HAL-ec5a487bd506",
+      "url": "https://www.coursera.org/learn/adobe-digital-marketing",
+      "fecha": "2026-12-23",
+      "estado": "revision",
+      "fuente": "Coursera",
+      "datos": {
+        "titulo": "Digital Marketing See how employees at top companies are mastering in-demand skills",
+        "descripcion": "Offered by Adobe. This course is your gateway to mastering digital marketing. You’ll learn how to define your audience, build digital ... Enroll for free.",
+        "proveedor": "Coursera",
+        "url": "https://www.coursera.org/learn/adobe-digital-marketing",
+        "idioma": "",
+        "duracion": null,
+        "nivel": null,
+        "tema": "Marketing digital"
+      },
+      "motivos": [
+        "No se identifico una ficha individual Course en los datos estructurados",
+        "Faltan titulo, descripcion, idioma o categoria inequívoca",
+        "No hay evidencia expresa de acceso gratuito al curso",
+        "Condicion del certificado no confirmada o contradictoria"
+      ],
+      "publicado": false
+    },
+    {
+      "id_hallazgo": "HAL-662cbceb61e1",
+      "url": "https://www.futurelearn.com/courses/beginning-your-digital-marketing-journey",
+      "fecha": "2026-12-23",
+      "estado": "no_verificado",
+      "motivos": [
+        "robots.txt impide o no permite confirmar el acceso"
+      ],
+      "publicado": false
+    },
+    {
+      "id_hallazgo": "HAL-d6b3eb8caa5c",
+      "url": "https://www.coursera.org/learn/adobe-intro-digital-experience-and-content-management",
+      "fecha": "2026-12-23",
+      "estado": "revision",
+      "fuente": "Coursera",
+      "datos": {
+        "titulo": "Intro to Digital Experience and Content Management See how employees at top companies are mastering in-demand skills",
+        "descripcion": "Offered by Adobe. By the end of this course, you’ll understand what a content management system (CMS) is, how it works, and why it’s ... Enroll for free.",
+        "proveedor": "Coursera",
+        "url": "https://www.coursera.org/learn/adobe-intro-digital-experience-and-content-management",
+        "idioma": "",
+        "duracion": null,
+        "nivel": null,
+        "tema": "",
+        "gratuidad": "Gratis sin certificado",
+        "certificado_incluido": false
+      },
+      "motivos": [
+        "No se identifico una ficha individual Course en los datos estructurados",
+        "Faltan titulo, descripcion, idioma o categoria inequívoca",
+        "La pagina menciona una prueba o vista previa",
+        "No hay evidencia expresa de acceso gratuito al curso"
+      ],
+      "publicado": false
+    },
+    {
+      "id_hallazgo": "HAL-c316de6eb9b9",
+      "url": "https://www.futurelearn.com/courses/behavioural-economics-employee-and-customer-behaviour",
+      "fecha": "2026-12-23",
+      "estado": "no_verificado",
+      "motivos": [
+        "robots.txt impide o no permite confirmar el acceso"
+      ],
+      "publicado": false
+    },
+    {
+      "id_hallazgo": "HAL-0f2403af6ab6",
+      "url": "https://www.edx.org/learn/artificial-intelligence/columbia-university-artificial-intelligence-ai",
+      "fecha": "2026-12-23",
+      "estado": "archivado",
+      "fuente": "edX",
+      "datos": {
+        "titulo": "Artificial Intelligence (AI)",
+        "descripcion": "Learn the fundamentals of Artificial Intelligence (AI), and apply them. Design intelligent agents to solve real-world problems including, search, games, machine learning, logic, and constraint satisfaction problems.",
+        "proveedor": "Columbia University - edX",
+        "url": "https://www.edx.org/learn/artificial-intelligence/columbia-university-artificial-intelligence-ai",
+        "idioma": "",
+        "duracion": "P12W",
+        "nivel": "Advanced",
+        "tema": "Inteligencia Artificial"
+      },
+      "motivos": [
+        "La ficha declara el curso archivado o no disponible"
+      ],
+      "publicado": false
+    },
+    {
+      "id_hallazgo": "HAL-0e697eb42e2a",
+      "url": "https://www.futurelearn.com/courses/ai-and-big-data-global-health-improvement",
+      "fecha": "2026-12-23",
+      "estado": "no_verificado",
+      "motivos": [
+        "robots.txt impide o no permite confirmar el acceso"
+      ],
+      "publicado": false
+    },
+    {
+      "id_hallazgo": "HAL-2b5d2c27afc3",
+      "url": "https://www.coursera.org/learn/-vertex-ai--flutter--ai-zhtw",
+      "fecha": "2026-12-23",
+      "estado": "revision",
+      "fuente": "Coursera",
+      "datos": {
+        "titulo": "運用 Vertex AI 和 Flutter 打造生成式 AI 代理 See how employees at top companies are mastering in-demand skills",
+        "descripcion": "Offered by Google Cloud. 本課程會說明如何使用 Google 可攜式 UI 工具包 Flutter 來開發應用程式，並將應用程式與 Google 生成式 AI 模型系列 Gemini 整合。您也會用到 Vertex AI Agent ... Enroll for free.",
+        "proveedor": "Coursera",
+        "url": "https://www.coursera.org/learn/-vertex-ai--flutter--ai-zhtw",
+        "idioma": "",
+        "duracion": null,
+        "nivel": null,
+        "tema": ""
+      },
+      "motivos": [
+        "No se identifico una ficha individual Course en los datos estructurados",
+        "Faltan titulo, descripcion, idioma o categoria inequívoca",
+        "No se encontro evidencia de acceso o inscripcion actual",
+        "No hay evidencia expresa de acceso gratuito al curso",
+        "Condicion del certificado no confirmada o contradictoria"
+      ],
+      "publicado": false
+    },
+    {
+      "id_hallazgo": "HAL-aed19b4ef5b8",
+      "url": "https://www.edx.org/learn/artificial-intelligence/google-cloud-introduction-to-generative-ai",
+      "fecha": "2026-12-23",
+      "estado": "archivado",
+      "fuente": "edX",
+      "datos": {
+        "titulo": "Introduction to Generative AI",
+        "descripcion": "Discover the fundamentals of generative AI, explore Google Tools, and build the skills you need to develop your own generative AI apps.",
+        "proveedor": "Google Cloud - edX",
+        "url": "https://www.edx.org/learn/artificial-intelligence/google-cloud-introduction-to-generative-ai",
+        "idioma": "",
+        "duracion": "P1W",
+        "nivel": "Introductory",
+        "tema": "Inteligencia Artificial"
+      },
+      "motivos": [
+        "La ficha declara el curso archivado o no disponible"
+      ],
+      "publicado": false
+    },
+    {
+      "id_hallazgo": "HAL-cb23f9c819ad",
+      "url": "https://www.futurelearn.com/courses/ai-and-bioinformatics-genomic-data-analysis",
+      "fecha": "2026-12-23",
+      "estado": "no_verificado",
+      "motivos": [
+        "robots.txt impide o no permite confirmar el acceso"
+      ],
+      "publicado": false
+    },
+    {
+      "id_hallazgo": "HAL-10084c6c4717",
+      "url": "https://www.coursera.org/learn/8-most-controversial-terms-in-ai-explained",
+      "fecha": "2026-12-23",
+      "estado": "revision",
+      "fuente": "Coursera",
+      "datos": {
+        "titulo": "8 Most Controversial Terms in AI, Explained",
+        "descripcion": "This is aimed at absolutely anyone interested in AI, from c-suite and software engineers to curious parents and engaged amateurs. No technical background is necessary, as no matter your background you will leave much better informed about key (and controversial) terms in AI. You will learn about 8 of the key terms used in AI - which are bandied around as if everyone should know them. Each term comes with complex and storied histories and implications, relevant to both practitioners and interest",
+        "proveedor": "Coursera",
+        "url": "https://www.coursera.org/learn/8-most-controversial-terms-in-ai-explained",
+        "idioma": "Inglés",
+        "duracion": null,
+        "nivel": "Beginner",
+        "tema": ""
+      },
+      "motivos": [
+        "Faltan titulo, descripcion, idioma o categoria inequívoca",
+        "No hay evidencia expresa de acceso gratuito al curso",
+        "Condicion del certificado no confirmada o contradictoria"
+      ],
+      "publicado": false
+    },
+    {
+      "id_hallazgo": "HAL-068688e80359",
+      "url": "https://www.edx.org/learn/artificial-intelligence/google-google-ai-for-anyone",
+      "fecha": "2026-12-23",
+      "estado": "archivado",
+      "fuente": "edX",
+      "datos": {
+        "titulo": "Google AI for Anyone",
+        "descripcion": "A course for anyone to learn what AI is and how it works.",
+        "proveedor": "Google - edX",
+        "url": "https://www.edx.org/learn/artificial-intelligence/google-google-ai-for-anyone",
+        "idioma": "",
+        "duracion": "P4W",
+        "nivel": "Introductory",
+        "tema": ""
+      },
+      "motivos": [
+        "La ficha declara el curso archivado o no disponible"
+      ],
+      "publicado": false
+    },
+    {
+      "id_hallazgo": "HAL-1afdfc829291",
+      "url": "https://www.futurelearn.com/courses/ai-and-ml-for-business",
+      "fecha": "2026-12-23",
+      "estado": "no_verificado",
+      "motivos": [
+        "robots.txt impide o no permite confirmar el acceso"
+      ],
+      "publicado": false
+    },
+    {
+      "id_hallazgo": "HAL-ac4e3df73e4a",
+      "url": "https://www.coursera.org/learn/accelerate-corporate-tax-research-with-copilot",
+      "fecha": "2026-12-23",
+      "estado": "revision",
+      "fuente": "Coursera",
+      "datos": {
+        "titulo": "Accelerate Corporate Tax Research with Copilot See how employees at top companies are mastering in-demand skills",
+        "descripcion": "Offered by Coursera. Prerequisites: Working knowledge of U.S. corporate income tax concepts (book-tax differences, deferred taxes, net ... Enroll for free.",
+        "proveedor": "Coursera",
+        "url": "https://www.coursera.org/learn/accelerate-corporate-tax-research-with-copilot",
+        "idioma": "",
+        "duracion": null,
+        "nivel": null,
+        "tema": "",
+        "gratuidad": "Gratis sin certificado",
+        "certificado_incluido": false
+      },
+      "motivos": [
+        "No se identifico una ficha individual Course en los datos estructurados",
+        "Faltan titulo, descripcion, idioma o categoria inequívoca",
+        "La pagina menciona una prueba o vista previa",
+        "No hay evidencia expresa de acceso gratuito al curso"
+      ],
+      "publicado": false
+    },
+    {
+      "id_hallazgo": "HAL-0eea99bc218b",
+      "url": "https://www.edx.org/learn/amazon-web-services-aws/amazon-web-services-introduction-to-machine-learning-on-aws",
+      "fecha": "2026-12-23",
+      "estado": "archivado",
+      "fuente": "edX",
+      "datos": {
+        "titulo": "Introduction to Machine Learning on AWS",
+        "descripcion": "This course is intended for software developers and engineers taking their first steps with the AWS services that do much of heavy lifting of Machine Learning for you.",
+        "proveedor": "Amazon Web Services - edX",
+        "url": "https://www.edx.org/learn/amazon-web-services-aws/amazon-web-services-introduction-to-machine-learning-on-aws",
+        "idioma": "",
+        "duracion": "P2W",
+        "nivel": "Introductory",
+        "tema": "Inteligencia Artificial"
+      },
+      "motivos": [
+        "La ficha declara el curso archivado o no disponible"
+      ],
+      "publicado": false
+    },
+    {
+      "id_hallazgo": "HAL-5f921f408dbb",
+      "url": "https://www.futurelearn.com/courses/ai-ethics-law-and-policy",
+      "fecha": "2026-12-23",
+      "estado": "no_verificado",
+      "motivos": [
+        "robots.txt impide o no permite confirmar el acceso"
+      ],
+      "publicado": false
+    },
+    {
+      "id_hallazgo": "HAL-0227f8539772",
+      "url": "https://www.coursera.org/learn/accelerate-healthcare-ai-coordination-with-microsoft-copilot",
+      "fecha": "2026-12-23",
+      "estado": "revision",
+      "fuente": "Coursera",
+      "datos": {
+        "titulo": "Accelerate Healthcare AI Coordination with Microsoft Copilot See how employees at top companies are mastering in-demand skills",
+        "descripcion": "Offered by Microsoft. Use Microsoft Copilot to speed up routine project coordination tasks while building the sound judgment to verify, ... Enroll for free.",
+        "proveedor": "Coursera",
+        "url": "https://www.coursera.org/learn/accelerate-healthcare-ai-coordination-with-microsoft-copilot",
+        "idioma": "",
+        "duracion": null,
+        "nivel": null,
+        "tema": ""
+      },
+      "motivos": [
+        "No se identifico una ficha individual Course en los datos estructurados",
+        "Faltan titulo, descripcion, idioma o categoria inequívoca",
+        "No hay evidencia expresa de acceso gratuito al curso",
+        "Condicion del certificado no confirmada o contradictoria"
+      ],
+      "publicado": false
+    },
+    {
+      "id_hallazgo": "HAL-3b4dd1f46436",
+      "url": "https://www.edx.org/learn/amazon-web-services-aws/pragmatic-ai-labs-authoritative-aws",
+      "fecha": "2026-12-23",
+      "estado": "revision",
+      "fuente": "edX",
+      "datos": {
+        "titulo": "Authoritative AWS",
+        "descripcion": "Master the core AWS services and architect secure, high-performance cloud solutions through this comprehensive, industry-recognized AWS certification training course.",
+        "proveedor": "Pragmatic AI Labs - edX",
+        "url": "https://www.edx.org/learn/amazon-web-services-aws/pragmatic-ai-labs-authoritative-aws",
+        "idioma": "",
+        "duracion": "P6W",
+        "nivel": "Introductory",
+        "tema": ""
+      },
+      "motivos": [
+        "Faltan titulo, descripcion, idioma o categoria inequívoca",
+        "No se encontro evidencia de acceso o inscripcion actual",
+        "La pagina menciona una prueba o vista previa",
+        "Condicion del certificado no confirmada o contradictoria"
+      ],
+      "publicado": false
+    },
+    {
+      "id_hallazgo": "HAL-0bf378908254",
+      "url": "https://www.futurelearn.com/courses/ai-for-legal-professionals-i-",
+      "fecha": "2026-12-23",
+      "estado": "no_verificado",
+      "motivos": [
+        "robots.txt impide o no permite confirmar el acceso"
+      ],
+      "publicado": false
+    },
+    {
+      "id_hallazgo": "HAL-3355d6e1721f",
+      "url": "https://www.coursera.org/learn/accelerate-your-job-search-with-ai",
+      "fecha": "2026-12-23",
+      "estado": "revision",
+      "fuente": "Coursera",
+      "datos": {
+        "titulo": "Accelerate Your Job Search with AI",
+        "descripcion": "All Google Career Certificates now include an optional course, Accelerate Your Job Search with AI. This course was designed by experts at Google and informed by employers, workforce nonprofits, and educational institutions, to help you navigate your path to your next role more efficiently and confidently. No matter where you are on your job search journey—whether you're just starting out, seeking a new challenge, or ready for your next career move—this course is for everyone. You’ll get pract",
+        "proveedor": "Google - Coursera",
+        "url": "https://www.coursera.org/learn/accelerate-your-job-search-with-ai",
+        "idioma": "Inglés",
+        "duracion": null,
+        "nivel": "Beginner",
+        "tema": ""
+      },
+      "motivos": [
+        "Faltan titulo, descripcion, idioma o categoria inequívoca",
+        "No hay evidencia expresa de acceso gratuito al curso",
+        "Condicion del certificado no confirmada o contradictoria"
+      ],
+      "publicado": false
+    },
+    {
+      "id_hallazgo": "HAL-442e249d5be5",
+      "url": "https://www.edx.org/learn/amazon-web-services-aws/statistics-com-mlops1-aws-deploying-ai-ml-models-in-production-using-amazon-web-services",
+      "fecha": "2026-12-23",
+      "estado": "cerrado",
+      "fuente": "edX",
+      "datos": {
+        "titulo": "MLOps1 (AWS): Deploying AI & ML Models in Production using Amazon Web Services",
+        "descripcion": "Most data science projects fail. There are various reasons why, but one of the primary reasons is the challenge of deployment. One piece to the deployment puzzle is understanding how data engineers can effectively work with data scientists to monitor and iterate on model performance, which is why we developed this course: MLOps1 (AWS) - Deploying AI &amp; ML Models in Production using Amazon Web Services.",
+        "proveedor": "Statistics.com - edX",
+        "url": "https://www.edx.org/learn/amazon-web-services-aws/statistics-com-mlops1-aws-deploying-ai-ml-models-in-production-using-amazon-web-services",
+        "idioma": "",
+        "duracion": "P4W",
+        "nivel": "Intermediate",
+        "tema": ""
+      },
+      "motivos": [
+        "La ficha declara cierre de inscripcion"
+      ],
+      "publicado": false
+    },
+    {
+      "id_hallazgo": "HAL-ec38c3b03ef7",
+      "url": "https://www.futurelearn.com/courses/ai-for-legal-professionals-ii-",
+      "fecha": "2026-12-23",
+      "estado": "no_verificado",
+      "motivos": [
+        "robots.txt impide o no permite confirmar el acceso"
+      ],
+      "publicado": false
+    },
+    {
+      "id_hallazgo": "HAL-1ddd4f5d1f0c",
+      "url": "https://www.coursera.org/learn/accelerating-collaboration-with-ai",
+      "fecha": "2026-12-23",
+      "estado": "revision",
+      "fuente": "Coursera",
+      "datos": {
+        "titulo": "Accelerating Collaboration with AI See how employees at top companies are mastering in-demand skills",
+        "descripcion": "Offered by Scrum Alliance. Aimed at overcoming remote and hybrid communication roadblocks, this course demonstrates how AI tools can ... Enroll for free.",
+        "proveedor": "Coursera",
+        "url": "https://www.coursera.org/learn/accelerating-collaboration-with-ai",
+        "idioma": "",
+        "duracion": null,
+        "nivel": null,
+        "tema": ""
+      },
+      "motivos": [
+        "No se identifico una ficha individual Course en los datos estructurados",
+        "Faltan titulo, descripcion, idioma o categoria inequívoca",
+        "No hay evidencia expresa de acceso gratuito al curso",
+        "Condicion del certificado no confirmada o contradictoria"
+      ],
+      "publicado": false
+    },
+    {
+      "id_hallazgo": "HAL-64897fee3e9a",
+      "url": "https://www.edx.org/learn/apache-spark/ibm-apache-spark-for-data-engineering-and-machine-learning",
+      "fecha": "2026-12-23",
+      "estado": "revision",
+      "fuente": "edX",
+      "datos": {
+        "titulo": "Apache Spark for Data Engineering and Machine Learning",
+        "descripcion": "This short course introduces you to the fundamentals of Data Engineering and Machine Learning with Apache Spark, including Spark Structured Streaming, ETL for Machine Learning (ML) Pipelines, and Spark ML. By the end of the course, you will have hands-on experience applying Spark skills to ETL and ML workflows.",
+        "proveedor": "IBM - edX",
+        "url": "https://www.edx.org/learn/apache-spark/ibm-apache-spark-for-data-engineering-and-machine-learning",
+        "idioma": "",
+        "duracion": "P3W",
+        "nivel": "Intermediate",
+        "tema": "Inteligencia Artificial"
+      },
+      "motivos": [
+        "Faltan titulo, descripcion, idioma o categoria inequívoca",
+        "No se encontro evidencia de acceso o inscripcion actual",
+        "La pagina menciona una prueba o vista previa",
+        "Condicion del certificado no confirmada o contradictoria"
+      ],
+      "publicado": false
+    },
+    {
+      "id_hallazgo": "HAL-cd2993e74967",
+      "url": "https://www.futurelearn.com/courses/an-introduction-to-machine-learning-in-quantitative-finance",
+      "fecha": "2026-12-23",
+      "estado": "no_verificado",
+      "motivos": [
+        "robots.txt impide o no permite confirmar el acceso"
+      ],
+      "publicado": false
+    },
+    {
+      "id_hallazgo": "HAL-1a5a0d52e31b",
+      "url": "https://www.edx.org/learn/aerospace-engineering/delft-university-of-technology-sustainable-aviation-the-route-to-climate-neutral-aviation",
+      "fecha": "2026-12-23",
+      "estado": "revision",
+      "fuente": "edX",
+      "datos": {
+        "titulo": "Sustainable Aviation: The Route to Climate-Neutral Aviation",
+        "descripcion": "To reduce the environmental footprint of the aviation sector we need to start a clean sky revolution. Discover the latest developments in this field – from airplane design, energy carriers, operations – and learn how you can play a role.",
+        "proveedor": "Delft University of Technology - edX",
+        "url": "https://www.edx.org/learn/aerospace-engineering/delft-university-of-technology-sustainable-aviation-the-route-to-climate-neutral-aviation",
+        "idioma": "",
+        "duracion": "P6W",
+        "nivel": "Introductory",
+        "tema": "Sostenibilidad"
+      },
+      "motivos": [
+        "Faltan titulo, descripcion, idioma o categoria inequívoca",
+        "No se encontro evidencia de acceso o inscripcion actual",
+        "La pagina menciona una prueba o vista previa",
+        "Condicion del certificado no confirmada o contradictoria"
+      ],
+      "publicado": false
+    },
+    {
+      "id_hallazgo": "HAL-e857dcc8bcee",
+      "url": "https://www.futurelearn.com/courses/a-critical-introduction-to-circular-economies-and-business-models",
+      "fecha": "2026-12-23",
+      "estado": "no_verificado",
+      "motivos": [
+        "robots.txt impide o no permite confirmar el acceso"
+      ],
+      "publicado": false
+    },
+    {
+      "id_hallazgo": "HAL-3febcb606358",
+      "url": "https://www.coursera.org/learn/3d-design-in-unreal-engine-create-a-realistic-environment",
+      "fecha": "2026-12-23",
+      "estado": "revision",
+      "fuente": "Coursera",
+      "datos": {
+        "titulo": "3D Design in Unreal Engine: Create a Realistic Environment See how employees at top companies are mastering in-demand skills",
+        "descripcion": "Offered by Skillshare. Design detailed and explorable 3D worlds in Unreal Engine! In this class, your instructor, Lucas Ridley, will walk ... Enroll for free.",
+        "proveedor": "Coursera",
+        "url": "https://www.coursera.org/learn/3d-design-in-unreal-engine-create-a-realistic-environment",
+        "idioma": "",
+        "duracion": null,
+        "nivel": null,
+        "tema": ""
+      },
+      "motivos": [
+        "No se identifico una ficha individual Course en los datos estructurados",
+        "Faltan titulo, descripcion, idioma o categoria inequívoca",
+        "No hay evidencia expresa de acceso gratuito al curso",
+        "Condicion del certificado no confirmada o contradictoria"
+      ],
+      "publicado": false
+    },
+    {
+      "id_hallazgo": "HAL-9adf76c24edd",
+      "url": "https://www.edx.org/learn/agriculture/state-bank-of-india-sustainable-agriculture",
+      "fecha": "2026-12-23",
+      "estado": "archivado",
+      "fuente": "edX",
+      "datos": {
+        "titulo": "SUSTAINABLE AGRICULTURE",
+        "descripcion": "Comprehension of (1) methods for sustainable development of agricultural systems (2) Strategies for conservation of various resources necessary for agriculture like water, soil, etc., (3) Significance of concepts like pest management, technology usage, and advantages thereof and (4) various ways for getting better yield in Agriculture",
+        "proveedor": "State Bank of India - edX",
+        "url": "https://www.edx.org/learn/agriculture/state-bank-of-india-sustainable-agriculture",
+        "idioma": "",
+        "duracion": "P4W",
+        "nivel": "Introductory",
+        "tema": "Sostenibilidad"
+      },
+      "motivos": [
+        "La ficha declara el curso archivado o no disponible"
+      ],
+      "publicado": false
+    },
+    {
+      "id_hallazgo": "HAL-43e6932e7ef0",
+      "url": "https://www.futurelearn.com/courses/achieving-sustainable-development",
+      "fecha": "2026-12-23",
+      "estado": "no_verificado",
+      "motivos": [
+        "robots.txt impide o no permite confirmar el acceso"
+      ],
+      "publicado": false
+    },
+    {
+      "id_hallazgo": "HAL-8db348928452",
+      "url": "https://www.coursera.org/learn/abc-sostenibilidad",
+      "fecha": "2026-12-23",
+      "estado": "revision",
+      "fuente": "Coursera",
+      "datos": {
+        "titulo": "El ABC de la sostenibilidad",
+        "descripcion": "En la actualidad la agenda de sostenibilidad es clave para las empresas, gobiernos y ciudadanía. Es vital que las personas conozcan de primera mano los conceptos básicos para comprender todo lo que está sucediendo alrededor de la sostenibilidad, como vector de cambio sistémico en la economía, la sociedad, las empresas y nuestras vidas. Este curso es una introducción a la sostenibilidad vista como una disciplina transversal en nuestra sociedad (en el ámbito público y privado internacional) basad",
+        "proveedor": "Campus BBVA - Coursera",
+        "url": "https://www.coursera.org/learn/abc-sostenibilidad",
+        "idioma": "Español",
+        "duracion": null,
+        "nivel": "Beginner",
+        "tema": "Sostenibilidad"
+      },
+      "motivos": [
+        "No hay evidencia expresa de acceso gratuito al curso",
+        "Condicion del certificado no confirmada o contradictoria"
+      ],
+      "publicado": false
+    },
+    {
+      "id_hallazgo": "HAL-4490e944356f",
+      "url": "https://www.edx.org/learn/architecture/delft-university-of-technology-sustainable-housing-design",
+      "fecha": "2026-12-23",
+      "estado": "revision",
+      "fuente": "edX",
+      "datos": {
+        "titulo": "Sustainable Housing Design",
+        "descripcion": "Learn about practical and innovative design approaches to reduce energy use, enhance resource efficiency, ensure affordability, and foster sociocultural integration in the housing sector.",
+        "proveedor": "Delft University of Technology - edX",
+        "url": "https://www.edx.org/learn/architecture/delft-university-of-technology-sustainable-housing-design",
+        "idioma": "",
+        "duracion": "P6W",
+        "nivel": "Intermediate",
+        "tema": "Sostenibilidad"
+      },
+      "motivos": [
+        "Faltan titulo, descripcion, idioma o categoria inequívoca",
+        "No se encontro evidencia de acceso o inscripcion actual",
+        "La pagina menciona una prueba o vista previa",
+        "Condicion del certificado no confirmada o contradictoria"
+      ],
+      "publicado": false
+    },
+    {
+      "id_hallazgo": "HAL-f9ac12ec87f6",
+      "url": "https://www.futurelearn.com/courses/achieving-zero-carbon-sustainable-urban-mobility",
+      "fecha": "2026-12-23",
+      "estado": "no_verificado",
+      "motivos": [
+        "robots.txt impide o no permite confirmar el acceso"
+      ],
+      "publicado": false
+    },
+    {
+      "id_hallazgo": "HAL-5f929750482c",
+      "url": "https://www.coursera.org/learn/abc-sustainability",
+      "fecha": "2026-12-23",
+      "estado": "revision",
+      "fuente": "Coursera",
+      "datos": {
+        "titulo": "The ABC of sustainability",
+        "descripcion": "The sustainability agenda is currently key to companies, governments and citizens. It’s vital for people to have first-hand knowledge of the basic concepts in order to understand all issues related to sustainability as a vector of systemic change in the economy, society, companies and our lives. The course is an introduction to sustainability, regarded as a cross-cutting discipline in our society (in the public and private international spheres) that’s based on the most updated public informati",
+        "proveedor": "Campus BBVA - Coursera",
+        "url": "https://www.coursera.org/learn/abc-sustainability",
+        "idioma": "Inglés",
+        "duracion": null,
+        "nivel": "Beginner",
+        "tema": "Sostenibilidad"
+      },
+      "motivos": [
+        "No hay evidencia expresa de acceso gratuito al curso",
+        "Condicion del certificado no confirmada o contradictoria"
+      ],
+      "publicado": false
+    },
+    {
+      "id_hallazgo": "HAL-a09767ba81d9",
+      "url": "https://www.edx.org/learn/architecture/universitat-politecnica-de-valencia-introduccion-interdisciplinar-a-la-sostenibilidad-urbana",
+      "fecha": "2026-12-23",
+      "estado": "revision",
+      "fuente": "edX",
+      "datos": {
+        "titulo": "Introducción interdisciplinar a la sostenibilidad urbana",
+        "descripcion": "Este curso presenta los elementos básicos y las tendencias que definen las prácticas de sostenibilidad en la arquitectura actual. Sigue un enfoque interdisciplinario que incluye la evaluación del desempeño y las políticas urbanas.",
+        "proveedor": "Universitat Politècnica de València - edX",
+        "url": "https://www.edx.org/learn/architecture/universitat-politecnica-de-valencia-introduccion-interdisciplinar-a-la-sostenibilidad-urbana",
+        "idioma": "",
+        "duracion": "P4W",
+        "nivel": "Intermediate",
+        "tema": "Sostenibilidad"
+      },
+      "motivos": [
+        "Faltan titulo, descripcion, idioma o categoria inequívoca",
+        "No se encontro evidencia de acceso o inscripcion actual",
+        "La pagina menciona una prueba o vista previa",
+        "Condicion del certificado no confirmada o contradictoria"
+      ],
+      "publicado": false
+    },
+    {
+      "id_hallazgo": "HAL-88e8fcf08340",
+      "url": "https://www.futurelearn.com/courses/adaptation-to-the-water-scarcity",
+      "fecha": "2026-12-23",
+      "estado": "no_verificado",
+      "motivos": [
+        "robots.txt impide o no permite confirmar el acceso"
+      ],
+      "publicado": false
+    },
+    {
+      "id_hallazgo": "HAL-394f60b2aeb4",
+      "url": "https://www.coursera.org/learn/act-on-climate",
+      "fecha": "2026-12-23",
+      "estado": "revision",
+      "fuente": "Coursera",
+      "datos": {
+        "titulo": "Act on Climate: Steps to Individual, Community, and Political Action",
+        "descripcion": "Are you concerned about climate change? Would you like to learn how to address and respond to this challenge? If so, this course is for you. Act on Climate: Steps to Individual, Community, and Political Action is intended to help learners understand, address and respond to climate change as individuals and in partnership with their communities and political leaders. The course focuses on how to translate learning into action on climate change in the areas of food, energy, transportation and t",
+        "proveedor": "University of Michigan - Coursera",
+        "url": "https://www.coursera.org/learn/act-on-climate",
+        "idioma": "Inglés",
+        "duracion": null,
+        "nivel": "Beginner",
+        "tema": "Sostenibilidad"
+      },
+      "motivos": [
+        "No hay evidencia expresa de acceso gratuito al curso",
+        "Condicion del certificado no confirmada o contradictoria"
+      ],
+      "publicado": false
+    },
+    {
+      "id_hallazgo": "HAL-5dce1c2a6735",
+      "url": "https://www.edx.org/learn/architecture/universitat-politecnica-de-valencia-sustainability-in-architecture-an-interdisciplinary-introduction",
+      "fecha": "2026-12-23",
+      "estado": "revision",
+      "fuente": "edX",
+      "datos": {
+        "titulo": "Sustainability in Architecture: An Interdisciplinary Introduction",
+        "descripcion": "This course introduces the basic elements and trends that define sustainability practices in Architecture today. It follows an interdisciplinary approach that includes performance assessment and urban policies.",
+        "proveedor": "Universitat Politècnica de València - edX",
+        "url": "https://www.edx.org/learn/architecture/universitat-politecnica-de-valencia-sustainability-in-architecture-an-interdisciplinary-introduction",
+        "idioma": "",
+        "duracion": "P4W",
+        "nivel": "Intermediate",
+        "tema": "Sostenibilidad"
+      },
+      "motivos": [
+        "Faltan titulo, descripcion, idioma o categoria inequívoca",
+        "No se encontro evidencia de acceso o inscripcion actual",
+        "La pagina menciona una prueba o vista previa",
+        "Condicion del certificado no confirmada o contradictoria"
+      ],
+      "publicado": false
+    },
+    {
+      "id_hallazgo": "HAL-401612089ab5",
+      "url": "https://www.futurelearn.com/courses/art-and-the-environment-in-southeast-asia-environment-as-contested-space",
+      "fecha": "2026-12-23",
+      "estado": "no_verificado",
+      "motivos": [
+        "robots.txt impide o no permite confirmar el acceso"
+      ],
+      "publicado": false
+    },
+    {
+      "id_hallazgo": "HAL-c410a18ba0aa",
+      "url": "https://www.futurelearn.com/courses/batteries-for-the-energy-transition-exploring-the-sustainable-value-chain",
+      "fecha": "2026-12-23",
+      "estado": "no_verificado",
+      "motivos": [
+        "robots.txt impide o no permite confirmar el acceso"
+      ],
+      "publicado": false
+    },
+    {
+      "id_hallazgo": "HAL-f973d1b24f1d",
+      "url": "https://www.futurelearn.com/courses/biodiversity-guardianship-and-the-natural-history-of-new-zealand-a-museum-perspective",
+      "fecha": "2026-12-23",
+      "estado": "no_verificado",
+      "motivos": [
+        "robots.txt impide o no permite confirmar el acceso"
+      ],
+      "publicado": false
+    },
+    {
+      "id_hallazgo": "HAL-a6d93a3d914c",
+      "url": "https://www.futurelearn.com/courses/building-a-sustainable-future-with-technology",
+      "fecha": "2026-12-23",
+      "estado": "no_verificado",
+      "motivos": [
+        "robots.txt impide o no permite confirmar el acceso"
+      ],
+      "publicado": false
+    },
+    {
+      "id_hallazgo": "HAL-ebd04dc6faa5",
+      "url": "https://www.futurelearn.com/courses/building-information-modelling-bim-for-historic-buildings-and-built-environment",
+      "fecha": "2026-12-23",
+      "estado": "no_verificado",
+      "motivos": [
+        "robots.txt impide o no permite confirmar el acceso"
+      ],
+      "publicado": false
+    },
+    {
+      "id_hallazgo": "HAL-7760f759950c",
+      "url": "https://www.futurelearn.com/courses/business-environment",
+      "fecha": "2026-12-23",
+      "estado": "no_verificado",
+      "motivos": [
+        "robots.txt impide o no permite confirmar el acceso"
+      ],
+      "publicado": false
+    },
+    {
+      "id_hallazgo": "HAL-2e82e2e553df",
+      "url": "https://www.futurelearn.com/courses/carbon-literacy",
+      "fecha": "2026-12-23",
+      "estado": "no_verificado",
+      "motivos": [
+        "robots.txt impide o no permite confirmar el acceso"
+      ],
+      "publicado": false
+    }
+  ],
+  "retirados": []
+}
