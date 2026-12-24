@@ -1,21 +1,21 @@
 {
   "version": 2,
-  "fecha": "2026-12-23",
+  "fecha": "2026-12-24",
   "modo": "publicacion",
   "resumen": {
-    "revision": 65,
+    "revision": 68,
     "aprobado": 6,
-    "no_verificado": 14,
-    "cursos_incorporados": 5,
+    "no_verificado": 16,
+    "cursos_incorporados": 0,
     "cursos_retirados": 0,
-    "candidatos_aprobables": 5,
+    "candidatos_aprobables": 0,
     "publicados_con_alerta": 0
   },
   "resultados": [
     {
       "url": "https://academy.hubspot.com/es/courses/digital-marketing",
       "id_hallazgo": "MKT-HUB-001",
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "publicado": true,
       "estado": "revision",
       "datos": {
@@ -40,7 +40,7 @@
     {
       "url": "https://academy.hubspot.com/es/courses/social-media",
       "id_hallazgo": "MKT-HUB-002",
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "publicado": true,
       "estado": "revision",
       "datos": {
@@ -65,7 +65,7 @@
     {
       "url": "https://academy.hubspot.com/es/courses/content-marketing",
       "id_hallazgo": "MKT-HUB-003",
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "publicado": true,
       "estado": "revision",
       "datos": {
@@ -90,7 +90,7 @@
     {
       "url": "https://academy.hubspot.com/es/courses/email-marketing",
       "id_hallazgo": "MKT-HUB-004",
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "publicado": true,
       "estado": "revision",
       "datos": {
@@ -115,7 +115,7 @@
     {
       "url": "https://academy.hubspot.com/es/courses/inbound-marketing",
       "id_hallazgo": "MKT-HUB-005",
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "publicado": true,
       "estado": "revision",
       "datos": {
@@ -140,7 +140,7 @@
     {
       "url": "https://knowledge.iadb.org/es/curso/infraestructura-sostenible-una-vision-integral-para-el-desarrollo",
       "id_hallazgo": "SOS-010",
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "publicado": true,
       "estado": "aprobado",
       "datos": {
@@ -165,7 +165,7 @@
     {
       "url": "https://www.edx.org/learn/health-safety/inter-american-development-bank-saneamiento-optimo",
       "id_hallazgo": "SOS-008",
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "publicado": true,
       "estado": "revision",
       "datos": {
@@ -188,7 +188,7 @@
     {
       "url": "https://www.edx.org/learn/agriculture/sdg-academy-sustainable-food-systems-a-mediterranean-perspective",
       "id_hallazgo": "HAL-68820c248a9d",
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "publicado": true,
       "estado": "revision",
       "datos": {
@@ -212,7 +212,7 @@
     {
       "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-artificial-intelligence-ethics",
       "id_hallazgo": "HAL-10a2898c647b",
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "publicado": true,
       "estado": "revision",
       "datos": {
@@ -236,7 +236,7 @@
     {
       "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-building-a-12-factor-agents-app-in-python",
       "id_hallazgo": "HAL-55ac6f65caa3",
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "publicado": true,
       "estado": "revision",
       "datos": {
@@ -260,7 +260,7 @@
     {
       "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-building-a-chatbot-with-fastapi-and-openai",
       "id_hallazgo": "HAL-b542901b027f",
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "publicado": true,
       "estado": "revision",
       "datos": {
@@ -284,7 +284,7 @@
     {
       "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-building-ai-agents-with-custom-tools",
       "id_hallazgo": "HAL-4bea2736c137",
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "publicado": true,
       "estado": "revision",
       "datos": {
@@ -308,7 +308,7 @@
     {
       "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-building-effective-agents-claude-python",
       "id_hallazgo": "HAL-d3127c085b6a",
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "publicado": true,
       "estado": "revision",
       "datos": {
@@ -332,7 +332,7 @@
     {
       "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-building-effective-agents-with-claude-in-typescript",
       "id_hallazgo": "HAL-95c7fa0c2a75",
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "publicado": true,
       "estado": "revision",
       "datos": {
@@ -356,7 +356,7 @@
     {
       "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-claude-agent-sdk-mastery-journey-in-python",
       "id_hallazgo": "HAL-fef3054658c8",
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "publicado": true,
       "estado": "revision",
       "datos": {
@@ -380,7 +380,7 @@
     {
       "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-effective-prompt-engineering-with-chat-ai",
       "id_hallazgo": "HAL-be45b0ef7a59",
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "publicado": true,
       "estado": "revision",
       "datos": {
@@ -404,7 +404,7 @@
     {
       "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-generative-ai-for-everyone",
       "id_hallazgo": "HAL-89b9c79cd600",
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "publicado": true,
       "estado": "revision",
       "datos": {
@@ -428,7 +428,7 @@
     {
       "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-introduction-to-natural-language-processing",
       "id_hallazgo": "HAL-7263eacbdadb",
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "publicado": true,
       "estado": "revision",
       "datos": {
@@ -452,7 +452,7 @@
     {
       "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-learning-claude-code-basics",
       "id_hallazgo": "HAL-ae12c9e5b991",
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "publicado": true,
       "estado": "revision",
       "datos": {
@@ -476,7 +476,7 @@
     {
       "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-mcp-servers-made-easy-with-python-and-openai-agents",
       "id_hallazgo": "HAL-75e2a6198e1c",
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "publicado": true,
       "estado": "revision",
       "datos": {
@@ -500,7 +500,7 @@
     {
       "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-prompt-engineering-for-everyone",
       "id_hallazgo": "HAL-8b07e2f9931a",
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "publicado": true,
       "estado": "revision",
       "datos": {
@@ -524,7 +524,7 @@
     {
       "url": "https://www.edx.org/learn/artificial-intelligence/google-cloud-smart-analytics-machine-learning-and-ai-on-google-cloud",
       "id_hallazgo": "HAL-341943a5aa71",
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "publicado": true,
       "estado": "revision",
       "datos": {
@@ -547,7 +547,7 @@
     {
       "url": "https://www.edx.org/learn/artificial-intelligence/harvard-university-cs50-s-introduction-to-artificial-intelligence-with-python",
       "id_hallazgo": "HAL-72a6686b3c3a",
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "publicado": true,
       "estado": "revision",
       "datos": {
@@ -571,7 +571,7 @@
     {
       "url": "https://www.edx.org/learn/artificial-intelligence/hp-ai-at-work-tools-workflows-real-world-application",
       "id_hallazgo": "HAL-8b7b0c46d210",
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "publicado": true,
       "estado": "revision",
       "datos": {
@@ -595,7 +595,7 @@
     {
       "url": "https://www.edx.org/learn/artificial-intelligence/hp-ai-in-society-ethics-leadership-and-the-road-ahead",
       "id_hallazgo": "HAL-6afbbdba92b7",
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "publicado": true,
       "estado": "revision",
       "datos": {
@@ -650,7 +650,7 @@
     {
       "url": "https://www.coursera.org/learn/10kw-digital-marketing",
       "id_hallazgo": "HAL-a024cb10d1c1",
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "publicado": false,
       "estado": "revision",
       "datos": {
@@ -706,7 +706,7 @@
     {
       "url": "https://www.coursera.org/learn/17-critical-questions-to-improve-your-marketing-strategy",
       "id_hallazgo": "HAL-2cbc0d759b59",
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "publicado": false,
       "estado": "revision",
       "datos": {
@@ -764,7 +764,7 @@
     {
       "url": "https://www.coursera.org/learn/7-day-personal-branding-challenge-get-paid-to-be-you",
       "id_hallazgo": "HAL-abe42f8545c5",
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "publicado": false,
       "estado": "revision",
       "datos": {
@@ -822,7 +822,7 @@
     {
       "url": "https://www.coursera.org/learn/a-beginners-guide-to-unlocking-content-marketing",
       "id_hallazgo": "HAL-8eb079f54953",
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "publicado": false,
       "estado": "revision",
       "datos": {
@@ -880,7 +880,7 @@
     {
       "url": "https://www.coursera.org/learn/abm-account-based-marketing",
       "id_hallazgo": "HAL-b465043bc882",
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "publicado": false,
       "estado": "revision",
       "datos": {
@@ -1015,7 +1015,7 @@
     {
       "url": "https://www.coursera.org/learn/-vertex-ai--flutter--ai-zhtw",
       "id_hallazgo": "HAL-2b5d2c27afc3",
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "publicado": false,
       "estado": "revision",
       "datos": {
@@ -1071,7 +1071,7 @@
     {
       "url": "https://www.coursera.org/learn/8-most-controversial-terms-in-ai-explained",
       "id_hallazgo": "HAL-10084c6c4717",
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "publicado": false,
       "estado": "revision",
       "datos": {
@@ -1125,7 +1125,7 @@
     {
       "url": "https://www.coursera.org/learn/accelerate-corporate-tax-research-with-copilot",
       "id_hallazgo": "HAL-ac4e3df73e4a",
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "publicado": false,
       "estado": "revision",
       "datos": {
@@ -1182,7 +1182,7 @@
     {
       "url": "https://www.coursera.org/learn/accelerate-healthcare-ai-coordination-with-microsoft-copilot",
       "id_hallazgo": "HAL-0227f8539772",
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "publicado": false,
       "estado": "revision",
       "datos": {
@@ -1240,7 +1240,7 @@
     {
       "url": "https://www.coursera.org/learn/accelerate-your-job-search-with-ai",
       "id_hallazgo": "HAL-3355d6e1721f",
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "publicado": false,
       "estado": "revision",
       "datos": {
@@ -1294,7 +1294,7 @@
     {
       "url": "https://www.coursera.org/learn/accelerating-collaboration-with-ai",
       "id_hallazgo": "HAL-1ddd4f5d1f0c",
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "publicado": false,
       "estado": "revision",
       "datos": {
@@ -1386,7 +1386,7 @@
     {
       "url": "https://www.coursera.org/learn/3d-design-in-unreal-engine-create-a-realistic-environment",
       "id_hallazgo": "HAL-3febcb606358",
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "publicado": false,
       "estado": "revision",
       "datos": {
@@ -1441,7 +1441,7 @@
     {
       "url": "https://www.coursera.org/learn/abc-sostenibilidad",
       "id_hallazgo": "HAL-8db348928452",
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "publicado": false,
       "estado": "revision",
       "datos": {
@@ -1497,7 +1497,7 @@
     {
       "url": "https://www.coursera.org/learn/abc-sustainability",
       "id_hallazgo": "HAL-5f929750482c",
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "publicado": false,
       "estado": "revision",
       "datos": {
@@ -1669,7 +1669,7 @@
     {
       "url": "https://app.santanderopenacademy.com/es/course/google-practical-ai-for-marketing",
       "id_hallazgo": "DIR-f384ac7f763f0762",
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "publicado": false,
       "estado": "revision",
       "datos": {
@@ -1695,7 +1695,7 @@
     {
       "url": "https://academy.hubspot.com/es/courses/ai-for-marketers",
       "id_hallazgo": "DIR-f20888c514b28ae1",
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "publicado": false,
       "estado": "revision",
       "datos": {
@@ -1720,8 +1720,8 @@
     {
       "url": "https://learn.microsoft.com/es-es/training/paths/ai-concepts",
       "id_hallazgo": "DIR-a9428ed7b5d1bf93",
-      "fecha": "2026-12-23",
-      "publicado": false,
+      "fecha": "2026-12-24",
+      "publicado": true,
       "estado": "aprobado",
       "datos": {
         "titulo": "Conceptos de inteligencia artificial para desarrolladores y profesionales tecnológicos",
@@ -1744,8 +1744,8 @@
     {
       "url": "https://www.learningfornature.org/en/courses/connectivity-101-ecological-connectivity-for-people-and-planet",
       "id_hallazgo": "DIR-d5a23b433298cbaf",
-      "fecha": "2026-12-23",
-      "publicado": false,
+      "fecha": "2026-12-24",
+      "publicado": true,
       "estado": "aprobado",
       "datos": {
         "titulo": "Connectivity 101: Ecological Connectivity for People and Planet",
@@ -1768,7 +1768,7 @@
     {
       "url": "https://app.santanderopenacademy.com/es/course/ai-automation-bots-online-course",
       "id_hallazgo": "DIR-1fa20a77c581d7c6",
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "publicado": false,
       "estado": "revision",
       "datos": {
@@ -1794,8 +1794,8 @@
     {
       "url": "https://learn.microsoft.com/es-es/training/paths/ai-fluency",
       "id_hallazgo": "DIR-a734da847b639819",
-      "fecha": "2026-12-23",
-      "publicado": false,
+      "fecha": "2026-12-24",
+      "publicado": true,
       "estado": "aprobado",
       "datos": {
         "titulo": "Fluency de IA",
@@ -1818,7 +1818,7 @@
     {
       "url": "https://www.learningfornature.org/es/courses/the-accelerants-framework-a-systems-approach-to-nbsap-implementation",
       "id_hallazgo": "DIR-e2a418137759df06",
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "publicado": false,
       "estado": "revision",
       "datos": {
@@ -1843,7 +1843,7 @@
     {
       "url": "https://app.santanderopenacademy.com/es/course/chatgpt-fundamentals-online-course",
       "id_hallazgo": "DIR-112f3e14dea83fed",
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "publicado": false,
       "estado": "revision",
       "datos": {
@@ -1869,8 +1869,8 @@
     {
       "url": "https://learn.microsoft.com/es-es/training/paths/microsoft-ai",
       "id_hallazgo": "DIR-c469946b066a98d7",
-      "fecha": "2026-12-23",
-      "publicado": false,
+      "fecha": "2026-12-24",
+      "publicado": true,
       "estado": "aprobado",
       "datos": {
         "titulo": "Introducción a los modelos de inteligencia artificial de Microsoft",
@@ -1893,7 +1893,7 @@
     {
       "url": "https://www.learningfornature.org/es/courses/assisted-natural-regeneration-practitioner-training-course-2027",
       "id_hallazgo": "DIR-77ee37012827b42b",
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "publicado": false,
       "estado": "revision",
       "datos": {
@@ -1917,7 +1917,7 @@
     {
       "url": "https://app.santanderopenacademy.com/es/course/conversion-turn-leads-customers-hubspot-crm",
       "id_hallazgo": "DIR-0ce3d5f60f4650e2",
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "publicado": false,
       "estado": "revision",
       "datos": {
@@ -1943,8 +1943,8 @@
     {
       "url": "https://learn.microsoft.com/es-es/training/paths/intro-generative-ai-for-trainers",
       "id_hallazgo": "DIR-9bb9699731bdf915",
-      "fecha": "2026-12-23",
-      "publicado": false,
+      "fecha": "2026-12-24",
+      "publicado": true,
       "estado": "aprobado",
       "datos": {
         "titulo": "Introducción a la inteligencia artificial generativa para instructores",
@@ -1967,7 +1967,7 @@
     {
       "url": "https://www.learningfornature.org/es/courses/biodiversity-finance-designing-and-implementing-finance-plans-for-nature-self-paced",
       "id_hallazgo": "DIR-c6a335e62a93d0a4",
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "publicado": false,
       "estado": "revision",
       "datos": {
@@ -1993,7 +1993,7 @@
     {
       "url": "https://www.learningfornature.org/es/courses/ecosystem-restoration-part-1",
       "id_hallazgo": "DIR-b6d8de39d28f9a3e",
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "publicado": false,
       "estado": "revision",
       "datos": {
@@ -2019,7 +2019,7 @@
     {
       "url": "https://www.learningfornature.org/es/courses/gender-and-biodiversity-decision-making",
       "id_hallazgo": "DIR-bed03c73b532d394",
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "publicado": false,
       "estado": "revision",
       "datos": {
@@ -2045,7 +2045,7 @@
     {
       "url": "https://www.learningfornature.org/es/courses/integrated-spatial-planning-2",
       "id_hallazgo": "DIR-5c2b1b23e5c28e65",
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "publicado": false,
       "estado": "revision",
       "datos": {
@@ -2070,7 +2070,7 @@
     {
       "url": "https://www.learningfornature.org/es/courses/environmental-social-and-governance-esg-standards-and-practices-for-islamic-financial-institutions",
       "id_hallazgo": "DIR-ddb08f9a54e880ff",
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "publicado": false,
       "estado": "revision",
       "datos": {
@@ -2129,7 +2129,7 @@
     {
       "url": "https://www.coursera.org/learn/accounting-workflow-automation-with-excel-and-ai",
       "id_hallazgo": "HAL-0cb724c03d48",
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "publicado": false,
       "estado": "revision",
       "datos": {
@@ -2187,7 +2187,7 @@
     {
       "url": "https://www.coursera.org/learn/acelera-tu-aprendizaje-con-chatgpt",
       "id_hallazgo": "HAL-df4b8eeef8cc",
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "publicado": false,
       "estado": "revision",
       "datos": {
@@ -3283,6 +3283,549 @@
         "Condicion del certificado no confirmada o contradictoria"
       ],
       "fuente": "edX"
+    },
+    {
+      "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-building-a-vector-search-engine-with-qdrant",
+      "id_hallazgo": "HAL-c898fe4ba11a",
+      "fecha": "2026-12-24",
+      "publicado": false,
+      "estado": "revision",
+      "datos": {
+        "titulo": "Building a Vector Search Engine with Qdrant",
+        "descripcion": "Build vector-based search systems with Qdrant, from generating embeddings and managing vector data to improving semantic relevance and scaling production workloads.",
+        "proveedor": "CodeSignal - edX",
+        "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-building-a-vector-search-engine-with-qdrant",
+        "idioma": "",
+        "duracion": "P2W",
+        "nivel": "Intermediate",
+        "tema": ""
+      },
+      "motivos": [
+        "Faltan titulo, descripcion, idioma o categoria inequívoca",
+        "No se encontro evidencia de acceso o inscripcion actual",
+        "La pagina menciona una prueba o vista previa",
+        "Condicion del certificado no confirmada o contradictoria"
+      ],
+      "fuente": "edX"
+    },
+    {
+      "url": "https://www.futurelearn.com/courses/cloudswyft-msft-ai-ethics",
+      "id_hallazgo": "HAL-836872cb55b2",
+      "fecha": "2026-12-24",
+      "publicado": false,
+      "estado": "no_verificado",
+      "motivos": [
+        "robots.txt impide o no permite confirmar el acceso"
+      ]
+    },
+    {
+      "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-building-an-intelligence-code-translator-with-haystack-and-gradio",
+      "id_hallazgo": "HAL-f6292e66ee1f",
+      "fecha": "2026-12-24",
+      "publicado": false,
+      "estado": "revision",
+      "datos": {
+        "titulo": "Building a Code Translator with Haystack, FastAPI and Gradio",
+        "descripcion": "Master the art of building an intelligent code translation system from scratch. In this course path, you'll develop a robust LLM-powered code translator using Haystack, expose it via a FastAPI backend, and craft an interactive Gradio UI—gaining hands-on skills in modern agentic AI engineering.",
+        "proveedor": "CodeSignal - edX",
+        "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-building-an-intelligence-code-translator-with-haystack-and-gradio",
+        "idioma": "",
+        "duracion": "P2W",
+        "nivel": "Intermediate",
+        "tema": "Inteligencia Artificial"
+      },
+      "motivos": [
+        "Faltan titulo, descripcion, idioma o categoria inequívoca",
+        "No se encontro evidencia de acceso o inscripcion actual",
+        "La pagina menciona una prueba o vista previa",
+        "Condicion del certificado no confirmada o contradictoria"
+      ],
+      "fuente": "edX"
+    },
+    {
+      "url": "https://www.futurelearn.com/courses/cloudswyft-msft-ai-ethics-sc",
+      "id_hallazgo": "HAL-ceae8385818c",
+      "fecha": "2026-12-24",
+      "publicado": false,
+      "estado": "no_verificado",
+      "motivos": [
+        "robots.txt impide o no permite confirmar el acceso"
+      ]
+    },
+    {
+      "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-building-effective-agents-gpt-python",
+      "id_hallazgo": "HAL-e027143d7b4d",
+      "fecha": "2026-12-24",
+      "publicado": false,
+      "estado": "revision",
+      "datos": {
+        "titulo": "Building Effective Agents with GPT-5 in Python",
+        "descripcion": "Learn to build GPT-5 agents in Python using direct API calls, tool integration, workflow orchestration, and asynchronous execution. Develop practical patterns for single-agent and multi-agent systems without relying on agent frameworks.",
+        "proveedor": "CodeSignal - edX",
+        "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-building-effective-agents-gpt-python",
+        "idioma": "",
+        "duracion": "P3W",
+        "nivel": "Intermediate",
+        "tema": ""
+      },
+      "motivos": [
+        "Faltan titulo, descripcion, idioma o categoria inequívoca",
+        "No se encontro evidencia de acceso o inscripcion actual",
+        "La pagina menciona una prueba o vista previa",
+        "Condicion del certificado no confirmada o contradictoria"
+      ],
+      "fuente": "edX"
+    },
+    {
+      "url": "https://www.futurelearn.com/courses/cloudswyft-msft-azure-cloud-fundamentals-ai",
+      "id_hallazgo": "HAL-738ece464557",
+      "fecha": "2026-12-24",
+      "publicado": false,
+      "estado": "no_verificado",
+      "motivos": [
+        "robots.txt impide o no permite confirmar el acceso"
+      ]
+    },
+    {
+      "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-building-effective-agents-with-claude-in-ruby",
+      "id_hallazgo": "HAL-0b14e149a3ca",
+      "fecha": "2026-12-24",
+      "publicado": false,
+      "estado": "revision",
+      "datos": {
+        "titulo": "Building Effective Agents with Claude in Ruby",
+        "descripcion": "Build effective Claude agents from scratch using pure Ruby and direct Anthropic API calls. Master LLM workflows, tool integration, autonomous agent patterns, multi-agent orchestration, and parallelization, all without any frameworks.",
+        "proveedor": "CodeSignal - edX",
+        "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-building-effective-agents-with-claude-in-ruby",
+        "idioma": "",
+        "duracion": "P2W",
+        "nivel": "Intermediate",
+        "tema": "Inteligencia Artificial"
+      },
+      "motivos": [
+        "Faltan titulo, descripcion, idioma o categoria inequívoca",
+        "No se encontro evidencia de acceso o inscripcion actual",
+        "La pagina menciona una prueba o vista previa",
+        "Condicion del certificado no confirmada o contradictoria"
+      ],
+      "fuente": "edX"
+    },
+    {
+      "url": "https://www.futurelearn.com/courses/cloudswyft-msft-natural-language-processing-advanced",
+      "id_hallazgo": "HAL-aa836d77cfa5",
+      "fecha": "2026-12-24",
+      "publicado": false,
+      "estado": "no_verificado",
+      "motivos": [
+        "robots.txt impide o no permite confirmar el acceso"
+      ]
+    },
+    {
+      "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-building-effective-agents-with-gemini-in-python",
+      "id_hallazgo": "HAL-92a548bff1e2",
+      "fecha": "2026-12-24",
+      "publicado": false,
+      "estado": "revision",
+      "datos": {
+        "titulo": "Building Effective Agents with Gemini in Python",
+        "descripcion": "Become an Agentic AI Engineer by mastering Gemini. Learn workflow orchestration, tool integration, and multi-agent patterns. Scale your systems with asynchronous Python to build high-performance, autonomous agents capable of solving complex, multi-step tasks.",
+        "proveedor": "CodeSignal - edX",
+        "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-building-effective-agents-with-gemini-in-python",
+        "idioma": "",
+        "duracion": "P2W",
+        "nivel": "Intermediate",
+        "tema": ""
+      },
+      "motivos": [
+        "Faltan titulo, descripcion, idioma o categoria inequívoca",
+        "No se encontro evidencia de acceso o inscripcion actual",
+        "La pagina menciona una prueba o vista previa",
+        "Condicion del certificado no confirmada o contradictoria"
+      ],
+      "fuente": "edX"
+    },
+    {
+      "url": "https://www.futurelearn.com/courses/cloudswyft-msft-principles-of-machine-learning-pythoned-advancedai",
+      "id_hallazgo": "HAL-96d4e4ae4bf7",
+      "fecha": "2026-12-24",
+      "publicado": false,
+      "estado": "no_verificado",
+      "motivos": [
+        "robots.txt impide o no permite confirmar el acceso"
+      ]
+    },
+    {
+      "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-building-effective-agents-with-gpt-5-in-ruby",
+      "id_hallazgo": "HAL-70af5af940e0",
+      "fecha": "2026-12-24",
+      "publicado": false,
+      "estado": "revision",
+      "datos": {
+        "titulo": "Building Effective Agents with GPT-5 in Ruby",
+        "descripcion": "Build effective GPT-5 agents from scratch using pure Ruby and direct OpenAI API calls. Master LLM workflows, tool integration, autonomous agent patterns, multi-agent orchestration, and parallelization, all without any frameworks.",
+        "proveedor": "CodeSignal - edX",
+        "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-building-effective-agents-with-gpt-5-in-ruby",
+        "idioma": "",
+        "duracion": "P2W",
+        "nivel": "Intermediate",
+        "tema": "Inteligencia Artificial"
+      },
+      "motivos": [
+        "Faltan titulo, descripcion, idioma o categoria inequívoca",
+        "No se encontro evidencia de acceso o inscripcion actual",
+        "La pagina menciona una prueba o vista previa",
+        "Condicion del certificado no confirmada o contradictoria"
+      ],
+      "fuente": "edX"
+    },
+    {
+      "url": "https://www.futurelearn.com/courses/cloudswyft-msft-principles-of-machine-learning-pythoned-ai",
+      "id_hallazgo": "HAL-c7dfbd070b23",
+      "fecha": "2026-12-24",
+      "publicado": false,
+      "estado": "no_verificado",
+      "motivos": [
+        "robots.txt impide o no permite confirmar el acceso"
+      ]
+    },
+    {
+      "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-building-effective-agents-with-gpt-5-in-typescript",
+      "id_hallazgo": "HAL-58746125fa30",
+      "fecha": "2026-12-24",
+      "publicado": false,
+      "estado": "revision",
+      "datos": {
+        "titulo": "Building Effective Agents with GPT-5 in TypeScript",
+        "descripcion": "Build effective GPT-5 agents from scratch using pure TypeScript and direct OpenAI API calls. Master LLM workflows, tool integration, autonomous agent patterns, multi-agent orchestration, and async parallelization, all without any frameworks.",
+        "proveedor": "CodeSignal - edX",
+        "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-building-effective-agents-with-gpt-5-in-typescript",
+        "idioma": "",
+        "duracion": "P2W",
+        "nivel": "Intermediate",
+        "tema": "Inteligencia Artificial"
+      },
+      "motivos": [
+        "Faltan titulo, descripcion, idioma o categoria inequívoca",
+        "No se encontro evidencia de acceso o inscripcion actual",
+        "La pagina menciona una prueba o vista previa",
+        "Condicion del certificado no confirmada o contradictoria"
+      ],
+      "fuente": "edX"
+    },
+    {
+      "url": "https://www.futurelearn.com/courses/cloudswyft-msft-principles-of-machine-learning-pythoned-deep-learning",
+      "id_hallazgo": "HAL-0e4cc3d62f94",
+      "fecha": "2026-12-24",
+      "publicado": false,
+      "estado": "no_verificado",
+      "motivos": [
+        "robots.txt impide o no permite confirmar el acceso"
+      ]
+    },
+    {
+      "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-building-your-own-deep-research-using-python-and-streamlit",
+      "id_hallazgo": "HAL-157d304a021d",
+      "fecha": "2026-12-24",
+      "publicado": false,
+      "estado": "revision",
+      "datos": {
+        "titulo": "Building a Deep Researcher using Python and Streamlit",
+        "descripcion": "Build a DeepResearcher, an AI-powered research tool that generates search queries, gathers web content via DuckDuckGo, filters useful pages, extracts key info, and synthesizes a final report using OpenAI—all through a clean, modular Python architecture and a frontend created by Streamlit.",
+        "proveedor": "CodeSignal - edX",
+        "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-building-your-own-deep-research-using-python-and-streamlit",
+        "idioma": "",
+        "duracion": "P3W",
+        "nivel": "Intermediate",
+        "tema": ""
+      },
+      "motivos": [
+        "Faltan titulo, descripcion, idioma o categoria inequívoca",
+        "No se encontro evidencia de acceso o inscripcion actual",
+        "La pagina menciona una prueba o vista previa",
+        "Condicion del certificado no confirmada o contradictoria"
+      ],
+      "fuente": "edX"
+    },
+    {
+      "url": "https://www.futurelearn.com/courses/cloudswyft-msft-principles-of-machine-learning-pythoned-ethics",
+      "id_hallazgo": "HAL-e4b75d4e8880",
+      "fecha": "2026-12-24",
+      "publicado": false,
+      "estado": "no_verificado",
+      "motivos": [
+        "robots.txt impide o no permite confirmar el acceso"
+      ]
+    },
+    {
+      "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-chatbot-with-openai-and-go-fiber",
+      "id_hallazgo": "HAL-240ff83082c3",
+      "fecha": "2026-12-24",
+      "publicado": false,
+      "estado": "revision",
+      "datos": {
+        "titulo": "ChatBot with OpenAI and Go Fiber",
+        "descripcion": "Master the art of building AI-powered chatbots with Go, Fiber, and OpenAI. Learn to create intelligent conversations, design responsive interfaces, and develop a complete web application that combines Go, Fiber, and the OpenAI API for a seamless user experience.",
+        "proveedor": "CodeSignal - edX",
+        "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-chatbot-with-openai-and-go-fiber",
+        "idioma": "",
+        "duracion": "P2W",
+        "nivel": "Intermediate",
+        "tema": ""
+      },
+      "motivos": [
+        "Faltan titulo, descripcion, idioma o categoria inequívoca",
+        "No se encontro evidencia de acceso o inscripcion actual",
+        "La pagina menciona una prueba o vista previa",
+        "Condicion del certificado no confirmada o contradictoria"
+      ],
+      "fuente": "edX"
+    },
+    {
+      "url": "https://www.futurelearn.com/courses/cloudswyft-msft-principles-of-machine-learning-pythoned-ethics-sc",
+      "id_hallazgo": "HAL-4202c8c18c62",
+      "fecha": "2026-12-24",
+      "publicado": false,
+      "estado": "no_verificado",
+      "motivos": [
+        "robots.txt impide o no permite confirmar el acceso"
+      ]
+    },
+    {
+      "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-claude-agent-sdk-mastery-journey-in-typescript",
+      "id_hallazgo": "HAL-27fd652a38d7",
+      "fecha": "2026-12-24",
+      "publicado": false,
+      "estado": "revision",
+      "datos": {
+        "titulo": "Claude Agent SDK Mastery Journey in TypeScript",
+        "descripcion": "Master the Claude Agent SDK in TypeScript as you grow from traditional dev to Agentic AI Engineer: start with orchestration, guardrails, and built‑in tools, then build stateful MCP workflows with custom tools and sub‑agents, and finish with hooks, CLAUDE.md context, and Agent Skills.",
+        "proveedor": "CodeSignal - edX",
+        "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-claude-agent-sdk-mastery-journey-in-typescript",
+        "idioma": "",
+        "duracion": "P3W",
+        "nivel": "Advanced",
+        "tema": ""
+      },
+      "motivos": [
+        "Faltan titulo, descripcion, idioma o categoria inequívoca",
+        "No se encontro evidencia de acceso o inscripcion actual",
+        "La pagina menciona una prueba o vista previa",
+        "Condicion del certificado no confirmada o contradictoria"
+      ],
+      "fuente": "edX"
+    },
+    {
+      "url": "https://www.futurelearn.com/courses/cognitive-psychology-employee-and-customer-behaviour",
+      "id_hallazgo": "HAL-7d2587af0682",
+      "fecha": "2026-12-24",
+      "publicado": false,
+      "estado": "no_verificado",
+      "motivos": [
+        "robots.txt impide o no permite confirmar el acceso"
+      ]
+    },
+    {
+      "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-comprehensive-introduction-to-pytorch",
+      "id_hallazgo": "HAL-21a4bd04eb9d",
+      "fecha": "2026-12-24",
+      "publicado": false,
+      "estado": "revision",
+      "datos": {
+        "titulo": "Comprehensive Introduction to PyTorch",
+        "descripcion": "Build practical PyTorch skills for deep learning, from tensor operations to neural network training and optimization. Apply these concepts through hands-on modeling with real datasets, including multi-class classification on the Wine dataset.",
+        "proveedor": "CodeSignal - edX",
+        "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-comprehensive-introduction-to-pytorch",
+        "idioma": "",
+        "duracion": "P4W",
+        "nivel": "Intermediate",
+        "tema": "Inteligencia Artificial"
+      },
+      "motivos": [
+        "Faltan titulo, descripcion, idioma o categoria inequívoca",
+        "No se encontro evidencia de acceso o inscripcion actual",
+        "La pagina menciona una prueba o vista previa",
+        "Condicion del certificado no confirmada o contradictoria"
+      ],
+      "fuente": "edX"
+    },
+    {
+      "url": "https://www.futurelearn.com/courses/cognitive-psychology-employee-and-customer-behaviour-sc",
+      "id_hallazgo": "HAL-6cf1c2b0ef0a",
+      "fecha": "2026-12-24",
+      "publicado": false,
+      "estado": "no_verificado",
+      "motivos": [
+        "robots.txt impide o no permite confirmar el acceso"
+      ]
+    },
+    {
+      "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-comprehensive-introduction-to-tensorflow",
+      "id_hallazgo": "HAL-6cf7e9bb28d2",
+      "fecha": "2026-12-24",
+      "publicado": false,
+      "estado": "revision",
+      "datos": {
+        "titulo": "Comprehensive Introduction to Tensorflow",
+        "descripcion": "Learn TensorFlow and practice your ML skills with our comprehensive learning path. Ideal for beginner and intermediate ML Engineers, it covers the essentials and advanced techniques for building and optimizing Deep Learning models.",
+        "proveedor": "CodeSignal - edX",
+        "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-comprehensive-introduction-to-tensorflow",
+        "idioma": "",
+        "duracion": "P4W",
+        "nivel": "Intermediate",
+        "tema": "Inteligencia Artificial"
+      },
+      "motivos": [
+        "Faltan titulo, descripcion, idioma o categoria inequívoca",
+        "No se encontro evidencia de acceso o inscripcion actual",
+        "La pagina menciona una prueba o vista previa",
+        "Condicion del certificado no confirmada o contradictoria"
+      ],
+      "fuente": "edX"
+    },
+    {
+      "url": "https://www.futurelearn.com/courses/collaboration-for-sustainable-innovation-and-social-entrepreneurship-sc",
+      "id_hallazgo": "HAL-73587f375b58",
+      "fecha": "2026-12-24",
+      "publicado": false,
+      "estado": "no_verificado",
+      "motivos": [
+        "robots.txt impide o no permite confirmar el acceso"
+      ]
+    },
+    {
+      "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-create-a-multi-agent-travel-planner-with-crewai",
+      "id_hallazgo": "HAL-60811aa8f80e",
+      "fecha": "2026-12-24",
+      "publicado": false,
+      "estado": "revision",
+      "datos": {
+        "titulo": "Create a Multi-Agent Travel Planner App with CrewAI and Flask",
+        "descripcion": "Build an intermediate travel planner web app that uses CrewAI agents to research destinations, coordinate tasks, and generate personalized itineraries. Connect the agent workflow to a Flask interface for user requests and results.",
+        "proveedor": "CodeSignal - edX",
+        "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-create-a-multi-agent-travel-planner-with-crewai",
+        "idioma": "",
+        "duracion": "P2W",
+        "nivel": "Intermediate",
+        "tema": ""
+      },
+      "motivos": [
+        "Faltan titulo, descripcion, idioma o categoria inequívoca",
+        "No se encontro evidencia de acceso o inscripcion actual",
+        "La pagina menciona una prueba o vista previa",
+        "Condicion del certificado no confirmada o contradictoria"
+      ],
+      "fuente": "edX"
+    },
+    {
+      "url": "https://www.futurelearn.com/courses/communicating-climate-change-raising-engagement-for-climate-action",
+      "id_hallazgo": "HAL-be846aa4573f",
+      "fecha": "2026-12-24",
+      "publicado": false,
+      "estado": "no_verificado",
+      "motivos": [
+        "robots.txt impide o no permite confirmar el acceso"
+      ]
+    },
+    {
+      "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-data-processing-for-llms",
+      "id_hallazgo": "HAL-2a618ecf468a",
+      "fecha": "2026-12-24",
+      "publicado": false,
+      "estado": "revision",
+      "datos": {
+        "titulo": "Data Processing for LLMs",
+        "descripcion": "Learn practical techniques for preparing text data for large language model workflows. Build skills in cleaning, tokenization, vectorization, chunking, storage, and scalable dataset optimization.",
+        "proveedor": "CodeSignal - edX",
+        "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-data-processing-for-llms",
+        "idioma": "",
+        "duracion": "P1W",
+        "nivel": "Introductory",
+        "tema": ""
+      },
+      "motivos": [
+        "Faltan titulo, descripcion, idioma o categoria inequívoca",
+        "No se encontro evidencia de acceso o inscripcion actual",
+        "La pagina menciona una prueba o vista previa",
+        "Condicion del certificado no confirmada o contradictoria"
+      ],
+      "fuente": "edX"
+    },
+    {
+      "url": "https://www.futurelearn.com/courses/components-of-sustainable-urban-mobility",
+      "id_hallazgo": "HAL-67bb48d3895c",
+      "fecha": "2026-12-24",
+      "publicado": false,
+      "estado": "no_verificado",
+      "motivos": [
+        "robots.txt impide o no permite confirmar el acceso"
+      ]
+    },
+    {
+      "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-deploying-ml-models-in-production",
+      "id_hallazgo": "HAL-a84af15bb95e",
+      "fecha": "2026-12-24",
+      "publicado": false,
+      "estado": "revision",
+      "datos": {
+        "titulo": "Deploying ML Models in Production",
+        "descripcion": "Learn to deploy ML models in production! In this path, you'll learn how to build reusable pipeline functions, create FastAPI web services, and automate retraining with Apache Airflow. Get ready to transform your ML code from individual scripts to scalable, production-ready systems.",
+        "proveedor": "CodeSignal - edX",
+        "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-deploying-ml-models-in-production",
+        "idioma": "",
+        "duracion": "P2W",
+        "nivel": "Intermediate",
+        "tema": ""
+      },
+      "motivos": [
+        "Faltan titulo, descripcion, idioma o categoria inequívoca",
+        "No se encontro evidencia de acceso o inscripcion actual",
+        "La pagina menciona una prueba o vista previa",
+        "Condicion del certificado no confirmada o contradictoria"
+      ],
+      "fuente": "edX"
+    },
+    {
+      "url": "https://www.futurelearn.com/courses/components-sustainable-urban-mobility-sp",
+      "id_hallazgo": "HAL-b9b08dd033c5",
+      "fecha": "2026-12-24",
+      "publicado": false,
+      "estado": "no_verificado",
+      "motivos": [
+        "robots.txt impide o no permite confirmar el acceso"
+      ]
+    },
+    {
+      "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-evaluating-prompts-outputs-and-models",
+      "id_hallazgo": "HAL-63b0b05deb74",
+      "fecha": "2026-12-24",
+      "publicado": false,
+      "estado": "revision",
+      "datos": {
+        "titulo": "Evaluating Prompts, Outputs, and Models",
+        "descripcion": "Learn how to evaluate LLM prompts and outputs with evidence, run fair A/B tests to detect regressions, score structured and semantic responses, and select the right model by balancing quality, consistency, cost, and latency to make defensible shipping decisions.",
+        "proveedor": "CodeSignal - edX",
+        "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-evaluating-prompts-outputs-and-models",
+        "idioma": "",
+        "duracion": "P1W",
+        "nivel": "Introductory",
+        "tema": "Inteligencia Artificial"
+      },
+      "motivos": [
+        "Faltan titulo, descripcion, idioma o categoria inequívoca",
+        "No se encontro evidencia de acceso o inscripcion actual",
+        "Condicion del certificado no confirmada o contradictoria"
+      ],
+      "fuente": "edX"
+    },
+    {
+      "url": "https://www.futurelearn.com/courses/content-marketing",
+      "id_hallazgo": "HAL-7ca2e9cabdf6",
+      "fecha": "2026-12-24",
+      "publicado": false,
+      "estado": "no_verificado",
+      "motivos": [
+        "robots.txt impide o no permite confirmar el acceso"
+      ]
     }
   ],
   "retirados": [],
