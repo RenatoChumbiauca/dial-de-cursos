@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "fecha": "2026-12-24",
+  "fecha": "2026-12-27",
   "modo": "publicacion",
   "resumen": {
     "revision": 68,
@@ -15,7 +15,7 @@
     {
       "url": "https://academy.hubspot.com/es/courses/digital-marketing",
       "id_hallazgo": "MKT-HUB-001",
-      "fecha": "2026-12-24",
+      "fecha": "2026-12-27",
       "publicado": true,
       "estado": "revision",
       "datos": {
@@ -40,7 +40,7 @@
     {
       "url": "https://academy.hubspot.com/es/courses/social-media",
       "id_hallazgo": "MKT-HUB-002",
-      "fecha": "2026-12-24",
+      "fecha": "2026-12-27",
       "publicado": true,
       "estado": "revision",
       "datos": {
@@ -65,7 +65,7 @@
     {
       "url": "https://academy.hubspot.com/es/courses/content-marketing",
       "id_hallazgo": "MKT-HUB-003",
-      "fecha": "2026-12-24",
+      "fecha": "2026-12-27",
       "publicado": true,
       "estado": "revision",
       "datos": {
@@ -90,7 +90,7 @@
     {
       "url": "https://academy.hubspot.com/es/courses/email-marketing",
       "id_hallazgo": "MKT-HUB-004",
-      "fecha": "2026-12-24",
+      "fecha": "2026-12-27",
       "publicado": true,
       "estado": "revision",
       "datos": {
@@ -115,7 +115,7 @@
     {
       "url": "https://academy.hubspot.com/es/courses/inbound-marketing",
       "id_hallazgo": "MKT-HUB-005",
-      "fecha": "2026-12-24",
+      "fecha": "2026-12-27",
       "publicado": true,
       "estado": "revision",
       "datos": {
@@ -140,7 +140,7 @@
     {
       "url": "https://knowledge.iadb.org/es/curso/infraestructura-sostenible-una-vision-integral-para-el-desarrollo",
       "id_hallazgo": "SOS-010",
-      "fecha": "2026-12-24",
+      "fecha": "2026-12-27",
       "publicado": true,
       "estado": "aprobado",
       "datos": {
@@ -165,7 +165,7 @@
     {
       "url": "https://www.edx.org/learn/health-safety/inter-american-development-bank-saneamiento-optimo",
       "id_hallazgo": "SOS-008",
-      "fecha": "2026-12-24",
+      "fecha": "2026-12-27",
       "publicado": true,
       "estado": "revision",
       "datos": {
@@ -188,7 +188,7 @@
     {
       "url": "https://www.edx.org/learn/agriculture/sdg-academy-sustainable-food-systems-a-mediterranean-perspective",
       "id_hallazgo": "HAL-68820c248a9d",
-      "fecha": "2026-12-24",
+      "fecha": "2026-12-27",
       "publicado": true,
       "estado": "revision",
       "datos": {
@@ -212,7 +212,7 @@
     {
       "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-artificial-intelligence-ethics",
       "id_hallazgo": "HAL-10a2898c647b",
-      "fecha": "2026-12-24",
+      "fecha": "2026-12-27",
       "publicado": true,
       "estado": "revision",
       "datos": {
@@ -236,7 +236,7 @@
     {
       "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-building-a-12-factor-agents-app-in-python",
       "id_hallazgo": "HAL-55ac6f65caa3",
-      "fecha": "2026-12-24",
+      "fecha": "2026-12-27",
       "publicado": true,
       "estado": "revision",
       "datos": {
@@ -260,7 +260,7 @@
     {
       "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-building-a-chatbot-with-fastapi-and-openai",
       "id_hallazgo": "HAL-b542901b027f",
-      "fecha": "2026-12-24",
+      "fecha": "2026-12-27",
       "publicado": true,
       "estado": "revision",
       "datos": {
@@ -284,7 +284,7 @@
     {
       "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-building-ai-agents-with-custom-tools",
       "id_hallazgo": "HAL-4bea2736c137",
-      "fecha": "2026-12-24",
+      "fecha": "2026-12-27",
       "publicado": true,
       "estado": "revision",
       "datos": {
@@ -308,7 +308,7 @@
     {
       "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-building-effective-agents-claude-python",
       "id_hallazgo": "HAL-d3127c085b6a",
-      "fecha": "2026-12-24",
+      "fecha": "2026-12-27",
       "publicado": true,
       "estado": "revision",
       "datos": {
@@ -332,7 +332,7 @@
     {
       "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-building-effective-agents-with-claude-in-typescript",
       "id_hallazgo": "HAL-95c7fa0c2a75",
-      "fecha": "2026-12-24",
+      "fecha": "2026-12-27",
       "publicado": true,
       "estado": "revision",
       "datos": {
@@ -356,7 +356,7 @@
     {
       "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-claude-agent-sdk-mastery-journey-in-python",
       "id_hallazgo": "HAL-fef3054658c8",
-      "fecha": "2026-12-24",
+      "fecha": "2026-12-27",
       "publicado": true,
       "estado": "revision",
       "datos": {
@@ -380,7 +380,7 @@
     {
       "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-effective-prompt-engineering-with-chat-ai",
       "id_hallazgo": "HAL-be45b0ef7a59",
-      "fecha": "2026-12-24",
+      "fecha": "2026-12-27",
       "publicado": true,
       "estado": "revision",
       "datos": {
@@ -404,7 +404,7 @@
     {
       "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-generative-ai-for-everyone",
       "id_hallazgo": "HAL-89b9c79cd600",
-      "fecha": "2026-12-24",
+      "fecha": "2026-12-27",
       "publicado": true,
       "estado": "revision",
       "datos": {
@@ -428,7 +428,7 @@
     {
       "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-introduction-to-natural-language-processing",
       "id_hallazgo": "HAL-7263eacbdadb",
-      "fecha": "2026-12-24",
+      "fecha": "2026-12-27",
       "publicado": true,
       "estado": "revision",
       "datos": {
@@ -452,7 +452,7 @@
     {
       "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-learning-claude-code-basics",
       "id_hallazgo": "HAL-ae12c9e5b991",
-      "fecha": "2026-12-24",
+      "fecha": "2026-12-27",
       "publicado": true,
       "estado": "revision",
       "datos": {
@@ -476,7 +476,7 @@
     {
       "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-mcp-servers-made-easy-with-python-and-openai-agents",
       "id_hallazgo": "HAL-75e2a6198e1c",
-      "fecha": "2026-12-24",
+      "fecha": "2026-12-27",
       "publicado": true,
       "estado": "revision",
       "datos": {
@@ -500,7 +500,7 @@
     {
       "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-prompt-engineering-for-everyone",
       "id_hallazgo": "HAL-8b07e2f9931a",
-      "fecha": "2026-12-24",
+      "fecha": "2026-12-27",
       "publicado": true,
       "estado": "revision",
       "datos": {
@@ -524,7 +524,7 @@
     {
       "url": "https://www.edx.org/learn/artificial-intelligence/google-cloud-smart-analytics-machine-learning-and-ai-on-google-cloud",
       "id_hallazgo": "HAL-341943a5aa71",
-      "fecha": "2026-12-24",
+      "fecha": "2026-12-27",
       "publicado": true,
       "estado": "revision",
       "datos": {
@@ -547,7 +547,7 @@
     {
       "url": "https://www.edx.org/learn/artificial-intelligence/harvard-university-cs50-s-introduction-to-artificial-intelligence-with-python",
       "id_hallazgo": "HAL-72a6686b3c3a",
-      "fecha": "2026-12-24",
+      "fecha": "2026-12-27",
       "publicado": true,
       "estado": "revision",
       "datos": {
@@ -571,7 +571,7 @@
     {
       "url": "https://www.edx.org/learn/artificial-intelligence/hp-ai-at-work-tools-workflows-real-world-application",
       "id_hallazgo": "HAL-8b7b0c46d210",
-      "fecha": "2026-12-24",
+      "fecha": "2026-12-27",
       "publicado": true,
       "estado": "revision",
       "datos": {
@@ -595,7 +595,7 @@
     {
       "url": "https://www.edx.org/learn/artificial-intelligence/hp-ai-in-society-ethics-leadership-and-the-road-ahead",
       "id_hallazgo": "HAL-6afbbdba92b7",
-      "fecha": "2026-12-24",
+      "fecha": "2026-12-27",
       "publicado": true,
       "estado": "revision",
       "datos": {
@@ -650,7 +650,7 @@
     {
       "url": "https://www.coursera.org/learn/10kw-digital-marketing",
       "id_hallazgo": "HAL-a024cb10d1c1",
-      "fecha": "2026-12-24",
+      "fecha": "2026-12-27",
       "publicado": false,
       "estado": "revision",
       "datos": {
@@ -706,7 +706,7 @@
     {
       "url": "https://www.coursera.org/learn/17-critical-questions-to-improve-your-marketing-strategy",
       "id_hallazgo": "HAL-2cbc0d759b59",
-      "fecha": "2026-12-24",
+      "fecha": "2026-12-27",
       "publicado": false,
       "estado": "revision",
       "datos": {
@@ -764,7 +764,7 @@
     {
       "url": "https://www.coursera.org/learn/7-day-personal-branding-challenge-get-paid-to-be-you",
       "id_hallazgo": "HAL-abe42f8545c5",
-      "fecha": "2026-12-24",
+      "fecha": "2026-12-27",
       "publicado": false,
       "estado": "revision",
       "datos": {
@@ -822,7 +822,7 @@
     {
       "url": "https://www.coursera.org/learn/a-beginners-guide-to-unlocking-content-marketing",
       "id_hallazgo": "HAL-8eb079f54953",
-      "fecha": "2026-12-24",
+      "fecha": "2026-12-27",
       "publicado": false,
       "estado": "revision",
       "datos": {
@@ -912,11 +912,11 @@
       "publicado": false
     },
     {
-      "id_hallazgo": "HAL-ec5a487bd506",
       "url": "https://www.coursera.org/learn/adobe-digital-marketing",
-      "fecha": "2026-12-23",
+      "id_hallazgo": "HAL-ec5a487bd506",
+      "fecha": "2026-12-27",
+      "publicado": false,
       "estado": "revision",
-      "fuente": "Coursera",
       "datos": {
         "titulo": "Digital Marketing See how employees at top companies are mastering in-demand skills",
         "descripcion": "Offered by Adobe. This course is your gateway to mastering digital marketing. You’ll learn how to define your audience, build digital ... Enroll for free.",
@@ -933,7 +933,7 @@
         "No hay evidencia expresa de acceso gratuito al curso",
         "Condicion del certificado no confirmada o contradictoria"
       ],
-      "publicado": false
+      "fuente": "Coursera"
     },
     {
       "id_hallazgo": "HAL-662cbceb61e1",
@@ -946,11 +946,11 @@
       "publicado": false
     },
     {
-      "id_hallazgo": "HAL-d6b3eb8caa5c",
       "url": "https://www.coursera.org/learn/adobe-intro-digital-experience-and-content-management",
-      "fecha": "2026-12-23",
+      "id_hallazgo": "HAL-d6b3eb8caa5c",
+      "fecha": "2026-12-27",
+      "publicado": false,
       "estado": "revision",
-      "fuente": "Coursera",
       "datos": {
         "titulo": "Intro to Digital Experience and Content Management See how employees at top companies are mastering in-demand skills",
         "descripcion": "Offered by Adobe. By the end of this course, you’ll understand what a content management system (CMS) is, how it works, and why it’s ... Enroll for free.",
@@ -969,7 +969,7 @@
         "La pagina menciona una prueba o vista previa",
         "No hay evidencia expresa de acceso gratuito al curso"
       ],
-      "publicado": false
+      "fuente": "Coursera"
     },
     {
       "id_hallazgo": "HAL-c316de6eb9b9",
@@ -1015,7 +1015,7 @@
     {
       "url": "https://www.coursera.org/learn/-vertex-ai--flutter--ai-zhtw",
       "id_hallazgo": "HAL-2b5d2c27afc3",
-      "fecha": "2026-12-24",
+      "fecha": "2026-12-27",
       "publicado": false,
       "estado": "revision",
       "datos": {
@@ -1071,7 +1071,7 @@
     {
       "url": "https://www.coursera.org/learn/8-most-controversial-terms-in-ai-explained",
       "id_hallazgo": "HAL-10084c6c4717",
-      "fecha": "2026-12-24",
+      "fecha": "2026-12-27",
       "publicado": false,
       "estado": "revision",
       "datos": {
@@ -1386,7 +1386,7 @@
     {
       "url": "https://www.coursera.org/learn/3d-design-in-unreal-engine-create-a-realistic-environment",
       "id_hallazgo": "HAL-3febcb606358",
-      "fecha": "2026-12-24",
+      "fecha": "2026-12-27",
       "publicado": false,
       "estado": "revision",
       "datos": {
@@ -1551,11 +1551,11 @@
       "publicado": false
     },
     {
-      "id_hallazgo": "HAL-394f60b2aeb4",
       "url": "https://www.coursera.org/learn/act-on-climate",
-      "fecha": "2026-12-23",
+      "id_hallazgo": "HAL-394f60b2aeb4",
+      "fecha": "2026-12-27",
+      "publicado": false,
       "estado": "revision",
-      "fuente": "Coursera",
       "datos": {
         "titulo": "Act on Climate: Steps to Individual, Community, and Political Action",
         "descripcion": "Are you concerned about climate change? Would you like to learn how to address and respond to this challenge? If so, this course is for you. Act on Climate: Steps to Individual, Community, and Political Action is intended to help learners understand, address and respond to climate change as individuals and in partnership with their communities and political leaders. The course focuses on how to translate learning into action on climate change in the areas of food, energy, transportation and t",
@@ -1570,7 +1570,7 @@
         "No hay evidencia expresa de acceso gratuito al curso",
         "Condicion del certificado no confirmada o contradictoria"
       ],
-      "publicado": false
+      "fuente": "Coursera"
     },
     {
       "id_hallazgo": "HAL-5dce1c2a6735",
@@ -1669,7 +1669,7 @@
     {
       "url": "https://app.santanderopenacademy.com/es/course/google-practical-ai-for-marketing",
       "id_hallazgo": "DIR-f384ac7f763f0762",
-      "fecha": "2026-12-24",
+      "fecha": "2026-12-27",
       "publicado": false,
       "estado": "revision",
       "datos": {
@@ -1695,7 +1695,7 @@
     {
       "url": "https://academy.hubspot.com/es/courses/ai-for-marketers",
       "id_hallazgo": "DIR-f20888c514b28ae1",
-      "fecha": "2026-12-24",
+      "fecha": "2026-12-27",
       "publicado": false,
       "estado": "revision",
       "datos": {
@@ -1720,7 +1720,7 @@
     {
       "url": "https://learn.microsoft.com/es-es/training/paths/ai-concepts",
       "id_hallazgo": "DIR-a9428ed7b5d1bf93",
-      "fecha": "2026-12-24",
+      "fecha": "2026-12-27",
       "publicado": true,
       "estado": "aprobado",
       "datos": {
@@ -1744,7 +1744,7 @@
     {
       "url": "https://www.learningfornature.org/en/courses/connectivity-101-ecological-connectivity-for-people-and-planet",
       "id_hallazgo": "DIR-d5a23b433298cbaf",
-      "fecha": "2026-12-24",
+      "fecha": "2026-12-27",
       "publicado": true,
       "estado": "aprobado",
       "datos": {
@@ -1768,7 +1768,7 @@
     {
       "url": "https://app.santanderopenacademy.com/es/course/ai-automation-bots-online-course",
       "id_hallazgo": "DIR-1fa20a77c581d7c6",
-      "fecha": "2026-12-24",
+      "fecha": "2026-12-27",
       "publicado": false,
       "estado": "revision",
       "datos": {
@@ -1794,7 +1794,7 @@
     {
       "url": "https://learn.microsoft.com/es-es/training/paths/ai-fluency",
       "id_hallazgo": "DIR-a734da847b639819",
-      "fecha": "2026-12-24",
+      "fecha": "2026-12-27",
       "publicado": true,
       "estado": "aprobado",
       "datos": {
@@ -1818,7 +1818,7 @@
     {
       "url": "https://www.learningfornature.org/es/courses/the-accelerants-framework-a-systems-approach-to-nbsap-implementation",
       "id_hallazgo": "DIR-e2a418137759df06",
-      "fecha": "2026-12-24",
+      "fecha": "2026-12-27",
       "publicado": false,
       "estado": "revision",
       "datos": {
@@ -1843,7 +1843,7 @@
     {
       "url": "https://app.santanderopenacademy.com/es/course/chatgpt-fundamentals-online-course",
       "id_hallazgo": "DIR-112f3e14dea83fed",
-      "fecha": "2026-12-24",
+      "fecha": "2026-12-27",
       "publicado": false,
       "estado": "revision",
       "datos": {
@@ -1869,7 +1869,7 @@
     {
       "url": "https://learn.microsoft.com/es-es/training/paths/microsoft-ai",
       "id_hallazgo": "DIR-c469946b066a98d7",
-      "fecha": "2026-12-24",
+      "fecha": "2026-12-27",
       "publicado": true,
       "estado": "aprobado",
       "datos": {
@@ -1893,7 +1893,7 @@
     {
       "url": "https://www.learningfornature.org/es/courses/assisted-natural-regeneration-practitioner-training-course-2027",
       "id_hallazgo": "DIR-77ee37012827b42b",
-      "fecha": "2026-12-24",
+      "fecha": "2026-12-27",
       "publicado": false,
       "estado": "revision",
       "datos": {
@@ -1917,7 +1917,7 @@
     {
       "url": "https://app.santanderopenacademy.com/es/course/conversion-turn-leads-customers-hubspot-crm",
       "id_hallazgo": "DIR-0ce3d5f60f4650e2",
-      "fecha": "2026-12-24",
+      "fecha": "2026-12-27",
       "publicado": false,
       "estado": "revision",
       "datos": {
@@ -1943,7 +1943,7 @@
     {
       "url": "https://learn.microsoft.com/es-es/training/paths/intro-generative-ai-for-trainers",
       "id_hallazgo": "DIR-9bb9699731bdf915",
-      "fecha": "2026-12-24",
+      "fecha": "2026-12-27",
       "publicado": true,
       "estado": "aprobado",
       "datos": {
@@ -1967,7 +1967,7 @@
     {
       "url": "https://www.learningfornature.org/es/courses/biodiversity-finance-designing-and-implementing-finance-plans-for-nature-self-paced",
       "id_hallazgo": "DIR-c6a335e62a93d0a4",
-      "fecha": "2026-12-24",
+      "fecha": "2026-12-27",
       "publicado": false,
       "estado": "revision",
       "datos": {
@@ -1993,7 +1993,7 @@
     {
       "url": "https://www.learningfornature.org/es/courses/ecosystem-restoration-part-1",
       "id_hallazgo": "DIR-b6d8de39d28f9a3e",
-      "fecha": "2026-12-24",
+      "fecha": "2026-12-27",
       "publicado": false,
       "estado": "revision",
       "datos": {
@@ -2019,7 +2019,7 @@
     {
       "url": "https://www.learningfornature.org/es/courses/gender-and-biodiversity-decision-making",
       "id_hallazgo": "DIR-bed03c73b532d394",
-      "fecha": "2026-12-24",
+      "fecha": "2026-12-27",
       "publicado": false,
       "estado": "revision",
       "datos": {
@@ -2045,7 +2045,7 @@
     {
       "url": "https://www.learningfornature.org/es/courses/integrated-spatial-planning-2",
       "id_hallazgo": "DIR-5c2b1b23e5c28e65",
-      "fecha": "2026-12-24",
+      "fecha": "2026-12-27",
       "publicado": false,
       "estado": "revision",
       "datos": {
@@ -2070,7 +2070,7 @@
     {
       "url": "https://www.learningfornature.org/es/courses/environmental-social-and-governance-esg-standards-and-practices-for-islamic-financial-institutions",
       "id_hallazgo": "DIR-ddb08f9a54e880ff",
-      "fecha": "2026-12-24",
+      "fecha": "2026-12-27",
       "publicado": false,
       "estado": "revision",
       "datos": {
@@ -2247,7 +2247,7 @@
     {
       "url": "https://www.coursera.org/learn/achieve-goals-with-ai-track--adjust",
       "id_hallazgo": "HAL-1179cddc4d4f",
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-27",
       "publicado": false,
       "estado": "revision",
       "datos": {
@@ -2306,7 +2306,7 @@
     {
       "url": "https://www.coursera.org/learn/add-ai-insights",
       "id_hallazgo": "HAL-f2c204a9a4f8",
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-27",
       "publicado": false,
       "estado": "revision",
       "datos": {
@@ -2365,7 +2365,7 @@
     {
       "url": "https://www.coursera.org/learn/adobe-acrobat-ai-tools-document-security-accessibility",
       "id_hallazgo": "HAL-b0b28d4a9aa6",
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-27",
       "publicado": false,
       "estado": "revision",
       "datos": {
@@ -2422,7 +2422,7 @@
     {
       "url": "https://www.coursera.org/learn/adobe-intro-dx-ecommerce",
       "id_hallazgo": "HAL-bdc8dba20ebf",
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-27",
       "publicado": false,
       "estado": "revision",
       "datos": {
@@ -2479,7 +2479,7 @@
     {
       "url": "https://www.coursera.org/learn/advanced-agentic-ai-production-architecture",
       "id_hallazgo": "HAL-aba236bfc1f4",
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-27",
       "publicado": false,
       "estado": "revision",
       "datos": {
@@ -2537,7 +2537,7 @@
     {
       "url": "https://www.coursera.org/learn/advanced-ai-and-machine-learning-techniques-and-capstone",
       "id_hallazgo": "HAL-643c9d54f344",
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-27",
       "publicado": false,
       "estado": "revision",
       "datos": {
@@ -3821,6 +3821,549 @@
       "url": "https://www.futurelearn.com/courses/content-marketing",
       "id_hallazgo": "HAL-7ca2e9cabdf6",
       "fecha": "2026-12-24",
+      "publicado": false,
+      "estado": "no_verificado",
+      "motivos": [
+        "robots.txt impide o no permite confirmar el acceso"
+      ]
+    },
+    {
+      "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-exploring-the-transformer-architecture-1",
+      "id_hallazgo": "HAL-8ca23d2fb8c8",
+      "fecha": "2026-12-27",
+      "publicado": false,
+      "estado": "revision",
+      "datos": {
+        "titulo": "Exploring the Transformer Architecture",
+        "descripcion": "Dive deep into the Transformer Architecture! Trace the evolution from RNNs to Transformers by building attention and full Transformer models from scratch, then leverage Hugging Face to fine-tune and deploy state-of-the-art NLP—gaining both core understanding and real-world skills.",
+        "proveedor": "CodeSignal - edX",
+        "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-exploring-the-transformer-architecture-1",
+        "idioma": "",
+        "duracion": "P5W",
+        "nivel": "Advanced",
+        "tema": ""
+      },
+      "motivos": [
+        "Faltan titulo, descripcion, idioma o categoria inequívoca",
+        "No se encontro evidencia de acceso o inscripcion actual",
+        "La pagina menciona una prueba o vista previa",
+        "Condicion del certificado no confirmada o contradictoria"
+      ],
+      "fuente": "edX"
+    },
+    {
+      "url": "https://www.futurelearn.com/courses/corporate-sustainability",
+      "id_hallazgo": "HAL-1667da001bea",
+      "fecha": "2026-12-27",
+      "publicado": false,
+      "estado": "no_verificado",
+      "motivos": [
+        "robots.txt impide o no permite confirmar el acceso"
+      ]
+    },
+    {
+      "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-foundations-of-retrieval-augmented-generation-rag-systems",
+      "id_hallazgo": "HAL-0863cb0f2388",
+      "fecha": "2026-12-27",
+      "publicado": false,
+      "estado": "revision",
+      "datos": {
+        "titulo": "Foundations of Retrieval Augmented Generation (RAG) Systems",
+        "descripcion": "Learn the foundations of Retrieval-Augmented Generation (RAG) systems, including text representations, vector databases, semantic retrieval, and pipeline design. Build an understanding of how retrieval can improve generated responses and reduce hallucinations.",
+        "proveedor": "CodeSignal - edX",
+        "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-foundations-of-retrieval-augmented-generation-rag-systems",
+        "idioma": "",
+        "duracion": "P1W",
+        "nivel": "Introductory",
+        "tema": ""
+      },
+      "motivos": [
+        "Faltan titulo, descripcion, idioma o categoria inequívoca",
+        "No se encontro evidencia de acceso o inscripcion actual",
+        "La pagina menciona una prueba o vista previa",
+        "Condicion del certificado no confirmada o contradictoria"
+      ],
+      "fuente": "edX"
+    },
+    {
+      "url": "https://www.futurelearn.com/courses/create-a-social-media-marketing-campaign-sc",
+      "id_hallazgo": "HAL-df139f828375",
+      "fecha": "2026-12-27",
+      "publicado": false,
+      "estado": "no_verificado",
+      "motivos": [
+        "robots.txt impide o no permite confirmar el acceso"
+      ]
+    },
+    {
+      "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-foundations-of-retrieval-augmented-generation-rag-systems-with-rust",
+      "id_hallazgo": "HAL-485ce86513de",
+      "fecha": "2026-12-27",
+      "publicado": false,
+      "estado": "revision",
+      "datos": {
+        "titulo": "Foundations of Retrieval Augmented Generation Systems with Rust",
+        "descripcion": "Learn core Retrieval-Augmented Generation (RAG) principles using Rust. This path covers RAG basics, building and querying vector databases, integrating text embeddings, and constructing a complete, context-aware RAG pipeline in the Rust ecosystem.",
+        "proveedor": "CodeSignal - edX",
+        "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-foundations-of-retrieval-augmented-generation-rag-systems-with-rust",
+        "idioma": "",
+        "duracion": "P2W",
+        "nivel": "Intermediate",
+        "tema": ""
+      },
+      "motivos": [
+        "Faltan titulo, descripcion, idioma o categoria inequívoca",
+        "No se encontro evidencia de acceso o inscripcion actual",
+        "La pagina menciona una prueba o vista previa",
+        "Condicion del certificado no confirmada o contradictoria"
+      ],
+      "fuente": "edX"
+    },
+    {
+      "url": "https://www.futurelearn.com/courses/creating-and-measuring-success-in-ecommerce",
+      "id_hallazgo": "HAL-8216ac7bbd7c",
+      "fecha": "2026-12-27",
+      "publicado": false,
+      "estado": "no_verificado",
+      "motivos": [
+        "robots.txt impide o no permite confirmar el acceso"
+      ]
+    },
+    {
+      "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-foundations-of-retrieval-augmented-generation-systems-with-js",
+      "id_hallazgo": "HAL-3ec7b062fb10",
+      "fecha": "2026-12-27",
+      "publicado": false,
+      "estado": "revision",
+      "datos": {
+        "titulo": "Retrieval Augmented Generation Basics with JS",
+        "descripcion": "Learn the fundamentals of Retrieval-Augmented Generation (RAG) in JavaScript, from semantic text representation to vector database retrieval. Build practical skills for creating RAG pipelines that retrieve relevant context and generate grounded responses.",
+        "proveedor": "CodeSignal - edX",
+        "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-foundations-of-retrieval-augmented-generation-systems-with-js",
+        "idioma": "",
+        "duracion": "P3W",
+        "nivel": "Intermediate",
+        "tema": ""
+      },
+      "motivos": [
+        "Faltan titulo, descripcion, idioma o categoria inequívoca",
+        "No se encontro evidencia de acceso o inscripcion actual",
+        "La pagina menciona una prueba o vista previa",
+        "Condicion del certificado no confirmada o contradictoria"
+      ],
+      "fuente": "edX"
+    },
+    {
+      "url": "https://www.futurelearn.com/courses/credible-content-creation-for-communications-professionals",
+      "id_hallazgo": "HAL-ca13e0546e45",
+      "fecha": "2026-12-27",
+      "publicado": false,
+      "estado": "no_verificado",
+      "motivos": [
+        "robots.txt impide o no permite confirmar el acceso"
+      ]
+    },
+    {
+      "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-implementing-ai-algorithms-from-scratch",
+      "id_hallazgo": "HAL-4167ce43adad",
+      "fecha": "2026-12-27",
+      "publicado": false,
+      "estado": "revision",
+      "datos": {
+        "titulo": "Implementing AI Algorithms from Scratch",
+        "descripcion": "Build core artificial intelligence and machine learning algorithms from scratch to understand how they work beneath high-level libraries. This advanced path covers neural networks, clustering, ensembles, optimization, classification, and regression.",
+        "proveedor": "CodeSignal - edX",
+        "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-implementing-ai-algorithms-from-scratch",
+        "idioma": "",
+        "duracion": "P7W",
+        "nivel": "Advanced",
+        "tema": "Inteligencia Artificial"
+      },
+      "motivos": [
+        "Faltan titulo, descripcion, idioma o categoria inequívoca",
+        "No se encontro evidencia de acceso o inscripcion actual",
+        "La pagina menciona una prueba o vista previa",
+        "Condicion del certificado no confirmada o contradictoria"
+      ],
+      "fuente": "edX"
+    },
+    {
+      "url": "https://www.futurelearn.com/courses/culture-in-international-marketing-et",
+      "id_hallazgo": "HAL-09e545d1d846",
+      "fecha": "2026-12-27",
+      "publicado": false,
+      "estado": "no_verificado",
+      "motivos": [
+        "robots.txt impide o no permite confirmar el acceso"
+      ]
+    },
+    {
+      "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-implementing-ai-algorithms-from-scratch-in-cpp-part-1",
+      "id_hallazgo": "HAL-58ae0ca5d1c8",
+      "fecha": "2026-12-27",
+      "publicado": false,
+      "estado": "revision",
+      "datos": {
+        "titulo": "Implementing AI Algorithms from Scratch in C++ (Part 1)",
+        "descripcion": "Master machine learning by implementing regression, classification, and optimization algorithms from scratch in C++. Build models like linear regression, k-NN, and decision trees, and learn key evaluation metrics—no high-level libraries required.",
+        "proveedor": "CodeSignal - edX",
+        "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-implementing-ai-algorithms-from-scratch-in-cpp-part-1",
+        "idioma": "",
+        "duracion": "P4W",
+        "nivel": "Advanced",
+        "tema": "Inteligencia Artificial"
+      },
+      "motivos": [
+        "Faltan titulo, descripcion, idioma o categoria inequívoca",
+        "No se encontro evidencia de acceso o inscripcion actual",
+        "La pagina menciona una prueba o vista previa",
+        "Condicion del certificado no confirmada o contradictoria"
+      ],
+      "fuente": "edX"
+    },
+    {
+      "url": "https://www.futurelearn.com/courses/culture-in-international-marketing-sc",
+      "id_hallazgo": "HAL-a09fb7bebc9a",
+      "fecha": "2026-12-27",
+      "publicado": false,
+      "estado": "no_verificado",
+      "motivos": [
+        "robots.txt impide o no permite confirmar el acceso"
+      ]
+    },
+    {
+      "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-implementing-ai-algorithms-from-scratch-in-cpp-part-2",
+      "id_hallazgo": "HAL-bd11385cbe77",
+      "fecha": "2026-12-27",
+      "publicado": false,
+      "estado": "revision",
+      "datos": {
+        "titulo": "Implementing AI Algorithms from Scratch in C++ (Part 2)",
+        "descripcion": "Master core AI algorithms by implementing them from scratch in C++ using mlpack. Build hands-on expertise in ensemble methods, unsupervised learning, clustering, and neural networks—without relying on high-level libraries.",
+        "proveedor": "CodeSignal - edX",
+        "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-implementing-ai-algorithms-from-scratch-in-cpp-part-2",
+        "idioma": "",
+        "duracion": "P2W",
+        "nivel": "Advanced",
+        "tema": "Inteligencia Artificial"
+      },
+      "motivos": [
+        "Faltan titulo, descripcion, idioma o categoria inequívoca",
+        "No se encontro evidencia de acceso o inscripcion actual",
+        "La pagina menciona una prueba o vista previa",
+        "Condicion del certificado no confirmada o contradictoria"
+      ],
+      "fuente": "edX"
+    },
+    {
+      "url": "https://www.futurelearn.com/courses/customer-care-strategies-for-a-new-business",
+      "id_hallazgo": "HAL-2d6d99843b78",
+      "fecha": "2026-12-27",
+      "publicado": false,
+      "estado": "no_verificado",
+      "motivos": [
+        "robots.txt impide o no permite confirmar el acceso"
+      ]
+    },
+    {
+      "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-improving-machine-learning-and-deep-learning-models",
+      "id_hallazgo": "HAL-af18b645c325",
+      "fecha": "2026-12-27",
+      "publicado": false,
+      "estado": "revision",
+      "datos": {
+        "titulo": "Improving Machine Learning and Deep Learning Models",
+        "descripcion": "Learn how to improve the performance of machine learning and deep learning models through a structured, hands-on path. This series covers model evaluation, regularization, hyperparameter tuning, and neural network optimization using tools like scikit-learn, XGBoost, and PyTorch.",
+        "proveedor": "CodeSignal - edX",
+        "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-improving-machine-learning-and-deep-learning-models",
+        "idioma": "",
+        "duracion": "P1W",
+        "nivel": "Introductory",
+        "tema": "Inteligencia Artificial"
+      },
+      "motivos": [
+        "Faltan titulo, descripcion, idioma o categoria inequívoca",
+        "No se encontro evidencia de acceso o inscripcion actual",
+        "La pagina menciona una prueba o vista previa",
+        "Condicion del certificado no confirmada o contradictoria"
+      ],
+      "fuente": "edX"
+    },
+    {
+      "url": "https://www.futurelearn.com/courses/customer-engagement-for-sales-sc",
+      "id_hallazgo": "HAL-e72383aae851",
+      "fecha": "2026-12-27",
+      "publicado": false,
+      "estado": "no_verificado",
+      "motivos": [
+        "robots.txt impide o no permite confirmar el acceso"
+      ]
+    },
+    {
+      "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-intro-to-machine-learning-in-trading-with-tsla",
+      "id_hallazgo": "HAL-79b19f4290c1",
+      "fecha": "2026-12-27",
+      "publicado": false,
+      "estado": "revision",
+      "datos": {
+        "titulo": "Intro to Machine Learning in Trading with $TSLA",
+        "descripcion": "Dive into the exciting world of Machine Learning in Trading with a focus on Tesla ($TSLA) stock. This learning path is designed to take you from beginner to pro, teaching you how to analyze financial data, build predictive models, and make smart trading decisions.",
+        "proveedor": "CodeSignal - edX",
+        "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-intro-to-machine-learning-in-trading-with-tsla",
+        "idioma": "",
+        "duracion": "P2W",
+        "nivel": "Introductory",
+        "tema": "Inteligencia Artificial"
+      },
+      "motivos": [
+        "Faltan titulo, descripcion, idioma o categoria inequívoca",
+        "No se encontro evidencia de acceso o inscripcion actual",
+        "La pagina menciona una prueba o vista previa",
+        "Condicion del certificado no confirmada o contradictoria"
+      ],
+      "fuente": "edX"
+    },
+    {
+      "url": "https://www.futurelearn.com/courses/customer-insight",
+      "id_hallazgo": "HAL-2433ccb989da",
+      "fecha": "2026-12-27",
+      "publicado": false,
+      "estado": "no_verificado",
+      "motivos": [
+        "robots.txt impide o no permite confirmar el acceso"
+      ]
+    },
+    {
+      "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-introduction-to-gradient-boosting-machines",
+      "id_hallazgo": "HAL-a924b2a5105a",
+      "fecha": "2026-12-27",
+      "publicado": false,
+      "estado": "revision",
+      "datos": {
+        "titulo": "Mastering Gradient Boosting with XGBoost & LightGBM",
+        "descripcion": "Explore the world of gradient boosting from the ground up! Build, tune, and interpret powerful models using scikit-learn, XGBoost, LightGBM, and CatBoost—gaining hands-on skills to solve real-world classification problems with confidence.",
+        "proveedor": "CodeSignal - edX",
+        "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-introduction-to-gradient-boosting-machines",
+        "idioma": "",
+        "duracion": "P1W",
+        "nivel": "Introductory",
+        "tema": ""
+      },
+      "motivos": [
+        "Faltan titulo, descripcion, idioma o categoria inequívoca",
+        "No se encontro evidencia de acceso o inscripcion actual",
+        "Condicion del certificado no confirmada o contradictoria"
+      ],
+      "fuente": "edX"
+    },
+    {
+      "url": "https://www.futurelearn.com/courses/data-science-artificial-intelligence",
+      "id_hallazgo": "HAL-5a7e01217cb1",
+      "fecha": "2026-12-27",
+      "publicado": false,
+      "estado": "no_verificado",
+      "motivos": [
+        "robots.txt impide o no permite confirmar el acceso"
+      ]
+    },
+    {
+      "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-introduction-to-jax",
+      "id_hallazgo": "HAL-6d10b237a296",
+      "fecha": "2026-12-27",
+      "publicado": false,
+      "estado": "revision",
+      "datos": {
+        "titulo": "Introduction to JAX for Deep Learning",
+        "descripcion": "Master JAX from the ground up! This path takes you from NumPy-like basics and automatic differentiation, through advanced batching and PyTrees, to building and training deep neural networks with Flax and Optax—culminating in a real-world image classification project.",
+        "proveedor": "CodeSignal - edX",
+        "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-introduction-to-jax",
+        "idioma": "",
+        "duracion": "P4W",
+        "nivel": "Intermediate",
+        "tema": "Inteligencia Artificial"
+      },
+      "motivos": [
+        "Faltan titulo, descripcion, idioma o categoria inequívoca",
+        "No se encontro evidencia de acceso o inscripcion actual",
+        "La pagina menciona una prueba o vista previa",
+        "Condicion del certificado no confirmada o contradictoria"
+      ],
+      "fuente": "edX"
+    },
+    {
+      "url": "https://www.futurelearn.com/courses/data-science-for-climate-change",
+      "id_hallazgo": "HAL-41803db2a5b4",
+      "fecha": "2026-12-27",
+      "publicado": false,
+      "estado": "no_verificado",
+      "motivos": [
+        "robots.txt impide o no permite confirmar el acceso"
+      ]
+    },
+    {
+      "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-introduction-to-machine-learning-with-scikit-learn",
+      "id_hallazgo": "HAL-2407b3d61a73",
+      "fecha": "2026-12-27",
+      "publicado": false,
+      "estado": "revision",
+      "datos": {
+        "titulo": "Introduction to Machine Learning with SciKit Learn",
+        "descripcion": "Build a practical foundation in machine learning with scikit-learn, from data preprocessing to model training and evaluation. Explore regression, classification, ensembles, cross-validation, and hyperparameter tuning.",
+        "proveedor": "CodeSignal - edX",
+        "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-introduction-to-machine-learning-with-scikit-learn",
+        "idioma": "",
+        "duracion": "P6W",
+        "nivel": "Intermediate",
+        "tema": "Inteligencia Artificial"
+      },
+      "motivos": [
+        "Faltan titulo, descripcion, idioma o categoria inequívoca",
+        "No se encontro evidencia de acceso o inscripcion actual",
+        "La pagina menciona una prueba o vista previa",
+        "Condicion del certificado no confirmada o contradictoria"
+      ],
+      "fuente": "edX"
+    },
+    {
+      "url": "https://www.futurelearn.com/courses/deep-learning-explained",
+      "id_hallazgo": "HAL-a9a783cc4390",
+      "fecha": "2026-12-27",
+      "publicado": false,
+      "estado": "no_verificado",
+      "motivos": [
+        "robots.txt impide o no permite confirmar el acceso"
+      ]
+    },
+    {
+      "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-introduction-to-rag-with-java",
+      "id_hallazgo": "HAL-b7e43230513a",
+      "fecha": "2026-12-27",
+      "publicado": false,
+      "estado": "revision",
+      "datos": {
+        "titulo": "Foundations of Retrieval Augmented Generation Systems with Java",
+        "descripcion": "This Java-based path teaches RAG fundamentals, showing how to combine retrieval and LLMs for accurate, context-rich generation. Learn RAG basics, use vector databases, apply embeddings for semantic search, and build a complete end-to-end RAG pipeline in Java.",
+        "proveedor": "CodeSignal - edX",
+        "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-introduction-to-rag-with-java",
+        "idioma": "",
+        "duracion": "P2W",
+        "nivel": "Intermediate",
+        "tema": ""
+      },
+      "motivos": [
+        "Faltan titulo, descripcion, idioma o categoria inequívoca",
+        "No se encontro evidencia de acceso o inscripcion actual",
+        "La pagina menciona una prueba o vista previa",
+        "Condicion del certificado no confirmada o contradictoria"
+      ],
+      "fuente": "edX"
+    },
+    {
+      "url": "https://www.futurelearn.com/courses/deep-learning-for-bioscientists",
+      "id_hallazgo": "HAL-2e30eef98094",
+      "fecha": "2026-12-27",
+      "publicado": false,
+      "estado": "no_verificado",
+      "motivos": [
+        "robots.txt impide o no permite confirmar el acceso"
+      ]
+    },
+    {
+      "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-introduction-to-recurrent-neural-networks-for-time-series-forecasting",
+      "id_hallazgo": "HAL-86917d2050d2",
+      "fecha": "2026-12-27",
+      "publicado": false,
+      "estado": "revision",
+      "datos": {
+        "titulo": "Introduction to RNN for Time Series Forecast with TensorFlow",
+        "descripcion": "Learn to preprocess, model, and forecast time series data using RNNs, LSTMs, and GRUs in TensorFlow. Build, evaluate, and optimize models for univariate and multivariate forecasting and classification tasks.",
+        "proveedor": "CodeSignal - edX",
+        "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-introduction-to-recurrent-neural-networks-for-time-series-forecasting",
+        "idioma": "",
+        "duracion": "P1W",
+        "nivel": "Introductory",
+        "tema": ""
+      },
+      "motivos": [
+        "Faltan titulo, descripcion, idioma o categoria inequívoca",
+        "No se encontro evidencia de acceso o inscripcion actual",
+        "La pagina menciona una prueba o vista previa",
+        "Condicion del certificado no confirmada o contradictoria"
+      ],
+      "fuente": "edX"
+    },
+    {
+      "url": "https://www.futurelearn.com/courses/deep-learning-fundamentals",
+      "id_hallazgo": "HAL-234e421a0d3f",
+      "fecha": "2026-12-27",
+      "publicado": false,
+      "estado": "no_verificado",
+      "motivos": [
+        "robots.txt impide o no permite confirmar el acceso"
+      ]
+    },
+    {
+      "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-journey-into-machine-learning-with-sklearn-and-tensorflow",
+      "id_hallazgo": "HAL-548d2641b6f0",
+      "fecha": "2026-12-27",
+      "publicado": false,
+      "estado": "revision",
+      "datos": {
+        "titulo": "Journey into Machine Learning with Sklearn and Tensorflow",
+        "descripcion": "Build practical machine learning skills with scikit-learn and TensorFlow, from data preparation and feature engineering to neural networks and model optimization.",
+        "proveedor": "CodeSignal - edX",
+        "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-journey-into-machine-learning-with-sklearn-and-tensorflow",
+        "idioma": "",
+        "duracion": "P5W",
+        "nivel": "Intermediate",
+        "tema": "Inteligencia Artificial"
+      },
+      "motivos": [
+        "Faltan titulo, descripcion, idioma o categoria inequívoca",
+        "No se encontro evidencia de acceso o inscripcion actual",
+        "La pagina menciona una prueba o vista previa",
+        "Condicion del certificado no confirmada o contradictoria"
+      ],
+      "fuente": "edX"
+    },
+    {
+      "url": "https://www.futurelearn.com/courses/designing-human-centred-ai-products-and-services",
+      "id_hallazgo": "HAL-e98a8fe16d3b",
+      "fecha": "2026-12-27",
+      "publicado": false,
+      "estado": "no_verificado",
+      "motivos": [
+        "robots.txt impide o no permite confirmar el acceso"
+      ]
+    },
+    {
+      "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-llm-code-review-assistant",
+      "id_hallazgo": "HAL-bb40dedc557e",
+      "fecha": "2026-12-27",
+      "publicado": false,
+      "estado": "revision",
+      "datos": {
+        "titulo": "Building a Code Review Assistant with OpenAI",
+        "descripcion": "Master building an AI-powered code review assistant. Learn to ingest codebases, extract git history, analyze changes with LLMs, and deliver reviews via a robust web API. Gain hands-on skills in full-stack and AI integration.",
+        "proveedor": "CodeSignal - edX",
+        "url": "https://www.edx.org/learn/artificial-intelligence/codesignal-llm-code-review-assistant",
+        "idioma": "",
+        "duracion": "P2W",
+        "nivel": "Intermediate",
+        "tema": ""
+      },
+      "motivos": [
+        "Faltan titulo, descripcion, idioma o categoria inequívoca",
+        "No se encontro evidencia de acceso o inscripcion actual",
+        "La pagina menciona una prueba o vista previa",
+        "Condicion del certificado no confirmada o contradictoria"
+      ],
+      "fuente": "edX"
+    },
+    {
+      "url": "https://www.futurelearn.com/courses/developing-ideas-and-content-for-your-digital-strategy",
+      "id_hallazgo": "HAL-51d439278893",
+      "fecha": "2026-12-27",
       "publicado": false,
       "estado": "no_verificado",
       "motivos": [
