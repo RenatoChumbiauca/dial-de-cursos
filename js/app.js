@@ -75,10 +75,41 @@ function medirBusqueda() {
 
 let ultimaCantidad = 0;
 
+// Permite llegar con un tema o una búsqueda ya aplicados:
+// ?tema=marketing | ia | sostenibilidad   ·   ?buscar=texto
+function leerDireccion() {
+  const parametros = new URLSearchParams(window.location.search);
+
+  const temas = {
+    marketing: "Marketing digital",
+    ia: "IA",
+    sostenibilidad: "Sostenibilidad"
+  };
+
+  const tema = temas[normalizar(parametros.get("tema"))];
+  const texto = (parametros.get("buscar") || "").trim().slice(0, 120);
+
+  if (texto) {
+    ELEMENTOS.busqueda.value = texto;
+  } else if (tema) {
+    categoriaActiva = tema;
+  } else {
+    return false;
+  }
+
+  mostrarCatalogoCompleto = true;
+  return true;
+}
+
 async function iniciar() {
   conectarEventos();
+  const llegadaDirecta = leerDireccion();
   actualizarCategorias();
   await cargarCatalogo();
+
+  if (llegadaDirecta) {
+    irAlCatalogo();
+  }
 }
 
 function conectarEventos() {
