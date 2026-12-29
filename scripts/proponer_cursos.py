@@ -164,7 +164,10 @@ def bid(conocidas):
             titulo=titulo, url=final, tema=tema,
             proveedor="Banco Interamericano de Desarrollo (BID)",
             nivel=NIVELES[nivel[1]] if nivel else None,
-            duracion=f"{horas[1]} horas" if horas else None,
+            duracion=(
+                None if not horas
+                else "1 hora" if horas[1] == "1" else f"{horas[1]} horas"
+            ),
             gratuidad=(
                 "Gratis con credencial digital" if credencial
                 else "Gratis sin certificado"
@@ -201,12 +204,20 @@ def fao(conocidas):
             r"este curso|publico beneficiario|aprenderas", cuerpo
         ):
             continue
+        # La metadescripcion de FAO pierde las tildes; se usa el texto visible.
+        visible = next((
+            x for x in ficha.partes
+            if len(x) > 60 and x != titulo and not x.startswith("Curso:")
+        ), "")
         yield curso(
             titulo=titulo, url=url, tema="Sostenibilidad",
             proveedor="Academia de la FAO",
-            gratuidad="Gratis sin certificado",
-            descripcion=resumir(ficha.meta.get("description")),
-            por_confirmar=["duración", "si entrega insignia o certificado"],
+            gratuidad="Gratis",
+            descripcion=resumir(visible),
+            por_confirmar=[
+                "acceso gratuito", "duración",
+                "si entrega insignia o certificado",
+            ],
         )
 
 
