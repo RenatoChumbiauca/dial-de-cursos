@@ -1012,6 +1012,33 @@
       "verificado_en_pagina": true,
       "es_prueba": false,
       "id_hallazgo": "PRO-1D13FC175D56"
+    },
+    {
+      "id": "MKT-C8E29B8F8DC9",
+      "subcategoria": "SEO y contenidos",
+      "idioma": "Español",
+      "nivel": "Inicial",
+      "duracion": "6 horas",
+      "certificado_incluido": true,
+      "vence_el": "2027-03-31",
+      "titulo": "SEO y content marketing",
+      "url": "https://app.santanderopenacademy.com/es/course/seo-and-content-marketing",
+      "proveedor": "ISDI - Santander Open Academy",
+      "tema": "Marketing digital",
+      "gratuidad": "Gratis con certificado",
+      "descripcion": "Fundamentos de posicionamiento en buscadores, territorios de contenido y medición para atraer tráfico de calidad.",
+      "perfil_sugerido": "Profesional",
+      "fecha_incorporacion": "2026-12-29",
+      "ultima_verificacion": "2026-12-29",
+      "origen": "Búsqueda automática y aprobación editorial",
+      "senales": 1,
+      "fuentes_de_senal": [
+        "Lista manual"
+      ],
+      "puntaje_calidad": "medio",
+      "verificado_en_pagina": true,
+      "es_prueba": false,
+      "id_hallazgo": "PRO-C8E29B8F8DC9"
     }
   ]
 }

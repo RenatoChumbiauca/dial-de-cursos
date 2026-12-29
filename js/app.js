@@ -316,7 +316,23 @@ function esNuevo(fecha) {
   return valor >= limite && valor <= ahora;
 }
 
-function seleccionarDestacados(cursos) {
+// Los destacados priorizan cursos en español y de nivel inicial.
+// A igual puntaje se mantiene el orden recibido: el más reciente primero.
+function puntajeDestacado(curso) {
+  const enEspanol = normalizar(curso.idioma).startsWith("espanol");
+
+  const nivelAccesible = [
+    "inicial", "principiante", "todos los niveles"
+  ].includes(normalizar(curso.nivel));
+
+  return (enEspanol ? 2 : 0) + (nivelAccesible ? 1 : 0);
+}
+
+function seleccionarDestacados(lista) {
+  const cursos = [...lista].sort(
+    (a, b) => puntajeDestacado(b) - puntajeDestacado(a)
+  );
+
   const seleccion = [];
 
   const temas = [
