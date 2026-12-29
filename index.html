@@ -1,6 +1,15 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+  <!-- GOOGLE ANALYTICS 4 (misma propiedad que marketingensintonia.com) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JR92NS8T8N"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag("js", new Date());
+    gtag("config", "G-JR92NS8T8N");
+  </script>
+
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#0D1B2E">
@@ -12,9 +21,9 @@
 
   <!-- FAVICON -->
 
-  <link rel="icon" href="/favicon.ico" sizes="any">
-  <link rel="icon" type="image/png" sizes="48x48" href="/img/favicon-48.png">
-  <link rel="icon" type="image/png" sizes="192x192" href="/img/favicon-192.png">
+  <link rel="icon" href="/favicon.ico?v=2" sizes="any">
+  <link rel="icon" type="image/png" sizes="48x48" href="/img/favicon-48.png?v=2">
+  <link rel="icon" type="image/png" sizes="192x192" href="/img/favicon-192.png?v=2">
   <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
 
   <!-- VISTA PREVIA AL COMPARTIR -->
@@ -40,8 +49,8 @@
 
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="css/estilos.css?v=2">
-  <script src="js/app.js?v=2" defer></script>
+  <link rel="stylesheet" href="css/estilos.css?v=3">
+  <script src="js/app.js?v=3" defer></script>
 </head>
 
 <body>
@@ -346,6 +355,40 @@
 
         </div>
 
+        <!-- FILTROS -->
+
+        <div class="filters" role="group" aria-label="Filtrar cursos">
+
+          <label class="filter-select">
+            <span>Idioma</span>
+            <select id="filter-language">
+              <option value="">Todos</option>
+              <option value="espanol">Español</option>
+              <option value="ingles">Inglés</option>
+            </select>
+          </label>
+
+          <label class="filter-select">
+            <span>Nivel</span>
+            <select id="filter-level">
+              <option value="">Todos</option>
+              <option value="inicial">Inicial</option>
+              <option value="intermedio">Intermedio</option>
+              <option value="avanzado">Avanzado</option>
+            </select>
+          </label>
+
+          <label class="filter-check">
+            <input type="checkbox" id="filter-certificate">
+            <span>Certificado sin costo</span>
+          </label>
+
+          <button id="clear-filters" class="text-button" type="button" hidden>
+            Quitar filtros
+          </button>
+
+        </div>
+
         <!-- AVISO DE DEMOSTRACIÓN -->
 
         <div id="demo-notice"
@@ -409,6 +452,34 @@
 
           </button>
 
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- NEWSLETTER Y SERVICIOS -->
+
+    <section class="follow">
+
+      <div class="container follow-inner">
+
+        <div class="follow-text">
+          <h2>El curso es el comienzo. Lo difícil es aplicarlo.</h2>
+          <p>
+            En la newsletter de Marketing en SintonIA analizo marketing,
+            inteligencia artificial y sostenibilidad con mirada crítica.
+          </p>
+        </div>
+
+        <div class="follow-actions">
+          <a class="follow-main"
+             href="https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7333666206127714305"
+             target="_blank" rel="noopener noreferrer"
+             data-evento="clic_newsletter">Suscribirme en LinkedIn</a>
+          <a class="follow-second"
+             href="https://marketingensintonia.com/#servicios"
+             data-evento="clic_servicios">Conocer mis servicios</a>
         </div>
 
       </div>

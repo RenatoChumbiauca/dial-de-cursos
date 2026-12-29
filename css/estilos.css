@@ -472,6 +472,140 @@ summary:focus-visible {
 }
 
 /* =====================================
+   FILTROS
+===================================== */
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+.filter-select,
+.filter-check {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 0 18px;
+  border: 1px solid var(--border);
+  border-radius: 30px;
+  background: var(--white);
+  color: var(--text);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.filter-select span {
+  color: var(--muted);
+  font-weight: 500;
+}
+
+.filter-select select {
+  min-height: 42px;
+  border: 0;
+  background: transparent;
+  color: var(--text);
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.filter-check {
+  cursor: pointer;
+}
+
+.filter-check input {
+  width: 17px;
+  height: 17px;
+  accent-color: #087D69;
+}
+
+.filter-select:focus-within,
+.filter-check:focus-within {
+  border-color: #087D69;
+}
+
+.filters .text-button {
+  min-height: 44px;
+  padding: 0 8px;
+}
+
+/* =====================================
+   NEWSLETTER Y SERVICIOS
+===================================== */
+
+.follow {
+  padding: 48px 0;
+  background: var(--navy);
+  color: var(--white);
+}
+
+.follow-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.follow-text {
+  max-width: 640px;
+}
+
+.follow h2 {
+  font-size: clamp(22px, 2.6vw, 30px);
+  font-weight: 800;
+  line-height: 1.25;
+  letter-spacing: -.6px;
+  margin-bottom: 12px;
+}
+
+.follow p {
+  color: #C3D0DA;
+  font-size: 15px;
+}
+
+.follow-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.follow-main,
+.follow-second {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 0 28px;
+  border-radius: 30px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.follow-main {
+  background: var(--teal);
+  color: var(--navy);
+}
+
+.follow-main:hover {
+  background: var(--white);
+}
+
+.follow-second {
+  color: var(--white);
+}
+
+.follow-second:hover {
+  color: var(--teal);
+}
+
+/* =====================================
    TARJETAS DE CURSOS
 ===================================== */
 
@@ -687,7 +821,7 @@ span.course-link {
 ===================================== */
 
 .free-info {
-  padding: 25px 0 55px;
+  padding: 45px 0 55px;
   background: var(--background);
 }
 
@@ -985,6 +1119,37 @@ span.course-link {
   .courses-grid {
     grid-template-columns: 1fr;
     gap: 16px;
+  }
+
+  .filters {
+    gap: 8px;
+  }
+
+  .filter-select,
+  .filter-check {
+    padding: 0 14px;
+  }
+
+  .filter-select select {
+    font-size: 16px;
+  }
+
+  .follow {
+    padding: 38px 0;
+  }
+
+  .follow-inner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 24px;
+  }
+
+  .follow-actions {
+    width: 100%;
+  }
+
+  .follow-main {
+    width: 100%;
   }
 
   .course-card {

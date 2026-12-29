@@ -1,7 +1,7 @@
 
 {
   "admitir_cupones": false,
-  "dias_nuevo": 14,
+  "dias_nuevo": 7,
   "idioma_prioritario": "Español",
   "calidad_minima": "medio",
   "verificar_cursos_semanalmente": true,
