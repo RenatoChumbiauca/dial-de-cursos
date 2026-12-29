@@ -63,7 +63,9 @@ EDX_EXCLUIR = (
     r"construction|aviation|arctic|antarctica|health|hospital|medtech|"
     r"\bbanks?\b|banking|chinese|childhood|carbon capture|agents|"
     r"model foundations|cientific|algoritmos|deuda|divida|"
-    r"precios al consumidor|sistemas alimentarios"
+    r"precios al consumidor|sistemas alimentarios|architectural|heating|"
+    r"movimiento humano|application development|built environment|"
+    r"climate-neutral|valoracion y venta"
 )
 EDX_INGLES_UTIL = (
     r"marketing|brand|consumer|business|leader|executive|strategy|strategies|"
@@ -237,6 +239,8 @@ def fao(conocidas):
             continue
         titulo = v.limpiar(ficha.meta.get("og:title"))
         cuerpo = v.texto(" ".join(ficha.partes))
+        if re.search(r"ex-act|inventario nacional", v.texto(titulo)):
+            continue
         # Se descartan las fichas que no estan escritas en espanol.
         if not titulo or not re.search(
             r"este curso|publico beneficiario|aprenderas", cuerpo
