@@ -44,7 +44,7 @@ FAO_CATEGORIAS = [51]  # Cambio climatico, adaptacion y mitigacion (es)
 
 def identificador(url):
     return "PRO-" + hashlib.sha256(
-        v.clave_url(v.normalizar(url)).encode()
+        "|".join(v.clave_url(v.normalizar(url))).encode()
     ).hexdigest()[:12].upper()
 
 
@@ -340,12 +340,17 @@ def ejecutar(limite, aviso, guardar):
         v.clave_url(v.normalizar(u)) for u in
         [c.get("url") for c in catalogo]
         + [x["curso"]["url"] for x in registro["propuestas"]]
+        + [x["url"] for x in registro.get("retirados", [])]
         if v.normalizar(u)
     }
     nuevas, avisos = reunir(conocidas)
     registro["propuestas"] += nuevas
     registro["ultima_actualizacion"] = v.hoy()
-    pendientes = [x for x in registro["propuestas"] if x["estado"] == "pendiente"]
+    pendientes = [
+        x for x in registro["propuestas"]
+        if x["estado"] == "pendiente"
+        and (x["curso"].get("vence_el") or "9999") >= v.hoy()
+    ]
     lote = elegir(pendientes, limite, catalogo)
     alertas = revisar_publicados(catalogo)
     texto = redactar(lote, alertas, avisos, len(pendientes))

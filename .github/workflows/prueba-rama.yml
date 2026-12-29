@@ -13,4 +13,4 @@ jobs:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7
         with: { python-version: '3.13' }
-      - run: python -u scripts/proponer_cursos.py --limite 200 --aviso aviso.md && cat data/propuestas.json
+      - run: python -u scripts/proponer_cursos.py --limite 200 --aviso aviso.md && echo ===JSON=== && cat data/propuestas.json

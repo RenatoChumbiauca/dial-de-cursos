@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "nota": "Cursos de plataformas que el sistema no puede leer (Santander, HubSpot, Google Skillshop). Se anotan aqui y entran al siguiente aviso para su aprobacion.",
+  "fecha_revision": "2026-12-29",
+  "cursos": [
+    {
+      "titulo": "IA práctica para marketing",
+      "url": "https://app.santanderopenacademy.com/es/course/google-practical-ai-for-marketing",
+      "proveedor": "Google - Santander Open Academy",
+      "tema": "Marketing digital",
+      "subcategoria": "IA aplicada al marketing",
+      "idioma": "Español",
+      "nivel": "Todos los niveles",
+      "duracion": "2 horas",
+      "gratuidad": "Gratis con certificado",
+      "certificado_incluido": true,
+      "vence_el": "2027-03-31",
+      "descripcion": "Uso de NotebookLM, Gemini y Google Analytics 4 para analizar audiencias, crear contenido y optimizar campañas. Incluye demostraciones y casos prácticos."
+    },
+    {
+      "titulo": "SEO y content marketing",
+      "url": "https://app.santanderopenacademy.com/es/course/seo-and-content-marketing",
+      "proveedor": "ISDI - Santander Open Academy",
+      "tema": "Marketing digital",
+      "subcategoria": "SEO y contenidos",
+      "idioma": "Español",
+      "nivel": "Inicial",
+      "duracion": "6 horas",
+      "gratuidad": "Gratis con certificado",
+      "certificado_incluido": true,
+      "vence_el": "2027-03-31",
+      "descripcion": "Fundamentos de posicionamiento en buscadores, territorios de contenido y medición para atraer tráfico de calidad."
+    },
+    {
+      "titulo": "Fundamentos de marketing automation",
+      "url": "https://app.santanderopenacademy.com/es/course/marketing-automation",
+      "proveedor": "ISDI - Santander Open Academy",
+      "tema": "Marketing digital",
+      "subcategoria": "Automatización",
+      "idioma": "Español",
+      "nivel": "Inicial",
+      "duracion": "7 horas",
+      "gratuidad": "Gratis con certificado",
+      "certificado_incluido": true,
+      "vence_el": "2027-03-31",
+      "descripcion": "Diseño, segmentación y seguimiento de campañas de email marketing, con una introducción a la automatización."
+    },
+    {
+      "titulo": "Publicidad en redes sociales",
+      "url": "https://app.santanderopenacademy.com/es/course/social-media-advertising",
+      "proveedor": "ISDI - Santander Open Academy",
+      "tema": "Marketing digital",
+      "subcategoria": "Redes sociales",
+      "idioma": "Español",
+      "nivel": "Todos los niveles",
+      "duracion": "5 horas",
+      "gratuidad": "Gratis con certificado",
+      "certificado_incluido": true,
+      "vence_el": "2027-03-31",
+      "descripcion": "Objetivos, segmentación y formatos de anuncio en Instagram, Facebook, TikTok y Twitch, con casos de campañas."
+    },
+    {
+      "titulo": "Introducción al comportamiento del consumidor",
+      "url": "https://app.santanderopenacademy.com/es/course/consumer-behavior-online-course",
+      "proveedor": "Miami University - Santander Open Academy",
+      "tema": "Marketing digital",
+      "subcategoria": "Comportamiento del consumidor",
+      "idioma": "Español",
+      "nivel": "Inicial",
+      "duracion": "8 horas",
+      "gratuidad": "Gratis con certificado",
+      "certificado_incluido": true,
+      "vence_el": "2027-06-30",
+      "descripcion": "Motivaciones, psicología y factores externos que influyen en el recorrido del consumidor hasta la compra."
+    },
+    {
+      "titulo": "Marketing digital",
+      "url": "https://app.santanderopenacademy.com/es/course/digital-marketing",
+      "proveedor": "The University of Chicago - Santander Open Academy",
+      "tema": "Marketing digital",
+      "subcategoria": "Storytelling digital",
+      "idioma": "Español",
+      "nivel": "Todos los niveles",
+      "duracion": "8 horas",
+      "gratuidad": "Gratis con certificado",
+      "certificado_incluido": true,
+      "vence_el": "2027-03-31",
+      "descripcion": "Narrativa aplicada a entornos digitales: estructura de mensajes, recursos audiovisuales, objetivos y métricas de campaña."
+    }
+  ]
+}
