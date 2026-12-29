@@ -1,0 +1,16 @@
+name: Prueba en rama (no publica)
+on:
+  push:
+    branches: [mejora/curaduria-con-aprobacion]
+    paths: ['scripts/proponer_cursos.py', 'data/candidatos_manuales.json', '.github/workflows/prueba-rama.yml']
+permissions:
+  contents: read
+jobs:
+  prueba:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with: { python-version: '3.13' }
+      - run: python -u scripts/proponer_cursos.py --limite 500 --max-ingles 500 --aviso aviso.md && echo ===JSON=== && cat data/propuestas.json

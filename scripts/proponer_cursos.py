@@ -8,7 +8,7 @@ import hashlib
 import json
 import re
 import sys
-from datetime import date
+from datetime import date, timedelta
 from html import unescape
 from urllib.parse import urlsplit
 from urllib.request import Request, urlopen
@@ -25,6 +25,7 @@ NIVELES = {
     "beginner": "Inicial", "principiante": "Inicial",
     "intermediate": "Intermedio", "intermedio": "Intermedio",
     "advanced": "Avanzado", "avanzado": "Avanzado",
+    "introductory": "Inicial",
 }
 
 # Microsoft: solo rutas para negocio y educacion, no para perfiles tecnicos.
@@ -39,6 +40,43 @@ BID_EXCLUIR = (
     r"financiados por el bid|proyectos bid|norma de desempeno|"
     r"marco de politica ambiental|hidrobid|hydrobid"
 )
+# edX: temas que se buscan en la direccion del curso.
+EDX_TEMAS = re.compile(
+    r"(?:^|-)(marketing|mercadotecnia|social-media|redes-sociales|branding|"
+    r"brands?|marca|seo|advertising|publicidad|consumidor|consumer|"
+    r"storytelling|sostenib\w*|sustentab\w*|sustainab\w*|circular|climate|"
+    r"cambio-climatico|climatico|esg|inteligencia-artificial|ia|generative|"
+    r"generativa|chatgpt|ecommerce|e-commerce|comercio-electronico|"
+    r"transformacion-digital|digital-transformation|ai-for|ai-in|"
+    r"ai-strategy)(?:-|$)"
+)
+# En ingles solo se aceptan estas instituciones.
+EDX_INSTITUCIONES = (
+    r"harvard|oxford|stanford|columbia|imperial college|london school of eco|"
+    r"edinburgh|hong kong|delft|babson|davidson|dartmouth|sdg academy|"
+    r"\bibm\b|microsoft|\bgoogle$"
+)
+EDX_EXCLUIR = (
+    r"python|java|langchain|\brag\b|fine-tuning|\bllms?\b|developing|"
+    r"software|coding|\bapi\b|azure|\baws\b|cloud|data (?:engineering|science|"
+    r"analytics)|cybersecurity|engineering|architecture|electronics|housing|"
+    r"construction|aviation|arctic|antarctica|health|hospital|medtech|"
+    r"\bbanks?\b|banking|chinese|childhood|carbon capture|agents|"
+    r"model foundations|cientific|algoritmos|deuda|divida|"
+    r"precios al consumidor|sistemas alimentarios"
+)
+EDX_INGLES_UTIL = (
+    r"marketing|brand|consumer|business|leader|executive|strategy|strategies|"
+    r"introduction|everyone|productivity|everyday|responsible|foundations|"
+    r"fundamentals|essentials|corporate|circular economy|packaging|esg|"
+    r"entrepreneurship|action plan|risks and opportunities|careers"
+)
+MARKETING_AFIN = (
+    r"consumidor|\bmarca\b|omnicanal|storytelling|retail|"
+    r"transformacion digital"
+)
+DIAS_REPASO = 60  # lo descartado en edX se vuelve a mirar pasado este plazo
+
 FAO_CATEGORIAS = [51]  # Cambio climatico, adaptacion y mitigacion (es)
 
 
@@ -221,6 +259,100 @@ def fao(conocidas):
         )
 
 
+def es_espanol(s):
+    return len(re.findall(
+        r"\b(?:el|los|las|una|para|con|del|curso|aprende|como)\b", v.texto(s)
+    )) >= 3
+
+
+def ficha_edx(ficha, url):
+    """Devuelve el curso si es gratuito, abierto y util; si no, None."""
+    datos = next((
+        d for d in v.objetos(ficha.jsonld)
+        if v.es_curso(d) and d.get("isAccessibleForFree") is True
+    ), None)
+    if not datos:
+        return None
+    visible = v.texto(" ".join(ficha.partes[:220]))
+    ofertas = [o for o in datos.get("offers", []) if isinstance(o, dict)]
+    if (
+        v.hay(visible, v.ARCHIVADO) or v.hay(visible, v.CERRADO)
+        or not any(o.get("category") in ("Free", "Partially Free") for o in ofertas)
+    ):
+        return None
+    titulo = v.limpiar(datos.get("name")).rstrip(".")
+    simple = v.texto(titulo)
+    descripcion = resumir(datos.get("description"), 200)
+    proveedor = v.nombre(datos.get("provider"))
+    espanol = es_espanol(titulo + " " + (datos.get("description") or ""))
+    if re.search(EDX_EXCLUIR, simple):
+        return None
+    if not espanol and (
+        not re.search(EDX_INSTITUCIONES, v.texto(proveedor))
+        or not re.search(EDX_INGLES_UTIL, simple)
+        or datos.get("educationalLevel") == "Advanced"
+    ):
+        return None
+    tema = tema_de(titulo, descripcion, TEMAS)
+    if not tema and re.search(MARKETING_AFIN, simple):
+        tema = "Marketing digital"
+    if not tema:
+        return None
+    precio = next((o["price"] for o in ofertas if o.get("price")), None)
+    semanas = re.fullmatch(r"P(\d+)W", datos.get("timeRequired") or "")
+    return curso(
+        titulo=titulo, url=url, tema=tema,
+        proveedor=f"{proveedor} - edX",
+        idioma="Español" if espanol else "Inglés",
+        nivel=NIVELES.get(v.texto(datos.get("educationalLevel"))),
+        duracion=(
+            None if not semanas else
+            "1 semana" if semanas[1] == "1" else f"{semanas[1]} semanas"
+        ),
+        gratuidad="Gratis para auditar",
+        descripcion=descripcion + (
+            f" Certificado opcional: USD {precio:g}." if precio
+            else " No incluye certificado gratuito."
+        ),
+    ), datos.get("totalHistoricalEnrollment") or 0
+
+
+def edx(conocidas, revisadas):
+    xml = bajar("https://www.edx.org/sitemap.xml")
+    urls = sorted({
+        u for u in re.findall(r"<loc>\s*(.*?)\s*</loc>", xml)
+        if re.search(r"edx\.org/learn/[^/]+/[^/]+$", u)
+        and EDX_TEMAS.search(u.rsplit("/", 1)[1])
+        and "/codesignal" not in u
+    })
+    if not urls:
+        raise ValueError("El indice de edX no contiene cursos")
+    limite = (date.fromisoformat(v.hoy()) - timedelta(days=DIAS_REPASO)).isoformat()
+    encontrados, leidas, errores = [], 0, 0
+    for url in urls:
+        if (
+            v.clave_url(v.normalizar(url)) in conocidas
+            or revisadas.get(url, "") > limite
+        ):
+            continue
+        ficha, _, error = pagina(url, "edx.org")
+        if error:
+            errores += 1
+            if errores > 15 and not leidas:
+                raise ValueError(f"edX no responde: {error}")
+            continue
+        leidas += 1
+        resultado = ficha_edx(ficha, url)
+        if resultado:
+            encontrados.append(resultado)
+        else:
+            revisadas[url] = v.hoy()
+    # Primero los que tienen mas personas inscritas.
+    encontrados.sort(key=lambda x: -x[1])
+    for c, _ in encontrados:
+        yield c
+
+
 def manuales(_):
     """Cursos anotados a mano: plataformas que el sistema no puede leer."""
     for c in v.leer(MANUALES, {"cursos": []})["cursos"]:
@@ -237,20 +369,27 @@ def problemas(c):
     return faltan
 
 
-def reunir(conocidas):
+def reunir(conocidas, titulos, revisadas):
+    """Los titulos largos repetidos se omiten: suelen ser el mismo curso."""
     nuevas, avisos, vistas = [], [], set(conocidas)
     fuentes = [
         ("Lista manual", manuales), ("Microsoft Learn", lambda _: microsoft()),
         ("BID", bid), ("FAO", fao),
+        ("edX", lambda c: edx(c, revisadas)),
     ]
     for nombre, leer in fuentes:
         total = 0
         try:
             for c in leer(conocidas):
                 clave = v.clave_url(c["url"]) if c["url"] else None
-                if not clave or clave in vistas or problemas(c):
+                titulo = v.texto(c["titulo"])
+                if (
+                    not clave or clave in vistas or problemas(c)
+                    or (len(titulo) > 25 and titulo in titulos)
+                ):
                     continue
                 vistas.add(clave)
+                titulos.add(titulo)
                 nuevas.append({
                     "id": identificador(c["url"]), "estado": "pendiente",
                     "fecha_propuesta": v.hoy(), "fuente": nombre, "curso": c,
@@ -284,15 +423,39 @@ def revisar_publicados(cursos):
     return alertas
 
 
-def elegir(pendientes, limite, publicados):
-    """Reparte el lote dando prioridad al tema con menos cursos publicados."""
+def alternar(propuestas):
+    """Intercala las fuentes para que un lote no salga todo del mismo sitio."""
+    colas = {}
+    for x in propuestas:
+        colas.setdefault(x["fuente"], []).append(x)
+    salida = []
+    while any(colas.values()):
+        salida += [cola.pop(0) for cola in colas.values() if cola]
+    return salida
+
+
+def elegir(pendientes, limite, publicados, max_ingles=3):
+    """Prioriza el tema con menos cursos publicados y limita los de ingles."""
     cuenta = {t: sum(c.get("tema") == t for c in publicados) for t in TEMAS}
-    colas = {t: [p for p in pendientes if p["curso"]["tema"] == t] for t in TEMAS}
-    lote = []
-    while len(lote) < limite and any(colas.values()):
+    colas = {
+        t: alternar([p for p in pendientes if p["curso"]["tema"] == t])
+        for t in TEMAS
+    }
+    lote, ingles = [], 0
+    while len(lote) < limite:
+        antes = len(lote)
         for t in sorted(TEMAS, key=cuenta.get):
-            if colas[t] and len(lote) < limite:
-                lote.append(colas[t].pop(0))
+            i = next((
+                n for n, x in enumerate(colas[t])
+                if ingles < max_ingles or x["curso"]["idioma"] != "Inglés"
+            ), None)
+            if i is None or len(lote) >= limite:
+                continue
+            elegido = colas[t].pop(i)
+            ingles += elegido["curso"]["idioma"] == "Inglés"
+            lote.append(elegido)
+        if len(lote) == antes:
+            break
     return lote
 
 
@@ -344,7 +507,7 @@ def redactar(lote, alertas, avisos, pendientes):
     return "\n".join(p) + "\n"
 
 
-def ejecutar(limite, aviso, guardar):
+def ejecutar(limite, aviso, guardar, max_ingles=3):
     catalogo = v.leer(v.CATALOGO)["cursos"]
     registro = v.leer(PROPUESTAS, {"version": 1, "propuestas": []})
     conocidas = {
@@ -354,7 +517,12 @@ def ejecutar(limite, aviso, guardar):
         + [x["url"] for x in registro.get("retirados", [])]
         if v.normalizar(u)
     }
-    nuevas, avisos = reunir(conocidas)
+    titulos = {
+        v.texto(t) for t in [c.get("titulo") for c in catalogo]
+        + [x["curso"]["titulo"] for x in registro["propuestas"]]
+    }
+    nuevas, avisos = reunir(
+        conocidas, titulos, registro.setdefault("revisadas_edx", {}))
     registro["propuestas"] += nuevas
     registro["ultima_actualizacion"] = v.hoy()
     pendientes = [
@@ -362,7 +530,7 @@ def ejecutar(limite, aviso, guardar):
         if x["estado"] == "pendiente"
         and (x["curso"].get("vence_el") or "9999") >= v.hoy()
     ]
-    lote = elegir(pendientes, limite, catalogo)
+    lote = elegir(pendientes, limite, catalogo, max_ingles)
     alertas = revisar_publicados(catalogo)
     texto = redactar(lote, alertas, avisos, len(pendientes))
     if guardar:
@@ -381,6 +549,7 @@ if __name__ == "__main__":
     a = argparse.ArgumentParser()
     a.add_argument("--limite", type=int, default=10)
     a.add_argument("--aviso", help="archivo donde guardar el texto del aviso")
+    a.add_argument("--max-ingles", type=int, default=3)
     a.add_argument("--vista-previa", action="store_true")
     o = a.parse_args()
-    sys.exit(ejecutar(o.limite, o.aviso, not o.vista_previa))
+    sys.exit(ejecutar(o.limite, o.aviso, not o.vista_previa, o.max_ingles))
