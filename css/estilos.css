@@ -74,8 +74,46 @@ summary:focus-visible {
   border-bottom: 1px solid rgba(0,201,167,.12);
 }
 
+.dial-brand,
+.project-brand {
+  display: inline-flex;
+  align-items: center;
+}
+
+.dial-brand img {
+  display: block;
+  width: auto;
+  height: 58px;
+}
+
+.project-brand {
+  gap: 4px;
+  color: #AABAC7;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.project-brand img {
+  display: block;
+  width: auto;
+  height: 50px;
+  margin-right: -12px;
+}
+
+.footer-dial {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+.footer-dial img {
+  display: block;
+  width: auto;
+  height: 48px;
+}
+
 .header-inner {
-  min-height: 72px;
+  min-height: 88px;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -831,8 +869,20 @@ span.course-link {
   }
 
   .header-inner {
-    min-height: 62px;
+    min-height: 70px;
     gap: 10px;
+  }
+
+  .dial-brand img {
+    height: 44px;
+  }
+
+  .header-inner .project-brand span {
+    display: none;
+  }
+
+  .header-inner .project-brand img {
+    height: 42px;
   }
 
   .brand {
