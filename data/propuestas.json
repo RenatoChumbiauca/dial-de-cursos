@@ -3,7 +3,7 @@
   "propuestas": [
     {
       "id": "PRO-EA2A2AC81564",
-      "estado": "pendiente",
+      "estado": "publicado",
       "fecha_propuesta": "2026-12-29",
       "fuente": "Lista manual",
       "curso": {
@@ -20,11 +20,12 @@
         "tema": "Marketing digital",
         "gratuidad": "Gratis con certificado",
         "descripcion": "Uso de NotebookLM, Gemini y Google Analytics 4 para analizar audiencias, crear contenido y optimizar campañas. Incluye demostraciones y casos prácticos."
-      }
+      },
+      "fecha_decision": "2026-12-29"
     },
     {
       "id": "PRO-C8E29B8F8DC9",
-      "estado": "pendiente",
+      "estado": "descartado",
       "fecha_propuesta": "2026-12-29",
       "fuente": "Lista manual",
       "curso": {
@@ -41,7 +42,8 @@
         "tema": "Marketing digital",
         "gratuidad": "Gratis con certificado",
         "descripcion": "Fundamentos de posicionamiento en buscadores, territorios de contenido y medición para atraer tráfico de calidad."
-      }
+      },
+      "fecha_decision": "2026-12-29"
     },
     {
       "id": "PRO-CB5BFC4AED5D",
@@ -129,7 +131,7 @@
     },
     {
       "id": "PRO-DF9A5F2FDAD7",
-      "estado": "pendiente",
+      "estado": "publicado",
       "fecha_propuesta": "2026-12-29",
       "fuente": "Lista manual",
       "curso": {
@@ -146,7 +148,8 @@
         "tema": "Inteligencia Artificial",
         "gratuidad": "Gratis con certificado",
         "descripcion": "Creación de instrucciones, usos prácticos, personalización y buenas prácticas para trabajar con ChatGPT."
-      }
+      },
+      "fecha_decision": "2026-12-29"
     },
     {
       "id": "PRO-1D9E9C31254A",
@@ -289,7 +292,7 @@
     },
     {
       "id": "PRO-6638450C8BD9",
-      "estado": "pendiente",
+      "estado": "publicado",
       "fecha_propuesta": "2026-12-29",
       "fuente": "Microsoft Learn",
       "curso": {
@@ -306,7 +309,8 @@
         "tema": "Inteligencia Artificial",
         "gratuidad": "Gratis sin certificado",
         "descripcion": "Mejore su productividad y libere su creatividad con Microsoft Copilot."
-      }
+      },
+      "fecha_decision": "2026-12-29"
     },
     {
       "id": "PRO-B4031F0F48FD",
@@ -583,7 +587,7 @@
     },
     {
       "id": "PRO-7BEA68B3892C",
-      "estado": "pendiente",
+      "estado": "publicado",
       "fecha_propuesta": "2026-12-29",
       "fuente": "BID",
       "curso": {
@@ -600,11 +604,12 @@
         "proveedor": "Banco Interamericano de Desarrollo (BID)",
         "gratuidad": "Gratis con credencial digital",
         "descripcion": "Fortalece tus capacidades técnicas y toma decisiones, incorporando el análisis de riesgo de desastres naturales y resiliencia al cambio climático en el diseño de proyectos de infraestructura."
-      }
+      },
+      "fecha_decision": "2026-12-29"
     },
     {
       "id": "PRO-DA4E0C97EEAE",
-      "estado": "pendiente",
+      "estado": "publicado",
       "fecha_propuesta": "2026-12-29",
       "fuente": "BID",
       "curso": {
@@ -621,7 +626,8 @@
         "proveedor": "Banco Interamericano de Desarrollo (BID)",
         "gratuidad": "Gratis con credencial digital",
         "descripcion": "Un curso donde aprenderás a trabajar el tema del cambio climático con alumnos de primaria y secundaria, de una forma constructiva y divertida."
-      }
+      },
+      "fecha_decision": "2026-12-29"
     },
     {
       "id": "PRO-EE80BE9F3375",
@@ -667,7 +673,7 @@
     },
     {
       "id": "PRO-B8F1B713F429",
-      "estado": "pendiente",
+      "estado": "descartado",
       "fecha_propuesta": "2026-12-29",
       "fuente": "FAO",
       "curso": {
@@ -688,7 +694,8 @@
         "proveedor": "Academia de la FAO",
         "gratuidad": "Gratis",
         "descripcion": "Este curso examina la relación entre la producción agrícola y el cambio climático."
-      }
+      },
+      "fecha_decision": "2026-12-29"
     },
     {
       "id": "PRO-C99CE11012FE",
@@ -792,7 +799,7 @@
     },
     {
       "id": "PRO-344AD25F8550",
-      "estado": "pendiente",
+      "estado": "publicado",
       "fecha_propuesta": "2026-12-29",
       "fuente": "edX",
       "curso": {
@@ -809,11 +816,12 @@
         "proveedor": "IBM - edX",
         "gratuidad": "Gratis para auditar",
         "descripcion": "Learn what Artificial Intelligence (AI) is by understanding its applications and key concepts including machine learning, deep learning and neural networks. Certificado opcional: USD 99."
-      }
+      },
+      "fecha_decision": "2026-12-29"
     },
     {
       "id": "PRO-E9B802F945D5",
-      "estado": "pendiente",
+      "estado": "publicado",
       "fecha_propuesta": "2026-12-29",
       "fuente": "edX",
       "curso": {
@@ -830,7 +838,8 @@
         "proveedor": "University of British Columbia - edX",
         "gratuidad": "Gratis para auditar",
         "descripcion": "Learn the fundamentals to marketing, including strategies and tools used across industries. Certificado opcional: USD 150."
-      }
+      },
+      "fecha_decision": "2026-12-29"
     },
     {
       "id": "PRO-A603D9D41B62",
@@ -876,7 +885,7 @@
     },
     {
       "id": "PRO-1D13FC175D56",
-      "estado": "pendiente",
+      "estado": "publicado",
       "fecha_propuesta": "2026-12-29",
       "fuente": "edX",
       "curso": {
@@ -893,7 +902,8 @@
         "proveedor": "Delft University of Technology - edX",
         "gratuidad": "Gratis para auditar",
         "descripcion": "Ready to make a difference? Learn how to contribute to a sustainable economic system by implementing novel business and design approaches! Certificado opcional: USD 165."
-      }
+      },
+      "fecha_decision": "2026-12-29"
     },
     {
       "id": "PRO-393F389E04AF",
