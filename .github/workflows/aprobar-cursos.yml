@@ -1,0 +1,84 @@
+name: Publicar cursos aprobados en el aviso
+
+# Se ejecuta cuando el dueño del repositorio cierra un aviso de cursos.
+# "Close as not planned" no hace nada.
+
+on:
+  issues:
+    types: [closed]
+
+concurrency:
+  group: dial-cursos-busqueda
+  cancel-in-progress: false
+
+jobs:
+  aplicar:
+    if: >-
+      contains(github.event.issue.labels.*.name, 'cursos-por-aprobar')
+      && github.event.issue.state_reason == 'completed'
+      && github.event.issue.user.login == 'github-actions[bot]'
+      && github.event.sender.login == github.repository_owner
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pages: write
+    outputs:
+      resumen: ${{ steps.aplicar.outputs.resumen }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.13'
+
+      - name: Aplicar decisiones
+        id: aplicar
+        env:
+          CUERPO: ${{ github.event.issue.body }}
+        run: |
+          set -euo pipefail
+          printf '%s' "$CUERPO" | python scripts/publicar_aprobados.py | tee "$RUNNER_TEMP/resumen.txt"
+          {
+            echo 'resumen<<FIN_RESUMEN'
+            cat "$RUNNER_TEMP/resumen.txt"
+            echo 'FIN_RESUMEN'
+          } >> "$GITHUB_OUTPUT"
+
+      - name: Guardar catálogo
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/cursos.json data/propuestas.json
+          git diff --cached --quiet || git commit -m "Publicar cursos aprobados"
+          git pull --rebase origin main
+          git push origin main
+
+      - uses: actions/configure-pages@v5
+      - name: Preparar archivos de la web
+        run: |
+          mkdir -p "$RUNNER_TEMP/dial-web"
+          git archive HEAD | tar -x -C "$RUNNER_TEMP/dial-web"
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: ${{ runner.temp }}/dial-web
+
+  desplegar:
+    needs: aplicar
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+      issues: write
+    environment:
+      name: github-pages
+      url: ${{ steps.web.outputs.page_url }}
+    steps:
+      - id: web
+        uses: actions/deploy-pages@v4
+      - name: Confirmar en el aviso
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RESUMEN: ${{ needs.aplicar.outputs.resumen }}
+          NUMERO: ${{ github.event.issue.number }}
+        run: gh issue comment "$NUMERO" --repo "$GITHUB_REPOSITORY" --body "$RESUMEN"

@@ -1,0 +1,207 @@
+{
+  "version": 1,
+  "nota": "Cursos de plataformas que el sistema no puede leer (Santander, HubSpot, Google Skillshop, OpenAI, IBM). Se anotan aqui y entran a los siguientes avisos para su aprobacion.",
+  "fecha_revision": "2026-12-29",
+  "cursos": [
+    {
+      "titulo": "IA práctica para marketing",
+      "url": "https://app.santanderopenacademy.com/es/course/google-practical-ai-for-marketing",
+      "proveedor": "Google - Santander Open Academy",
+      "tema": "Marketing digital",
+      "subcategoria": "IA aplicada al marketing",
+      "idioma": "Español",
+      "nivel": "Todos los niveles",
+      "duracion": "2 horas",
+      "gratuidad": "Gratis con certificado",
+      "certificado_incluido": true,
+      "vence_el": "2027-03-31",
+      "descripcion": "Uso de NotebookLM, Gemini y Google Analytics 4 para analizar audiencias, crear contenido y optimizar campañas. Incluye demostraciones y casos prácticos."
+    },
+    {
+      "titulo": "SEO y content marketing",
+      "url": "https://app.santanderopenacademy.com/es/course/seo-and-content-marketing",
+      "proveedor": "ISDI - Santander Open Academy",
+      "tema": "Marketing digital",
+      "subcategoria": "SEO y contenidos",
+      "idioma": "Español",
+      "nivel": "Inicial",
+      "duracion": "6 horas",
+      "gratuidad": "Gratis con certificado",
+      "certificado_incluido": true,
+      "vence_el": "2027-03-31",
+      "descripcion": "Fundamentos de posicionamiento en buscadores, territorios de contenido y medición para atraer tráfico de calidad."
+    },
+    {
+      "titulo": "Fundamentos de marketing automation",
+      "url": "https://app.santanderopenacademy.com/es/course/marketing-automation",
+      "proveedor": "ISDI - Santander Open Academy",
+      "tema": "Marketing digital",
+      "subcategoria": "Automatización",
+      "idioma": "Español",
+      "nivel": "Inicial",
+      "duracion": "7 horas",
+      "gratuidad": "Gratis con certificado",
+      "certificado_incluido": true,
+      "vence_el": "2027-03-31",
+      "descripcion": "Diseño, segmentación y seguimiento de campañas de email marketing, con una introducción a la automatización."
+    },
+    {
+      "titulo": "Publicidad en redes sociales",
+      "url": "https://app.santanderopenacademy.com/es/course/social-media-advertising",
+      "proveedor": "ISDI - Santander Open Academy",
+      "tema": "Marketing digital",
+      "subcategoria": "Redes sociales",
+      "idioma": "Español",
+      "nivel": "Todos los niveles",
+      "duracion": "5 horas",
+      "gratuidad": "Gratis con certificado",
+      "certificado_incluido": true,
+      "vence_el": "2027-03-31",
+      "descripcion": "Objetivos, segmentación y formatos de anuncio en Instagram, Facebook, TikTok y Twitch, con casos de campañas."
+    },
+    {
+      "titulo": "Introducción al comportamiento del consumidor",
+      "url": "https://app.santanderopenacademy.com/es/course/consumer-behavior-online-course",
+      "proveedor": "Miami University - Santander Open Academy",
+      "tema": "Marketing digital",
+      "subcategoria": "Comportamiento del consumidor",
+      "idioma": "Español",
+      "nivel": "Inicial",
+      "duracion": "8 horas",
+      "gratuidad": "Gratis con certificado",
+      "certificado_incluido": true,
+      "vence_el": "2027-06-30",
+      "descripcion": "Motivaciones, psicología y factores externos que influyen en el recorrido del consumidor hasta la compra."
+    },
+    {
+      "titulo": "Marketing digital",
+      "url": "https://app.santanderopenacademy.com/es/course/digital-marketing",
+      "proveedor": "The University of Chicago - Santander Open Academy",
+      "tema": "Marketing digital",
+      "subcategoria": "Storytelling digital",
+      "idioma": "Español",
+      "nivel": "Todos los niveles",
+      "duracion": "8 horas",
+      "gratuidad": "Gratis con certificado",
+      "certificado_incluido": true,
+      "vence_el": "2027-03-31",
+      "descripcion": "Narrativa aplicada a entornos digitales: estructura de mensajes, recursos audiovisuales, objetivos y métricas de campaña."
+    },
+    {
+      "titulo": "Fundamentos de ChatGPT",
+      "url": "https://app.santanderopenacademy.com/es/course/chatgpt-fundamentals-online-course",
+      "proveedor": "Santander Open Academy",
+      "tema": "Inteligencia Artificial",
+      "subcategoria": "IA generativa",
+      "idioma": "Español",
+      "nivel": "Inicial",
+      "duracion": "8 horas",
+      "gratuidad": "Gratis con certificado",
+      "certificado_incluido": true,
+      "vence_el": "2027-06-30",
+      "descripcion": "Creación de instrucciones, usos prácticos, personalización y buenas prácticas para trabajar con ChatGPT."
+    },
+    {
+      "titulo": "Reglas de la IA: cómo usarla sin correr riesgos legales",
+      "url": "https://app.santanderopenacademy.com/es/course/safe-fair-legal-how-to-use-ai-right",
+      "proveedor": "Santander Open Academy",
+      "tema": "Inteligencia Artificial",
+      "subcategoria": "Ética y regulación",
+      "idioma": "Español",
+      "nivel": "Todos los niveles",
+      "duracion": "8 horas",
+      "gratuidad": "Gratis con certificado",
+      "certificado_incluido": true,
+      "vence_el": "2027-03-31",
+      "descripcion": "Sesgos, protección de datos, desinformación y obligaciones legales, explicados con casos y sin exigir conocimientos jurídicos."
+    },
+    {
+      "titulo": "Elements of AI: introducción a la IA",
+      "url": "https://www.elementsofai.com/es",
+      "proveedor": "Universidad de Helsinki y MinnaLearn",
+      "tema": "Inteligencia Artificial",
+      "subcategoria": "Fundamentos de IA",
+      "idioma": "Español",
+      "nivel": "Inicial",
+      "duracion": null,
+      "gratuidad": "Gratis",
+      "certificado_incluido": false,
+      "vence_el": null,
+      "descripcion": "Qué es la inteligencia artificial, qué puede hacer y qué no, y cómo nos afecta. No requiere matemáticas avanzadas ni programación.",
+      "por_confirmar": [
+        "duración",
+        "si el certificado es gratuito"
+      ]
+    },
+    {
+      "titulo": "AI Leadership",
+      "url": "https://academy.openai.com/public/courses/ai-leadership-kaf7k",
+      "proveedor": "OpenAI Academy",
+      "tema": "Inteligencia Artificial",
+      "subcategoria": "Liderazgo e IA",
+      "idioma": "Inglés",
+      "nivel": "Intermedio",
+      "duracion": "3 h 30 min",
+      "gratuidad": "Gratis",
+      "certificado_incluido": false,
+      "vence_el": null,
+      "descripcion": "Para líderes: convierte una iniciativa de IA en una hoja de ruta con prioridades de negocio, responsables, gobernanza y plan de adopción. Incluye insignia al aprobar.",
+      "por_confirmar": [
+        "que el acceso siga siendo gratuito"
+      ]
+    },
+    {
+      "titulo": "AI Foundations",
+      "url": "https://academy.openai.com/public/courses/ai-foundations-dnq5w",
+      "proveedor": "OpenAI Academy",
+      "tema": "Inteligencia Artificial",
+      "subcategoria": "Fundamentos de IA",
+      "idioma": "Inglés",
+      "nivel": "Inicial",
+      "duracion": null,
+      "gratuidad": "Gratis",
+      "certificado_incluido": false,
+      "vence_el": null,
+      "descripcion": "Bases de la IA y de ChatGPT: instrucciones claras, contexto, revisión de resultados y uso responsable en el trabajo.",
+      "por_confirmar": [
+        "que el acceso siga siendo gratuito",
+        "duración"
+      ]
+    },
+    {
+      "titulo": "Applied AI Foundations",
+      "url": "https://academy.openai.com/public/courses/applied-ai-foundations-szsmv",
+      "proveedor": "OpenAI Academy",
+      "tema": "Inteligencia Artificial",
+      "subcategoria": "IA aplicada al trabajo",
+      "idioma": "Inglés",
+      "nivel": null,
+      "duracion": null,
+      "gratuidad": "Gratis",
+      "certificado_incluido": false,
+      "vence_el": null,
+      "descripcion": "Cómo convertir una tarea recurrente en un flujo de trabajo repetible con ChatGPT y puntos de revisión.",
+      "por_confirmar": [
+        "que el acceso siga siendo gratuito",
+        "duración"
+      ]
+    },
+    {
+      "titulo": "AI in Marketing: Practical AI Skills for Marketing Professionals",
+      "url": "https://skills.yourlearning.ibm.com/activity/PLAN-4B7ACBE2B6D8?lang=es",
+      "proveedor": "IBM SkillsBuild",
+      "tema": "Marketing digital",
+      "subcategoria": "IA aplicada al marketing",
+      "idioma": "Inglés",
+      "nivel": "Intermedio",
+      "duracion": "3 a 10 horas",
+      "gratuidad": "Gratis",
+      "certificado_incluido": false,
+      "vence_el": null,
+      "descripcion": "IA en el trabajo de marketing: audiencias, creación y adaptación de contenido, control de calidad y análisis de resultados.",
+      "por_confirmar": [
+        "si entrega credencial"
+      ]
+    }
+  ]
+}

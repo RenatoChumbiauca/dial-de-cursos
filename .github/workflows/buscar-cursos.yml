@@ -1,282 +1,70 @@
-name: Busqueda automatica de cursos
+name: Proponer cursos
+
+# Cada lunes a las 8:17 (Lima) busca cursos y abre un aviso para aprobarlos.
+# No publica nada: eso ocurre al cerrar el aviso (ver aprobar-cursos.yml).
 
 on:
   workflow_dispatch:
-    inputs:
-      modo:
-        description: "Modo de ejecucion"
-        required: true
-        type: choice
-        default: verificar
-        options:
-          - verificar
-          - buscar_y_verificar
-          - incorporar_verificados
-          - depurar
-          - buscar_y_depurar
-
   schedule:
-    - cron: '17 13 * * *'
+    - cron: '17 13 * * 1'
 
 concurrency:
   group: dial-cursos-busqueda
   cancel-in-progress: false
 
+permissions:
+  contents: write
+  issues: write
+
+env:
+  GH_TOKEN: ${{ github.token }}
+  ETIQUETA: cursos-por-aprobar
+
 jobs:
-  buscar:
+  proponer:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 30
-
-    permissions:
-      contents: write
-      pages: read
-
-    outputs:
-      desplegar: ${{ steps.guardar.outputs.desplegar }}
-
     steps:
-      - name: Descargar repositorio
-        uses: actions/checkout@v7
+      - uses: actions/checkout@v7
         with:
           ref: main
 
-      - name: Configurar Python
-        uses: actions/setup-python@v7
+      - name: Comprobar si queda un aviso abierto
+        id: previo
+        run: |
+          n=$(gh issue list --label "$ETIQUETA" --state open --json number --jq '.[0].number // empty')
+          echo "numero=$n" >> "$GITHUB_OUTPUT"
+          if [ -n "$n" ]; then
+            gh issue comment "$n" --body "Este aviso sigue pendiente. Al cerrarlo se preparará el siguiente lote."
+            echo "Aviso #$n sin responder: no se crea otro." >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+      - uses: actions/setup-python@v7
+        if: steps.previo.outputs.numero == ''
         with:
           python-version: '3.13'
 
-      - name: Determinar modo de ejecucion
-        id: control
-        env:
-          MODO: ${{ inputs.modo }}
-          EVENTO: ${{ github.event_name }}
+      - name: Buscar y preparar propuestas
+        if: steps.previo.outputs.numero == ''
+        run: python -u scripts/proponer_cursos.py --aviso "$RUNNER_TEMP/aviso.md"
+
+      - name: Guardar propuestas
+        if: steps.previo.outputs.numero == ''
         run: |
-          import json
-          import os
-          from datetime import datetime
-          from pathlib import Path
-          from zoneinfo import ZoneInfo
-
-          hoy = datetime.now(
-              ZoneInfo('America/Lima')
-          ).date()
-
-          programado = (
-              os.environ['EVENTO'] == 'schedule'
-          )
-
-          ejecutar = (
-              not programado
-              or hoy.toordinal() % 3 == 0
-          )
-
-          modo = (
-              'buscar_y_verificar'
-              if programado
-              else os.environ['MODO']
-          )
-
-          configuracion = json.loads(
-              Path('data/fuentes.json').read_text(
-                  encoding='utf-8'
-              )
-          )['configuracion']
-
-          publicar = (
-              modo == 'incorporar_verificados'
-              or (
-                  programado
-                  and configuracion.get(
-                      'publicacion_automatica'
-                  ) is True
-              )
-          )
-
-          with open(
-              os.environ['GITHUB_OUTPUT'],
-              'a',
-              encoding='utf-8'
-          ) as f:
-              print(
-                  'ejecutar=' + str(ejecutar).lower(),
-                  file=f
-              )
-              print('modo=' + modo, file=f)
-              print(
-                  'publicar=' + str(publicar).lower(),
-                  file=f
-              )
-
-          if not ejecutar:
-              with open(
-                  os.environ['GITHUB_STEP_SUMMARY'],
-                  'a',
-                  encoding='utf-8'
-              ) as f:
-                  print(
-                      'Dia intermedio. La busqueda se realiza cada tres dias.',
-                      file=f
-                  )
-        shell: python
-
-      - name: Comprobar archivos Python
-        if: steps.control.outputs.ejecutar == 'true'
-        run: |
-          python -m py_compile scripts/buscar_cursos.py
-          python -m py_compile scripts/depurar_hallazgos.py
-          python -m py_compile scripts/verificar_cursos.py
-          python -m py_compile scripts/verificar_fuentes.py
-
-      - name: Ejecutar busqueda
-        id: busqueda
-        if: steps.control.outputs.ejecutar == 'true' && (steps.control.outputs.modo == 'buscar_y_verificar' || steps.control.outputs.modo == 'buscar_y_depurar')
-        continue-on-error: true
-        run: python scripts/buscar_cursos.py
-
-      - name: Depurar hallazgos
-        if: steps.control.outputs.ejecutar == 'true'
-        run: python scripts/depurar_hallazgos.py
-
-      - name: Verificar fichas oficiales
-        if: steps.control.outputs.ejecutar == 'true' && (steps.control.outputs.modo == 'verificar' || steps.control.outputs.modo == 'buscar_y_verificar' || steps.control.outputs.modo == 'incorporar_verificados')
-        env:
-          PUBLICAR: ${{ steps.control.outputs.publicar }}
-        shell: bash
-        run: |
-          set -euo pipefail
-
-          if [ "$PUBLICAR" = 'true' ]; then
-            python scripts/verificar_fuentes.py --limite 60 --publicar | tee -a "$GITHUB_STEP_SUMMARY"
-          else
-            python scripts/verificar_fuentes.py --limite 60 | tee -a "$GITHUB_STEP_SUMMARY"
-          fi
-
-      - name: Guardar resultados
-        id: guardar
-        if: steps.control.outputs.ejecutar == 'true'
-        run: |
-          set -euo pipefail
-
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/propuestas.json
+          git diff --cached --quiet || git commit -m "Actualizar propuestas de cursos"
+          git pull --rebase origin main
+          git push origin main
 
-          git add logs/hallazgos.json
-          git add logs/hallazgos_depurados.json
-          git add data/cursos.json
-
-          if test -f logs/verificacion_automatica.json; then
-            git add logs/verificacion_automatica.json
-          fi
-
-          if git diff --cached --quiet -- data/cursos.json; then
-            echo 'desplegar=false' >> "$GITHUB_OUTPUT"
-          else
-            echo 'desplegar=true' >> "$GITHUB_OUTPUT"
-          fi
-
-          if git diff --cached --quiet; then
-            echo 'No hay cambios nuevos.'
-          else
-            git commit -m "Buscar y verificar cursos por fuentes"
-            git pull --rebase origin main
-            git push origin main
-          fi
-
-      - name: Resumen de busqueda
-        if: steps.control.outputs.ejecutar == 'true'
-        env:
-          RESULTADO: ${{ steps.busqueda.outcome }}
-        shell: python
+      - name: Abrir aviso
+        if: steps.previo.outputs.numero == ''
         run: |
-          import json
-          import os
-          from pathlib import Path
-
-          bruto = json.loads(
-              Path('logs/hallazgos.json').read_text(
-                  encoding='utf-8'
-              )
-          )
-
-          resumen = json.loads(
-              Path('logs/hallazgos_depurados.json').read_text(
-                  encoding='utf-8'
-              )
-          )['resumen']
-
-          with open(
-              os.environ['GITHUB_STEP_SUMMARY'],
-              'a',
-              encoding='utf-8'
-          ) as f:
-
-              print('\n## Buscador', file=f)
-
-              print(
-                  'Resultado de la busqueda: '
-                  + os.environ['RESULTADO'],
-                  file=f
-              )
-
-              for k, valor in resumen.items():
-                  print(
-                      f'- {k}: {valor}',
-                      file=f
-                  )
-
-              if os.environ['RESULTADO'] != 'skipped':
-
-                  for error in bruto.get(
-                      'errores_ultima_ejecucion', []
-                  ):
-                      print(
-                          '- Fuente con error: '
-                          + str(error),
-                          file=f
-                      )
-
-          if os.environ['RESULTADO'] == 'failure':
-              print(
-                  '::warning::La busqueda fallo; '
-                  'se verificaron los hallazgos guardados.'
-              )
-
-      - name: Configurar GitHub Pages
-        if: steps.guardar.outputs.desplegar == 'true'
-        uses: actions/configure-pages@v5
-
-      - name: Preparar archivos de la web
-        if: steps.guardar.outputs.desplegar == 'true'
-        run: |
-          test -f index.html
-          test -f data/cursos.json
-
-          mkdir -p "$RUNNER_TEMP/dial-web"
-
-          git archive HEAD | tar -x -C "$RUNNER_TEMP/dial-web"
-
-      - name: Cargar archivos de la web
-        if: steps.guardar.outputs.desplegar == 'true'
-        uses: actions/upload-pages-artifact@v3
-        with:
-          path: ${{ runner.temp }}/dial-web
-
-  desplegar:
-    needs: buscar
-    if: needs.buscar.outputs.desplegar == 'true'
-    runs-on: ubuntu-latest
-
-    permissions:
-      contents: read
-      pages: write
-      id-token: write
-
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-
-    steps:
-      - name: Publicar sitio web
-        id: deployment
-        uses: actions/deploy-pages@v4
+          gh label create "$ETIQUETA" --color 00C9A7 --description "Lote de cursos por aprobar" --force
+          gh issue create \
+            --title "Cursos por aprobar · $(TZ=America/Lima date +%d/%m/%Y)" \
+            --label "$ETIQUETA" \
+            --assignee "$GITHUB_REPOSITORY_OWNER" \
+            --body-file "$RUNNER_TEMP/aviso.md"
